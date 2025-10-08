@@ -1,0 +1,534 @@
+# Translation of Plugins - New User Approve - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - New User Approve - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-07-14 18:59:04+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - New User Approve - Stable (latest release)\n"
+
+#: build/index.js:124 src/components/invitation-code/settings.jsx:60
+msgid "Invitation Code for user to register."
+msgstr "Código de invitación para que el usuario se registre."
+
+#: includes/zapier/includes/rest-api.php:112
+#: includes/zapier/includes/rest-api.php:124
+#: includes/zapier/includes/rest-api.php:140
+#: includes/zapier/includes/rest-api.php:156
+#: includes/zapier/includes/rest-api.php:172
+#: includes/zapier/includes/rest-api.php:189
+#: includes/zapier/includes/rest-api.php:205
+msgid "Invalid API Key"
+msgstr "Clave API no válida"
+
+#: includes/zapier/includes/rest-api.php:108
+#: includes/zapier/includes/rest-api.php:120
+#: includes/zapier/includes/rest-api.php:136
+#: includes/zapier/includes/rest-api.php:152
+#: includes/zapier/includes/rest-api.php:168
+#: includes/zapier/includes/rest-api.php:185
+#: includes/zapier/includes/rest-api.php:201
+msgid "Required Parameter Missing"
+msgstr "Falta un parámetro requerido"
+
+#: includes/admin-approve.php:523 build/index.js:124
+#: src/components/dashboard/integrations/zapier.jsx:140
+msgid "Triggers"
+msgstr "Activadores"
+
+#: includes/admin-approve.php:509
+msgid "API Key: "
+msgstr "Clave API: "
+
+#: includes/admin-approve.php:505
+msgid "Website URL: "
+msgstr "URL del sitio web: "
+
+#: includes/admin-approve.php:501
+msgid "Zapier Settings"
+msgstr "Ajustes de Zapier"
+
+#: includes/admin-approve.php:491 build/index.js:124
+#: src/components/dashboard/integrations/zapier.jsx:146
+msgid "Triggers when a user is Denied."
+msgstr "Se activa cuando un usuario es denegado."
+
+#: includes/admin-approve.php:490 build/index.js:124
+#: src/components/dashboard/integrations/zapier.jsx:145
+msgid "Triggers when a user is Approved."
+msgstr "Se activa cuando un usuario es aprobado."
+
+#: includes/admin-approve.php:421 build/index.js:124
+#: src/components/dashboard/integrations/integrations.jsx:31
+msgid "Zapier"
+msgstr "Zapier"
+
+#: includes/invitation-code.php:1053 includes/invitation-code.php:1059
+#: build/index.js:124 src/components/invitation-code/add-code-subtabs.jsx:1493
+msgid "Delete"
+msgstr "Borrar"
+
+#: includes/invitation-code.php:1053 includes/invitation-code.php:1059
+#: build/index.js:124 src/components/dashboard/fetch_users/user-roles.jsx:134
+msgid "Edit"
+msgstr "Editar"
+
+#: includes/invitation-code.php:1059
+msgid "Deactivate"
+msgstr "Desactivar"
+
+#: includes/invitation-code.php:1020
+msgid "Expiry"
+msgstr "Vencimiento"
+
+#: includes/invitation-code.php:1019 build/index.js:124
+#: src/components/invitation-code/add-code-subtabs.jsx:1126
+msgid "Uses Remaining"
+msgstr "Usos restantes"
+
+#: includes/invitation-code.php:596
+msgid "No User Found"
+msgstr "No se ha encontrado ningún usuario"
+
+#: includes/end-points/invitation-code-api.php:472
+#: includes/invitation-code.php:587
+msgid "User Not Found"
+msgstr "Usuario no encontrado"
+
+#: includes/invitation-code.php:559 build/index.js:124
+#: src/components/invitation-code/add-code-subtabs.jsx:1289
+msgid "Users that have registered by using this invitation code"
+msgstr "Usuarios que se han registrado utilizando este código de invitación"
+
+#: includes/invitation-code.php:543
+msgid "Date"
+msgstr "Fecha"
+
+#: includes/invitation-code.php:535
+msgid "Uses left"
+msgstr "Usos restantes"
+
+#: includes/invitation-code.php:510
+msgid "Invitation code for new user"
+msgstr "Código de invitación para el nuevo usuario"
+
+#: includes/invitation-code.php:314 build/index.js:74 build/index.js:124
+#: src/components/invitation-code/add-code-subtabs.jsx:865
+#: src/components/invitation-code/add-code-subtabs.jsx:979
+#: src/components/invitation-code/add-code-subtabs.jsx:1129
+#: src/components/invitation-code/add-code-subtabs.jsx:1266
+#: src/components/invitation-code/edit-invitation-code.jsx:169
+msgid "Expiry Date"
+msgstr "Fecha de caducidad"
+
+#: includes/invitation-code.php:306 includes/invitation-code.php:539
+#: build/index.js:74 build/index.js:124
+#: src/components/invitation-code/add-code-subtabs.jsx:836
+#: src/components/invitation-code/add-code-subtabs.jsx:966
+#: src/components/invitation-code/add-code-subtabs.jsx:1256
+#: src/components/invitation-code/edit-invitation-code.jsx:152
+msgid "Usage Limit"
+msgstr "Límite de uso"
+
+#: includes/invitation-code.php:302 build/index.js:124
+#: src/components/invitation-code/add-code-subtabs.jsx:819
+msgid "Enter one code per line."
+msgstr "Introduce un código por línea."
+
+#: build/index.js:124 src/components/invitation-code/add-code-subtabs.jsx:685
+#: src/components/invitation-code/add-code-subtabs.jsx:910
+msgid "Auto Generate"
+msgstr "Generar automáticamente"
+
+#: build/index.js:124 src/components/dashboard/fetch_users/all-users.jsx:205
+#: src/components/dashboard/fetch_users/approved-users.jsx:167
+#: src/components/dashboard/fetch_users/denied-users.jsx:168
+#: src/components/dashboard/fetch_users/pending-users.jsx:194
+#: src/components/dashboard/fetch_users/user-roles.jsx:114
+#: src/components/dashboard/recent_users_table.jsx:199
+#: src/components/invitation-code/invitation-code-main-tabs.jsx:51
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: build/index.js:124 src/components/invitation-code/add-code-subtabs.jsx:690
+#: src/components/invitation-code/add-code-subtabs.jsx:1028
+#: src/components/invitation-code/invitation-code-main-tabs.jsx:46
+msgid "Import Codes"
+msgstr "Importar códigos"
+
+#: includes/admin-approve.php:137 build/index.js:124
+#: src/components/dashboard/tabs.jsx:182
+#: src/components/invitation-code/invitation-code-main-tabs.jsx:43
+msgid "Settings"
+msgstr "Ajustes"
+
+#: includes/invitation-code.php:297 build/index.js:124
+#: src/components/invitation-code/add-code-subtabs.jsx:676
+#: src/components/invitation-code/add-code-subtabs.jsx:721
+#: src/components/invitation-code/add-code-subtabs.jsx:890
+#: src/components/invitation-code/invitation-code-main-tabs.jsx:42
+msgid "Add Codes"
+msgstr "Añadir códigos"
+
+#: includes/invitation-code.php:163 build/index.js:124
+#: src/components/settings/tabs/general.jsx:173
+msgid "Invitation Code Settings"
+msgstr "Ajustes del código de invitación"
+
+#: includes/invitation-code.php:132
+msgid "All Invitation Code"
+msgstr "Todos los códigos de invitación"
+
+#: includes/invitation-code.php:131 build/index.js:124
+#: src/components/invitation-code/add-code-subtabs.jsx:1222
+msgid "View Invitation Code"
+msgstr "Ver código de invitación"
+
+#: includes/invitation-code.php:130 build/index.js:124
+#: src/components/invitation-code/add-code-subtabs.jsx:1392
+msgid "Edit Invitation Code"
+msgstr "Editar código de invitación"
+
+#: includes/invitation-code.php:129
+msgid "New Invitation Code"
+msgstr "Nuevo código de invitación"
+
+#: includes/invitation-code.php:128
+msgid "Add New Invitation Code"
+msgstr "Añadir nuevo código de invitación"
+
+#: includes/invitation-code.php:127
+msgid "Add New"
+msgstr "Añadir nuevo"
+
+#: includes/invitation-code.php:125 includes/invitation-code.php:126
+#: build/index.js:124 src/components/invitation-code/add-code-subtabs.jsx:1113
+msgid "All Codes"
+msgstr "Todos los códigos"
+
+#: includes/admin-approve.php:72 includes/invitation-code.php:123
+#: includes/invitation-code.php:124 includes/invitation-code.php:530
+#: includes/invitation-code.php:665 includes/invitation-code.php:1018
+#: build/index.js:74 build/index.js:124 src/components/dashboard/tabs.jsx:143
+#: src/components/invitation-code/add-code-subtabs.jsx:1123
+#: src/components/invitation-code/add-code-subtabs.jsx:1240
+#: src/components/invitation-code/edit-invitation-code.jsx:128
+#: src/components/invitation-code/invitation-email.jsx:133
+msgid "Invitation Code"
+msgstr "Código de invitación"
+
+#: includes/admin-approve.php:223 includes/admin-approve.php:225
+#: build/index.js:124 src/components/dashboard/fetch_users/user-roles.jsx:116
+msgid "Action"
+msgstr "Acción"
+
+#: includes/admin-approve.php:212 includes/admin-approve.php:415
+#: build/index.js:124
+#: src/components/dashboard/fetch_users/pending-users.jsx:180
+msgid "Pending Users"
+msgstr "Usuarios pendientes"
+
+#: includes/messages.php:115
+msgid "Thank You"
+msgstr "Gracias"
+
+#: includes/messages.php:109
+msgid "Hello,"
+msgstr "Hola,"
+
+#. translators: %s is for blogname of wp  welcome email subject
+#. translators: %s is for blogname of woo welcome email subject
+#: pw-new-user-approve.php:711 pw-new-user-approve.php:735
+msgid "Your registration is pending for approval - [%s]"
+msgstr "Tu registro está pendiente de aprobación - [%s]"
+
+#: includes/messages.php:113
+msgid "The administrator will review the information that has been submitted after which they will either approve or deny your request. You will receive an email with the instructions on what you will need to do next."
+msgstr "El administrador revisará la información que ha sido enviada, después de lo cual aprobará o denegará tu solicitud. Recibirás un correo electrónico con las instrucciones sobre lo que tendrás que hacer a continuación."
+
+#: includes/messages.php:111
+msgid "Thank you for registering on our site. We have successfully received your request and is currently pending for approval."
+msgstr "Gracias por registrarse en nuestro sitio. Hemos recibido correctamente tu solicitud y actualmente está pendiente de aprobación."
+
+#: includes/admin-approve.php:423
+msgid "Pro Features"
+msgstr "Características Pro"
+
+#. Plugin URI of the plugin
+#: new-user-approve.php
+msgid "http://newuserapprove.com/"
+msgstr "http://newuserapprove.com/"
+
+#. Author URI of the plugin
+#: new-user-approve.php
+msgid "https://newuserapprove.com/"
+msgstr "https://newuserapprove.com/"
+
+#. Description of the plugin
+#: new-user-approve.php
+msgid "Allow administrators to approve users once they register. Only approved users will be allowed to access the site. For support, please go to the <a href=\"http://wordpress.org/support/plugin/new-user-approve\">support forums</a> on wordpress.org."
+msgstr "Permitir a los administradores aprobar a los usuarios una vez que se registran. Solo los usuarios aprobados podrán acceder al sitio. Para soporte, por favor ve a los<a href=\"http://wordpress.org/support/plugin/new-user-approve\">foros de soporte</a> en wordpress.org."
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: new-user-approve.php includes/admin-approve.php:69
+#: includes/admin-approve.php:70 includes/admin-approve.php:72
+#: includes/admin-approve.php:74 pw-new-user-approve.php:94
+msgid "New User Approve"
+msgstr "New User Approve"
+
+#: pw-new-user-approve.php:951
+msgid "<strong>ERROR</strong>: User has not been approved."
+msgstr "<strong>ERROR</strong>: El usuario no ha sido aprobado."
+
+#: pw-new-user-approve.php:918
+msgid "Pending Approval"
+msgstr "Pendiente de aprobación"
+
+#: pw-new-user-approve.php:914
+msgid "Registration successful."
+msgstr "Registro realizado correctamente."
+
+#. translators: %s is for blogname of deined email subject
+#: pw-new-user-approve.php:849
+msgid "[%s] Registration Denied"
+msgstr "[%s] Registro denegado"
+
+#. translators: %s is for blogname of approved email subject
+#: pw-new-user-approve.php:805
+msgid "[%s] Registration Approved"
+msgstr "[%s] Registro aprobado"
+
+#. translators: %s is for admin email
+#: pw-new-user-approve.php:702
+msgid "<strong>ERROR</strong>: Couldn&#8217;t register you... please contact the <a href=\"mailto:%s\">webmaster</a> !"
+msgstr "<strong>ERROR</strong>: No podemos registrarte... por favor, contacta con el <a href=\"mailto:%s\">webmaster</a> !"
+
+#. translators: %s is for blogname of admin notify email subject
+#: pw-new-user-approve.php:638
+msgid "[%s] User Approval"
+msgstr "[%s] Aprobación de usuario"
+
+#: includes/admin-approve.php:70 pw-new-user-approve.php:600 build/index.js:124
+#: src/components/dashboard/tabs.jsx:128
+msgid "Users"
+msgstr "Usuarios"
+
+#: pw-new-user-approve.php:340
+msgid "<strong>ERROR</strong>: Your account has been denied access to this site."
+msgstr "<strong>ERROR</strong>: A tu cuenta se le ha denegado el acceso a este sitio."
+
+#: pw-new-user-approve.php:336
+msgid "<strong>ERROR</strong>: Your account is still pending approval."
+msgstr "<strong>ERROR</strong>: Tu registro aún está pendiente de aprobación."
+
+#: includes/user-list.php:426
+msgid "-- Status --"
+msgstr "-- Estado --"
+
+#: includes/user-list.php:421
+msgid "Access Status"
+msgstr "Estado de acceso"
+
+#: includes/invitation-code.php:1022 build/index.js:124
+#: src/components/dashboard/fetch_users/all-users.jsx:208
+#: src/components/dashboard/fetch_users/approved-users.jsx:170
+#: src/components/dashboard/fetch_users/denied-users.jsx:171
+#: src/components/dashboard/fetch_users/pending-users.jsx:197
+#: src/components/dashboard/recent_users_table.jsx:206
+#: src/components/invitation-code/add-code-subtabs.jsx:1135
+msgid "Actions"
+msgstr "Acciones"
+
+#: includes/admin-approve.php:281 includes/memberpress.php:68
+#: includes/user-list.php:122 includes/user-list.php:286
+#: includes/user-list.php:287
+msgid "Approve"
+msgstr "Aprobar"
+
+#: includes/admin-approve.php:392
+msgid "Approve Users"
+msgstr "Aprobar usuarios"
+
+#: includes/admin-approve.php:394
+msgid "Feedback"
+msgstr "Comentarios"
+
+#: includes/user-list.php:191
+msgid "Filter"
+msgstr "Filtro"
+
+#: includes/user-list.php:434
+msgid "If user has access to sign in or not."
+msgstr "Si el usuario tiene acceso para iniciar sesión o no."
+
+#: includes/admin-approve.php:220
+msgid "Name"
+msgstr "Nombre"
+
+#. translators: %s for new password of user
+#: includes/email-tags.php:405
+msgid "Password: %s"
+msgstr "Contraseña: %s"
+
+#: includes/invitation-code.php:547 includes/invitation-code.php:1021
+#: includes/user-list.php:145 build/index.js:74 build/index.js:124
+#: src/components/dashboard/fetch_users/all-users.jsx:207
+#: src/components/dashboard/fetch_users/approved-users.jsx:169
+#: src/components/dashboard/fetch_users/denied-users.jsx:170
+#: src/components/dashboard/fetch_users/pending-users.jsx:196
+#: src/components/dashboard/recent_users_table.jsx:204
+#: src/components/invitation-code/add-code-subtabs.jsx:850
+#: src/components/invitation-code/add-code-subtabs.jsx:1132
+#: src/components/invitation-code/add-code-subtabs.jsx:1273
+#: src/components/invitation-code/edit-invitation-code.jsx:183
+msgid "Status"
+msgstr "Estado"
+
+#: includes/admin-approve.php:393
+msgid "Support"
+msgstr "Soporte"
+
+#: includes/email-tags.php:278
+msgid "The URL for a user to set/reset their password"
+msgstr "La URL de un usuario para establecer/restablecer su contraseña"
+
+#: includes/email-tags.php:248
+msgid "The user's email address"
+msgstr "El correo electrónico del usuario"
+
+#: includes/email-tags.php:242
+msgid "The user's username on the site as well as the Username label"
+msgstr "El nombre de usuario en el sitio, así como la etiqueta de username"
+
+#: includes/messages.php:86
+msgid "To approve or deny this user access to {sitename} go to"
+msgstr "Para aprobar o denegar el acceso de este usuario a {sitename} ir a"
+
+#: admin/templates/approve.php:6
+msgid "User successfully updated."
+msgstr "Usuario actualizado correctamente."
+
+#: includes/admin-approve.php:219 build/index.js:124
+#: src/components/dashboard/fetch_users/user-roles.jsx:112
+msgid "Username"
+msgstr "Nombre de usuario"
+
+#. translators: %s is for username
+#: includes/email-tags.php:311
+msgid "Username: %s"
+msgstr "Nombre de usuario: %s"
+
+#: includes/user-list.php:195 includes/user-list.php:197
+msgid "View all users"
+msgstr "Ver todos los usuarios"
+
+#: includes/email-tags.php:260
+msgid "Your site URL"
+msgstr "La URL de tu sitio"
+
+#: includes/email-tags.php:254
+msgid "Your site name"
+msgstr "Nombre de tu sitio"
+
+#: includes/admin-approve.php:321 includes/user-list.php:168
+msgid "approved"
+msgstr "aprobado"
+
+#: includes/admin-approve.php:276
+msgid "email:"
+msgstr "correo electrónico:"
+
+#: includes/admin-approve.php:325 includes/user-list.php:172
+msgid "pending"
+msgstr "pendiente"
+
+#: includes/messages.php:84
+msgid "{username} ({user_email}) has requested a username at {sitename}"
+msgstr "{username} ({user_email}) ha solicitado un nombre de usuario en {sitename}"
+
+#: includes/admin-approve.php:221
+msgid "E-mail"
+msgstr "Correo electrónico"
+
+#: includes/admin-approve.php:285 includes/memberpress.php:69
+#: includes/user-list.php:123 includes/user-list.php:289
+#: includes/user-list.php:290
+msgid "Deny"
+msgstr "Denegar"
+
+#: includes/admin-approve.php:323 includes/user-list.php:170
+msgid "denied"
+msgstr "denegado"
+
+#: includes/admin-approve.php:208 includes/admin-approve.php:417
+#: build/index.js:124
+#: src/components/dashboard/fetch_users/approved-users.jsx:153
+msgid "Approved Users"
+msgstr "Usuarios aprobados"
+
+#: includes/admin-approve.php:204 includes/admin-approve.php:419
+#: build/index.js:124 src/components/dashboard/fetch_users/denied-users.jsx:154
+msgid "Denied Users"
+msgstr "Usuarios denegados"
+
+#: includes/email-tags.php:266
+msgid "The URL to approve/deny users"
+msgstr "La URL para aprobar/denegar usuarios"
+
+#: includes/email-tags.php:272
+msgid "The URL to login to the site"
+msgstr "La URL para acceder al sitio"
+
+#: includes/email-tags.php:284
+msgid "Generates the password for the user to add to the email"
+msgstr "Genera la contraseña del usuario para añadir al correo electrónico"
+
+#: includes/messages.php:9
+msgid "You have been approved to access {sitename}"
+msgstr "Has sido aprobado para acceder a {sitename}"
+
+#: includes/messages.php:12
+msgid "To set or reset your password, visit the following address:"
+msgstr "Para establecer o restablecer tu contraseña, visita la siguiente dirección:"
+
+#: includes/messages.php:28
+msgid "You have been denied access to {sitename}."
+msgstr "Has sido denegado para acceder a {sitename}."
+
+#: includes/messages.php:41
+msgid "An email has been sent to the site administrator. The administrator will review the information that has been submitted and either approve or deny your request."
+msgstr "Ha sido enviado un correo electrónico al administrador del sitio. El administrador revisará la información que ha sido enviada y aprobará o denegará tu solicitud."
+
+#: includes/messages.php:43
+msgid "You will receive an email with instructions on what you will need to do next. Thanks for your patience."
+msgstr "Recibirás un correo electrónico con instrucciones sobre lo que debes hacer a continuación. Gracias por tu paciencia."
+
+#: includes/messages.php:71
+msgid "Welcome to {sitename}. This site is accessible to approved users only. To be approved, you must first register."
+msgstr "Bienvenido a {sitename}. Este sitio solo es accesible para usuarios aprobados. Para ser aprobado, primero debes registrarte."
+
+#: includes/messages.php:101
+msgid "After you register, your request will be sent to the site administrator for approval. You will then receive an email with further instructions."
+msgstr "Después de registrarte, tu solicitud será enviada al administrador del sitio para su aprobación. Entonces, recibirás un correo electrónico con más instrucciones."
+
+#. translators: %1$s is for user admin page url and %2$s for hide notice url
+#: includes/admin-approve.php:368
+msgid "You can now update user status on the <a href=\"%1$s\">users admin page</a>. | <a href=\"%2$s\">Hide Notice</a>"
+msgstr "Ahora puedes actualizar el estado del usuario en la <a href=\"%1$s\">página de administración de usuarios</a>. | <a href=\"%2$s\">Ocultar el aviso</a>"
+
+#. translators: %s is for wordpress version
+#: pw-new-user-approve.php:143
+msgid "New User Approve requires WordPress %s or newer."
+msgstr "New User Approve requiere WordPress %s o posterior."
+
+#. translators: %s is for approved singlular and plural
+#: includes/user-list.php:397
+msgid "%s User approved."
+msgid_plural "%s users approved."
+msgstr[0] "%s usuario aprobado."
+msgstr[1] "%s usuarios aprobados."

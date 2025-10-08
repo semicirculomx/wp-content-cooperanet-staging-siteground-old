@@ -1,0 +1,19 @@
+{
+    "name": "conekta/conekta-payment-gateway",
+    "autoload": {
+        "psr-4": {
+            "ConektaPaymentGateway\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "conekta",
+            "email": "engineering@conekta.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "conekta/conekta-php": "7.0.5",
+        "symfony/deprecation-contracts": "^2.2"
+    }
+}

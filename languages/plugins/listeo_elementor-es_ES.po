@@ -1,0 +1,1941 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Listeo Elementor\n"
+"POT-Creation-Date: 2025-05-29 23:10+0200\n"
+"PO-Revision-Date: 2020-12-21 20:01+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: OpenAI Translator Script\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-WPHeader: listeo-elementor.php\n"
+
+#: class-dynamictags.php:20 dynamic-tags/custom-fields-dynamic-tag.php:41
+msgid "Listeo Custom Fields"
+msgstr "Campos personalizados de Listeo"
+
+#: class-widgets.php:293
+msgid "Listeo"
+msgstr "Listeo"
+
+#: class-widgets.php:300
+msgid "Listeo Single Listing"
+msgstr "Listado único de Listeo"
+
+#: dynamic-tags/custom-fields-dynamic-tag.php:131
+msgid "Custom Field"
+msgstr "Campo personalizado"
+
+#: widgets/class-address-box.php:58
+msgid "Address box"
+msgstr "Cuadro de dirección"
+
+#: widgets/class-address-box.php:109 widgets/class-alertbox.php:109
+#: widgets/class-flip-banner.php:111 widgets/class-headline.php:105
+#: widgets/class-home-banner-boxed.php:115
+#: widgets/class-home-banner-simple-slider.php:115
+#: widgets/class-home-banner-simple-slider.php:323
+#: widgets/class-home-banner-slider.php:115
+#: widgets/class-home-banner-slider.php:295 widgets/class-home-banner.php:108
+#: widgets/class-home-search-map.php:132
+#: widgets/class-home-search-slider.php:121
+#: widgets/class-home-search-slider.php:204 widgets/class-iconbox.php:121
+#: widgets/class-iconbox.php:141 widgets/class-iconbox.php:143
+#: widgets/class-imagebox.php:115 widgets/class-listings-map.php:112
+#: widgets/class-logo-slider.php:109 widgets/class-pricing-table-woo.php:125
+#: widgets/class-pricing-table.php:118 widgets/class-pricing-table.php:134
+#: widgets/class-reviews-carousel.php:132 widgets/class-tax-box.php:112
+#: widgets/class-tax-carousel.php:125 widgets/class-tax-gallery.php:125
+#: widgets/class-tax-grid.php:112 widgets/class-tax-list.php:110
+#: widgets/class-tax-wide.php:132 widgets/class-text-typed.php:111
+#: widgets/class-woo-tax-grid.php:112
+#: widgets/single/class-listing-bookmarks.php:121
+#: widgets/single/class-listing-calendar.php:121
+#: widgets/single/class-listing-claim.php:121
+#: widgets/single/class-listing-custom-field.php:121
+#: widgets/single/class-listing-custom-fields.php:121
+#: widgets/single/class-listing-faq.php:121
+#: widgets/single/class-listing-gallery.php:121
+#: widgets/single/class-listing-google-reviews.php:121
+#: widgets/single/class-listing-grid-gallery.php:121
+#: widgets/single/class-listing-map.php:121
+#: widgets/single/class-listing-other-listings.php:121
+#: widgets/single/class-listing-pricing-menu.php:121
+#: widgets/single/class-listing-related.php:121
+#: widgets/single/class-listing-reviews.php:121
+#: widgets/single/class-listing-sidebar.php:121
+#: widgets/single/class-listing-single-navigation.php:121
+#: widgets/single/class-listing-socials.php:121
+#: widgets/single/class-listing-store-carousel.php:121
+#: widgets/single/class-listing-tax-checkboxes.php:121
+#: widgets/single/class-listing-title.php:121
+#: widgets/single/class-listing-verified.php:121
+#: widgets/single/class-listing-video.php:121
+msgid "Content"
+msgstr "Contenido"
+
+#: widgets/class-address-box.php:115
+msgid "Address"
+msgstr "Dirección"
+
+#: widgets/class-address-box.php:118
+msgid "Enter your Address & details"
+msgstr "Introduce tu dirección y detalles"
+
+#: widgets/class-address-box.php:125
+msgid "Map Marker Latitude"
+msgstr "Latitud del marcador del mapa"
+
+#: widgets/class-address-box.php:132
+msgid "Map Marker Longitude"
+msgstr "Longitud del marcador del mapa"
+
+#: widgets/class-address-box.php:139 widgets/class-flip-banner.php:150
+#: widgets/class-imagebox.php:139
+msgid "Choose Background Image"
+msgstr "Elige imagen de fondo"
+
+#: widgets/class-address-box.php:170
+msgid "Street View"
+msgstr "Vista de calle"
+
+#: widgets/class-alertbox.php:58
+msgid "Alert box"
+msgstr "Cuadro de alerta"
+
+#: widgets/class-alertbox.php:115
+msgid "Message"
+msgstr "Mensaje"
+
+#: widgets/class-alertbox.php:118
+msgid "Enter your notification text"
+msgstr "Introduce tu texto de notificación"
+
+#: widgets/class-alertbox.php:125
+msgid "Notice type tag "
+msgstr "Etiqueta de tipo de notificación"
+
+#: widgets/class-alertbox.php:129
+msgid "Success"
+msgstr "Éxito"
+
+#: widgets/class-alertbox.php:130
+msgid "Error"
+msgstr "Error"
+
+#: widgets/class-alertbox.php:131
+msgid "Warning"
+msgstr "Advertencia"
+
+#: widgets/class-alertbox.php:132
+msgid "Notice"
+msgstr "Aviso"
+
+#: widgets/class-dokan-vendors-carousel.php:62
+msgid "Listeo Dokan Vendors Carousel"
+msgstr "Carrusel de vendedores de Listeo Dokan"
+
+#: widgets/class-dokan-vendors-carousel.php:128
+#: widgets/class-dokan-vendors-grid.php:128
+#: widgets/class-listings-carousel.php:121 widgets/class-listings-wide.php:128
+#: widgets/class-post-grid.php:116 widgets/class-testimonials.php:108
+#: widgets/class-woo-products-carousel.php:128
+#: widgets/class-woo-products-grid.php:121
+msgid "Query"
+msgstr "Consulta"
+
+#: widgets/class-dokan-vendors-carousel.php:163
+#: widgets/class-dokan-vendors-grid.php:163
+msgid "Vendors to display"
+msgstr "Vendedores a mostrar"
+
+#: widgets/class-dokan-vendors-carousel.php:176
+#: widgets/class-dokan-vendors-grid.php:176
+#: widgets/class-listings-carousel.php:141 widgets/class-listings-wide.php:148
+#: widgets/class-listings.php:140 widgets/class-post-grid.php:136
+#: widgets/class-pricing-table-woo.php:133 widgets/class-tax-list.php:228
+#: widgets/class-testimonials.php:128
+#: widgets/class-woo-products-carousel.php:177
+#: widgets/class-woo-products-grid.php:168
+msgid "Order by"
+msgstr "Ordenar por"
+
+#: widgets/class-dokan-vendors-carousel.php:180
+#: widgets/class-dokan-vendors-grid.php:180
+#: widgets/class-listings-carousel.php:145 widgets/class-listings-wide.php:152
+#: widgets/class-post-grid.php:140 widgets/class-testimonials.php:132
+#: widgets/class-woo-products-carousel.php:181
+#: widgets/class-woo-products-grid.php:172
+msgid "No order"
+msgstr "Sin orden"
+
+#: widgets/class-dokan-vendors-carousel.php:181
+#: widgets/class-dokan-vendors-grid.php:181
+#: widgets/class-listings-carousel.php:146 widgets/class-listings-wide.php:153
+#: widgets/class-listings.php:150 widgets/class-post-grid.php:141
+#: widgets/class-testimonials.php:133
+#: widgets/class-woo-products-carousel.php:182
+#: widgets/class-woo-products-grid.php:173
+msgid "Order by post id. "
+msgstr "Ordenar por ID de publicación."
+
+#: widgets/class-dokan-vendors-carousel.php:182
+#: widgets/class-dokan-vendors-grid.php:182
+#: widgets/class-listings-carousel.php:147 widgets/class-listings-wide.php:154
+#: widgets/class-listings.php:151 widgets/class-post-grid.php:142
+#: widgets/class-testimonials.php:134
+#: widgets/class-woo-products-carousel.php:183
+#: widgets/class-woo-products-grid.php:174
+msgid "Order by author."
+msgstr "Ordenar por autor."
+
+#: widgets/class-dokan-vendors-carousel.php:183
+#: widgets/class-dokan-vendors-grid.php:183
+#: widgets/class-listings-carousel.php:148 widgets/class-listings-wide.php:155
+#: widgets/class-listings.php:152 widgets/class-post-grid.php:143
+#: widgets/class-testimonials.php:135
+#: widgets/class-woo-products-carousel.php:184
+#: widgets/class-woo-products-grid.php:175
+msgid "Order by title."
+msgstr "Ordenar por título."
+
+#: widgets/class-dokan-vendors-carousel.php:184
+#: widgets/class-dokan-vendors-grid.php:184
+#: widgets/class-listings-carousel.php:149 widgets/class-listings-wide.php:156
+#: widgets/class-listings.php:153 widgets/class-post-grid.php:144
+#: widgets/class-testimonials.php:136
+#: widgets/class-woo-products-carousel.php:185
+#: widgets/class-woo-products-grid.php:176
+msgid " Order by post name (post slug)."
+msgstr "Ordenar por nombre de publicación (slug de publicación)."
+
+#: widgets/class-dokan-vendors-carousel.php:185
+#: widgets/class-dokan-vendors-grid.php:185
+#: widgets/class-listings-carousel.php:150 widgets/class-listings-wide.php:157
+#: widgets/class-post-grid.php:145 widgets/class-testimonials.php:137
+#: widgets/class-woo-products-carousel.php:186
+#: widgets/class-woo-products-grid.php:177
+msgid " Order by post type."
+msgstr "Ordenar por tipo de publicación."
+
+#: widgets/class-dokan-vendors-carousel.php:186
+#: widgets/class-dokan-vendors-grid.php:186
+#: widgets/class-listings-carousel.php:151 widgets/class-listings-wide.php:158
+#: widgets/class-listings.php:144 widgets/class-post-grid.php:146
+#: widgets/class-testimonials.php:138
+#: widgets/class-woo-products-carousel.php:187
+#: widgets/class-woo-products-grid.php:178
+msgid " Order by date."
+msgstr "Ordenar por fecha."
+
+#: widgets/class-dokan-vendors-carousel.php:187
+#: widgets/class-dokan-vendors-grid.php:187
+#: widgets/class-listings-carousel.php:152 widgets/class-listings-wide.php:159
+#: widgets/class-listings.php:154 widgets/class-post-grid.php:147
+#: widgets/class-testimonials.php:139
+#: widgets/class-woo-products-carousel.php:188
+#: widgets/class-woo-products-grid.php:179
+msgid " Order by last modified date."
+msgstr "Ordenar por fecha de última modificación."
+
+#: widgets/class-dokan-vendors-carousel.php:188
+#: widgets/class-dokan-vendors-grid.php:188
+#: widgets/class-listings-carousel.php:153 widgets/class-listings-wide.php:160
+#: widgets/class-listings.php:155 widgets/class-post-grid.php:148
+#: widgets/class-testimonials.php:140
+#: widgets/class-woo-products-carousel.php:189
+#: widgets/class-woo-products-grid.php:180
+msgid " Order by post/page parent id."
+msgstr "Ordenar por ID de padre de publicación/página."
+
+#: widgets/class-dokan-vendors-carousel.php:189
+#: widgets/class-dokan-vendors-grid.php:189
+#: widgets/class-listings-carousel.php:154 widgets/class-listings-wide.php:161
+#: widgets/class-listings.php:145 widgets/class-post-grid.php:149
+#: widgets/class-testimonials.php:141
+#: widgets/class-woo-products-carousel.php:190
+#: widgets/class-woo-products-grid.php:181
+msgid " Random order."
+msgstr "Orden aleatorio."
+
+#: widgets/class-dokan-vendors-carousel.php:190
+#: widgets/class-dokan-vendors-grid.php:190
+#: widgets/class-listings-carousel.php:155 widgets/class-listings-wide.php:162
+#: widgets/class-listings.php:156 widgets/class-post-grid.php:150
+#: widgets/class-testimonials.php:142
+#: widgets/class-woo-products-carousel.php:191
+#: widgets/class-woo-products-grid.php:182
+msgid " Order by number of commen"
+msgstr "Ordenar por número de comentarios"
+
+#: widgets/class-dokan-vendors-carousel.php:198
+#: widgets/class-dokan-vendors-grid.php:198
+#: widgets/class-listings-carousel.php:164 widgets/class-listings-wide.php:171
+#: widgets/class-listings.php:165 widgets/class-post-grid.php:158
+#: widgets/class-tax-list.php:243 widgets/class-testimonials.php:150
+#: widgets/class-woo-products-carousel.php:199
+#: widgets/class-woo-products-grid.php:190
+msgid "Order"
+msgstr "Ordenar"
+
+#: widgets/class-dokan-vendors-carousel.php:202
+#: widgets/class-dokan-vendors-grid.php:202
+#: widgets/class-listings-carousel.php:168 widgets/class-listings-wide.php:175
+#: widgets/class-listings.php:169 widgets/class-post-grid.php:162
+#: widgets/class-tax-list.php:247 widgets/class-testimonials.php:154
+#: widgets/class-woo-products-carousel.php:203
+#: widgets/class-woo-products-grid.php:194
+msgid "Descending"
+msgstr "Descendente"
+
+#: widgets/class-dokan-vendors-carousel.php:203
+#: widgets/class-dokan-vendors-grid.php:203
+#: widgets/class-listings-carousel.php:169 widgets/class-listings-wide.php:176
+#: widgets/class-listings.php:170 widgets/class-post-grid.php:163
+#: widgets/class-tax-list.php:248 widgets/class-testimonials.php:155
+#: widgets/class-woo-products-carousel.php:204
+#: widgets/class-woo-products-grid.php:195
+msgid "Ascending. "
+msgstr "Ascendente."
+
+#: widgets/class-dokan-vendors-carousel.php:213
+#: widgets/class-dokan-vendors-grid.php:213
+msgid "Search string"
+msgstr "Cadena de búsqueda"
+
+#: widgets/class-dokan-vendors-carousel.php:216
+#: widgets/class-dokan-vendors-grid.php:216
+msgid "Show vendors matching search"
+msgstr "Mostrar vendedores que coincidan con la búsqueda"
+
+#: widgets/class-dokan-vendors-carousel.php:229
+#: widgets/class-dokan-vendors-grid.php:241
+msgid "Include Only Stores"
+msgstr "Incluir solo tiendas"
+
+#: widgets/class-dokan-vendors-carousel.php:245
+#: widgets/class-dokan-vendors-grid.php:257
+msgid "Show only stores with products"
+msgstr "Mostrar solo tiendas con productos"
+
+#: widgets/class-dokan-vendors-carousel.php:247
+#: widgets/class-dokan-vendors-carousel.php:259
+#: widgets/class-dokan-vendors-carousel.php:280
+#: widgets/class-dokan-vendors-carousel.php:294
+#: widgets/class-dokan-vendors-grid.php:259
+#: widgets/class-dokan-vendors-grid.php:271
+#: widgets/class-dokan-vendors-grid.php:292
+#: widgets/class-dokan-vendors-grid.php:306 widgets/class-headline.php:182
+#: widgets/class-home-banner-simple-slider.php:141
+#: widgets/class-home-banner-simple-slider.php:162
+#: widgets/class-home-banner-simple-slider.php:346
+#: widgets/class-home-banner-slider.php:141
+#: widgets/class-home-banner-slider.php:227
+#: widgets/class-home-banner-slider.php:317 widgets/class-home-banner.php:330
+#: widgets/class-home-search-slider.php:234 widgets/class-imagebox.php:197
+#: widgets/class-listings-carousel.php:183
+#: widgets/class-listings-carousel.php:197
+#: widgets/class-listings-carousel.php:365
+#: widgets/class-listings-carousel.php:386
+#: widgets/class-listings-carousel.php:414 widgets/class-listings-wide.php:341
+#: widgets/class-listings-wide.php:365 widgets/class-listings.php:323
+#: widgets/class-listings.php:396 widgets/class-post-grid.php:235
+#: widgets/class-post-grid.php:246 widgets/class-post-grid.php:257
+#: widgets/class-post-grid.php:268 widgets/class-reviews-carousel.php:196
+#: widgets/class-tax-box.php:181 widgets/class-tax-box.php:195
+#: widgets/class-tax-carousel.php:196 widgets/class-tax-carousel.php:210
+#: widgets/class-tax-carousel.php:223 widgets/class-tax-gallery.php:206
+#: widgets/class-tax-gallery.php:220 widgets/class-tax-gallery.php:233
+#: widgets/class-tax-grid.php:138 widgets/class-tax-grid.php:235
+#: widgets/class-tax-grid.php:249 widgets/class-tax-list.php:285
+#: widgets/class-tax-wide.php:203 widgets/class-tax-wide.php:217
+#: widgets/class-tax-wide.php:230 widgets/class-testimonials.php:194
+#: widgets/class-testimonials.php:205 widgets/class-testimonials.php:216
+#: widgets/class-woo-products-carousel.php:292
+#: widgets/class-woo-products-carousel.php:306
+#: widgets/class-woo-products-grid.php:272
+#: widgets/class-woo-products-grid.php:286 widgets/class-woo-tax-grid.php:181
+#: widgets/class-woo-tax-grid.php:195
+#: widgets/single/class-listing-calendar.php:130
+#: widgets/single/class-listing-map.php:131
+#: widgets/single/class-listing-pricing-menu.php:131
+#: widgets/single/class-listing-socials.php:131
+#: widgets/single/class-listing-tax-checkboxes.php:143
+msgid "Show"
+msgstr "Mostrar"
+
+#: widgets/class-dokan-vendors-carousel.php:248
+#: widgets/class-dokan-vendors-carousel.php:260
+#: widgets/class-dokan-vendors-carousel.php:281
+#: widgets/class-dokan-vendors-carousel.php:295
+#: widgets/class-dokan-vendors-grid.php:260
+#: widgets/class-dokan-vendors-grid.php:272
+#: widgets/class-dokan-vendors-grid.php:293
+#: widgets/class-dokan-vendors-grid.php:307 widgets/class-headline.php:183
+#: widgets/class-home-banner-simple-slider.php:142
+#: widgets/class-home-banner-simple-slider.php:163
+#: widgets/class-home-banner-simple-slider.php:347
+#: widgets/class-home-banner-slider.php:142
+#: widgets/class-home-banner-slider.php:228
+#: widgets/class-home-banner-slider.php:318 widgets/class-home-banner.php:331
+#: widgets/class-home-search-slider.php:235 widgets/class-imagebox.php:198
+#: widgets/class-listings-carousel.php:186
+#: widgets/class-listings-carousel.php:198
+#: widgets/class-listings-carousel.php:366
+#: widgets/class-listings-carousel.php:387
+#: widgets/class-listings-carousel.php:415 widgets/class-listings-wide.php:342
+#: widgets/class-listings-wide.php:366 widgets/class-listings.php:324
+#: widgets/class-listings.php:397 widgets/class-post-grid.php:236
+#: widgets/class-post-grid.php:247 widgets/class-post-grid.php:258
+#: widgets/class-post-grid.php:269 widgets/class-reviews-carousel.php:197
+#: widgets/class-tax-box.php:182 widgets/class-tax-box.php:196
+#: widgets/class-tax-carousel.php:197 widgets/class-tax-carousel.php:211
+#: widgets/class-tax-carousel.php:224 widgets/class-tax-gallery.php:207
+#: widgets/class-tax-gallery.php:221 widgets/class-tax-gallery.php:234
+#: widgets/class-tax-grid.php:139 widgets/class-tax-grid.php:236
+#: widgets/class-tax-grid.php:250 widgets/class-tax-list.php:286
+#: widgets/class-tax-wide.php:204 widgets/class-tax-wide.php:218
+#: widgets/class-tax-wide.php:231 widgets/class-testimonials.php:195
+#: widgets/class-testimonials.php:206 widgets/class-testimonials.php:217
+#: widgets/class-woo-products-carousel.php:293
+#: widgets/class-woo-products-carousel.php:307
+#: widgets/class-woo-products-grid.php:273
+#: widgets/class-woo-products-grid.php:287 widgets/class-woo-tax-grid.php:182
+#: widgets/class-woo-tax-grid.php:196
+#: widgets/single/class-listing-calendar.php:131
+#: widgets/single/class-listing-map.php:132
+#: widgets/single/class-listing-pricing-menu.php:132
+#: widgets/single/class-listing-socials.php:132
+#: widgets/single/class-listing-tax-checkboxes.php:144
+msgid "Hide"
+msgstr "Ocultar"
+
+#: widgets/class-dokan-vendors-carousel.php:257
+#: widgets/class-dokan-vendors-grid.php:269
+#: widgets/class-listings-carousel.php:363 widgets/class-listings-wide.php:339
+#: widgets/class-listings.php:321
+msgid "Show only featured listings"
+msgstr "Mostrar solo listados destacados"
+
+#: widgets/class-dokan-vendors-carousel.php:270
+#: widgets/class-dokan-vendors-grid.php:282
+#: widgets/class-listings-carousel.php:376 widgets/class-listings-wide.php:352
+#: widgets/class-woo-products-carousel.php:282
+#: widgets/class-woo-products-grid.php:262
+msgid "Settings"
+msgstr "Configuraciones"
+
+#: widgets/class-dokan-vendors-carousel.php:278
+#: widgets/class-dokan-vendors-grid.php:290
+#: widgets/class-listings-carousel.php:384
+#: widgets/class-woo-products-carousel.php:290
+#: widgets/class-woo-products-grid.php:270
+msgid "Show fullwidth slider"
+msgstr "Mostrar slider de ancho completo"
+
+#: widgets/class-dokan-vendors-carousel.php:292
+#: widgets/class-dokan-vendors-grid.php:304
+#: widgets/class-home-search-slider.php:232
+#: widgets/class-listings-carousel.php:412 widgets/class-listings-wide.php:363
+#: widgets/class-reviews-carousel.php:194 widgets/class-tax-carousel.php:221
+#: widgets/class-tax-gallery.php:231 widgets/class-tax-grid.php:136
+#: widgets/class-tax-wide.php:228 widgets/class-woo-products-carousel.php:304
+#: widgets/class-woo-products-grid.php:284
+msgid "Auto Play"
+msgstr "Reproducción automática"
+
+#: widgets/class-dokan-vendors-carousel.php:306
+#: widgets/class-dokan-vendors-grid.php:318
+#: widgets/class-home-search-slider.php:246
+#: widgets/class-listings-carousel.php:426 widgets/class-listings-wide.php:377
+#: widgets/class-reviews-carousel.php:207 widgets/class-tax-carousel.php:235
+#: widgets/class-tax-gallery.php:245 widgets/class-tax-grid.php:150
+#: widgets/class-tax-wide.php:242 widgets/class-woo-products-carousel.php:318
+#: widgets/class-woo-products-grid.php:298
+msgid "Auto Play Speed"
+msgstr "Velocidad de reproducción automática"
+
+#: widgets/class-dokan-vendors-carousel.php:308
+#: widgets/class-dokan-vendors-grid.php:320 widgets/class-headline.php:120
+#: widgets/class-home-banner-boxed.php:179
+#: widgets/class-home-banner-simple-slider.php:130
+#: widgets/class-home-banner-slider.php:130 widgets/class-home-banner.php:123
+#: widgets/class-home-search-slider.php:248
+#: widgets/class-listings-carousel.php:428 widgets/class-listings-wide.php:379
+#: widgets/class-reviews-carousel.php:168
+#: widgets/class-reviews-carousel.php:209 widgets/class-tax-carousel.php:237
+#: widgets/class-tax-gallery.php:247 widgets/class-tax-grid.php:152
+#: widgets/class-tax-wide.php:244 widgets/class-woo-products-carousel.php:320
+#: widgets/class-woo-products-grid.php:300
+msgid "Subtitle"
+msgstr "Subtítulo"
+
+#: widgets/class-dokan-vendors-carousel.php:455
+#: widgets/class-dokan-vendors-grid.php:458 widgets/class-listings.php:146
+#: widgets/class-pricing-table.php:241
+msgid "Featured"
+msgstr "Destacado"
+
+#: widgets/class-dokan-vendors-carousel.php:463
+#: widgets/class-dokan-vendors-grid.php:466
+msgid "Store is Open"
+msgstr "La tienda está abierta"
+
+#: widgets/class-dokan-vendors-carousel.php:463
+#: widgets/class-dokan-vendors-grid.php:466
+msgid "Open"
+msgstr "Abierto"
+
+#: widgets/class-dokan-vendors-carousel.php:465
+#: widgets/class-dokan-vendors-grid.php:468
+msgid "Store is Closed"
+msgstr "La tienda está cerrada"
+
+#: widgets/class-dokan-vendors-carousel.php:465
+#: widgets/class-dokan-vendors-grid.php:468
+msgid "Closed"
+msgstr "Cerrado"
+
+#: widgets/class-dokan-vendors-grid.php:62
+msgid "Listeo Dokan Vendors Grid"
+msgstr "Carrusel de tiendas de Listeo Dokan"
+
+#: widgets/class-dokan-vendors-grid.php:227
+#: widgets/class-woo-products-carousel.php:227
+#: widgets/class-woo-products-grid.php:207
+msgid "Show only from  categories"
+msgstr "Mostrar solo de categorías"
+
+#: widgets/class-flip-banner.php:58
+msgid "Flip Banner"
+msgstr "Voltear banner"
+
+#: widgets/class-flip-banner.php:118
+msgid "Front text"
+msgstr "Texto frontal"
+
+#: widgets/class-flip-banner.php:120 widgets/class-headline.php:112
+#: widgets/class-headline.php:114 widgets/class-home-banner-boxed.php:171
+#: widgets/class-home-banner-simple-slider.php:122
+#: widgets/class-home-banner-slider.php:122 widgets/class-home-banner.php:115
+#: widgets/class-iconbox.php:128 widgets/class-iconbox.php:130
+#: widgets/class-pricing-table-woo.php:140 widgets/class-pricing-table.php:125
+#: widgets/class-pricing-table.php:127 widgets/class-pricing-table.php:136
+#: widgets/class-tax-list.php:121 widgets/class-tax-list.php:123
+#: widgets/class-text-typed.php:118
+msgid "Title"
+msgstr "Título"
+
+#: widgets/class-flip-banner.php:126
+msgid "Flipped text"
+msgstr "Texto volteado"
+
+#: widgets/class-flip-banner.php:128
+msgid "Text after hover"
+msgstr "Texto después de pasar el cursor"
+
+#: widgets/class-flip-banner.php:135 widgets/class-iconbox.php:153
+#: widgets/class-imagebox.php:123
+msgid "Link"
+msgstr "Enlace"
+
+#: widgets/class-flip-banner.php:137
+#: widgets/class-home-banner-simple-slider.php:259
+#: widgets/class-iconbox.php:155 widgets/class-imagebox.php:125
+#: widgets/class-pricing-table-woo.php:164 widgets/class-pricing-table.php:170
+msgid "https://your-link.com"
+msgstr "https://tu-enlace.com"
+
+#: widgets/class-flip-banner.php:162
+msgid "Overlay Color"
+msgstr "Color de superposición"
+
+#: widgets/class-flip-banner.php:173
+msgid "Overlay Opacity"
+msgstr "Opacidad de superposición"
+
+#: widgets/class-headline.php:58
+msgid "Headline"
+msgstr "Encabezado"
+
+#: widgets/class-headline.php:131 widgets/class-iconbox.php:170
+msgid "Style Section"
+msgstr "Estilo de sección"
+
+#: widgets/class-headline.php:139
+msgid "Element tag "
+msgstr "Etiqueta de elemento"
+
+#: widgets/class-headline.php:143
+msgid "H1"
+msgstr "H1"
+
+#: widgets/class-headline.php:144
+msgid "H2"
+msgstr "H2"
+
+#: widgets/class-headline.php:145
+msgid "H3"
+msgstr "H3"
+
+#: widgets/class-headline.php:146
+msgid "H4"
+msgstr "H4"
+
+#: widgets/class-headline.php:147
+msgid "H5"
+msgstr "H5"
+
+#: widgets/class-headline.php:156
+msgid "Text align"
+msgstr "Alineación de texto"
+
+#: widgets/class-headline.php:160
+#: widgets/class-home-banner-simple-slider.php:243
+#: widgets/class-home-banner-slider.php:243 widgets/class-home-banner.php:227
+#: widgets/class-text-typed.php:178
+msgid "Left"
+msgstr "Izquierda"
+
+#: widgets/class-headline.php:164
+#: widgets/class-home-banner-simple-slider.php:242
+#: widgets/class-home-banner-slider.php:242 widgets/class-home-banner.php:226
+#: widgets/class-text-typed.php:182
+msgid "Center"
+msgstr "Centro"
+
+#: widgets/class-headline.php:168 widgets/class-text-typed.php:186
+msgid "Right"
+msgstr "Derecha"
+
+#: widgets/class-headline.php:180
+msgid "With Border"
+msgstr "Con borde"
+
+#: widgets/class-home-banner-boxed.php:63
+msgid "Home Search Banner Boxed"
+msgstr "Banner de búsqueda en casa en caja"
+
+#: widgets/class-home-banner-boxed.php:122
+#: widgets/class-home-banner-simple-slider.php:173
+#: widgets/class-home-banner-slider.php:162 widgets/class-home-banner.php:155
+#: widgets/class-home-search-map.php:141
+#: widgets/class-home-search-slider.php:130 widgets/class-listings-map.php:134
+msgid "Form source "
+msgstr "Fuente de formulario"
+
+#: widgets/class-home-banner-boxed.php:133
+#: widgets/class-home-banner-simple-slider.php:185
+#: widgets/class-home-banner-slider.php:174 widgets/class-home-banner.php:168
+#: widgets/class-home-search-map.php:153
+#: widgets/class-home-search-slider.php:142 widgets/class-listings-map.php:147
+msgid "Form action "
+msgstr "Acción del formulario"
+
+#: widgets/class-home-banner-boxed.php:136
+#: widgets/class-home-banner-simple-slider.php:188
+#: widgets/class-home-banner-slider.php:177
+#: widgets/class-home-search-map.php:156
+#: widgets/class-home-search-slider.php:145 widgets/class-tax-box.php:298
+msgid "Listing"
+msgstr "Listado"
+
+#: widgets/class-home-banner-boxed.php:137
+#: widgets/class-home-banner-simple-slider.php:189
+#: widgets/class-home-banner-slider.php:178 widgets/class-home-banner.php:172
+#: widgets/class-home-search-map.php:157
+#: widgets/class-home-search-slider.php:146 widgets/class-listings-map.php:151
+msgid "Page"
+msgstr "Página"
+
+#: widgets/class-home-banner-boxed.php:138
+#: widgets/class-home-banner-simple-slider.php:190
+#: widgets/class-home-banner-slider.php:179
+#: widgets/class-home-search-map.php:159
+#: widgets/class-home-search-slider.php:148
+msgid "Custom"
+msgstr "Personalizado"
+
+#: widgets/class-home-banner-boxed.php:146
+#: widgets/class-home-banner-simple-slider.php:198
+#: widgets/class-home-banner-slider.php:187 widgets/class-home-banner.php:181
+#: widgets/class-home-search-map.php:169
+#: widgets/class-home-search-slider.php:158 widgets/class-listings-map.php:160
+msgid "Custom action "
+msgstr "Acción personalizada"
+
+#: widgets/class-home-banner-boxed.php:158
+#: widgets/class-home-banner-simple-slider.php:210
+#: widgets/class-home-banner-slider.php:199 widgets/class-home-banner.php:193
+#: widgets/class-home-search-map.php:181
+#: widgets/class-home-search-slider.php:170 widgets/class-listings-map.php:172
+msgid "Page "
+msgstr "Página"
+
+#: widgets/class-home-banner-boxed.php:173
+#: widgets/class-home-banner-simple-slider.php:124
+#: widgets/class-home-banner-slider.php:124 widgets/class-home-banner.php:117
+#: widgets/class-text-typed.php:120
+msgid "Find Nearby Attractions"
+msgstr "Encontrar atracciones cercanas"
+
+#: widgets/class-home-banner-boxed.php:181
+#: widgets/class-home-banner-simple-slider.php:132
+#: widgets/class-home-banner-slider.php:132 widgets/class-home-banner.php:125
+msgid "Explore top-rated attractions, activities and more!"
+msgstr "¡Explora las atracciones, actividades y más de mejor calificación!"
+
+#: widgets/class-home-banner-boxed.php:188
+#: widgets/class-home-banner-simple-slider.php:139
+#: widgets/class-home-banner-slider.php:139 widgets/class-home-banner.php:132
+#: widgets/class-text-typed.php:128
+msgid "Enable Type words effect"
+msgstr "Activar efecto de palabras escritas"
+
+#: widgets/class-home-banner-boxed.php:190 widgets/class-home-banner.php:134
+#: widgets/class-listings-map.php:121 widgets/class-text-typed.php:130
+#: widgets/single/class-listing-title.php:130
+#: widgets/single/class-listing-title.php:142
+#: widgets/single/class-listing-title.php:155
+#: widgets/single/class-listing-title.php:168
+#: widgets/single/class-listing-title.php:180
+msgid "On"
+msgstr "Activado"
+
+#: widgets/class-home-banner-boxed.php:191 widgets/class-home-banner.php:135
+#: widgets/class-listings-map.php:122 widgets/class-text-typed.php:131
+#: widgets/single/class-listing-title.php:131
+#: widgets/single/class-listing-title.php:143
+#: widgets/single/class-listing-title.php:156
+#: widgets/single/class-listing-title.php:169
+#: widgets/single/class-listing-title.php:181
+msgid "Off"
+msgstr "Desactivado"
+
+#: widgets/class-home-banner-boxed.php:200
+#: widgets/class-home-banner-simple-slider.php:151
+#: widgets/class-home-banner-slider.php:151 widgets/class-home-banner.php:144
+#: widgets/class-text-typed.php:140
+msgid "Text to displayed in \"typed\" section, separate by coma"
+msgstr "Texto a mostrar en la sección \"escrita\", separar por coma"
+
+#: widgets/class-home-banner-boxed.php:203
+#: widgets/class-home-banner-simple-slider.php:154
+#: widgets/class-home-banner-slider.php:154 widgets/class-home-banner.php:147
+#: widgets/class-text-typed.php:143
+msgid "Attractions, Restaurants, Hotels"
+msgstr "Atracciones, Restaurantes, Hoteles"
+
+#: widgets/class-home-banner-boxed.php:212
+#: widgets/class-home-banner-simple-slider.php:286
+#: widgets/class-home-banner-slider.php:258 widgets/class-home-banner.php:242
+msgid "Background"
+msgstr "Fondo"
+
+#: widgets/class-home-banner-boxed.php:220 widgets/class-home-banner.php:278
+msgid "Background Overlay type"
+msgstr "Tipo de superposición de fondo"
+
+#: widgets/class-home-banner-boxed.php:224 widgets/class-home-banner.php:282
+msgid "None"
+msgstr "Ninguno"
+
+#: widgets/class-home-banner-boxed.php:225 widgets/class-home-banner.php:283
+msgid "Solid color"
+msgstr "Color sólido"
+
+#: widgets/class-home-banner-boxed.php:226 widgets/class-home-banner.php:284
+msgid "Gradient"
+msgstr "Degradado"
+
+#: widgets/class-home-banner-boxed.php:236
+#: widgets/class-home-banner-boxed.php:252 widgets/class-home-banner.php:294
+#: widgets/class-home-banner.php:310
+msgid "Overlay on homepage search banner"
+msgstr "Superposición en el banner de búsqueda de la página principal"
+
+#: widgets/class-home-banner-simple-slider.php:63
+msgid "Home Search Simple Slider"
+msgstr "Slider simple para búsqueda en casa"
+
+#: widgets/class-home-banner-simple-slider.php:160
+msgid "Hide Listing Type selection"
+msgstr "Ocultar selección de tipo de listado"
+
+#: widgets/class-home-banner-simple-slider.php:222
+#: widgets/class-home-banner-slider.php:211 widgets/class-home-banner.php:206
+#: widgets/class-text-typed.php:162
+msgid "Title Color"
+msgstr "Color del título"
+
+#: widgets/class-home-banner-simple-slider.php:238
+#: widgets/class-home-banner-slider.php:238 widgets/class-home-banner.php:222
+msgid "Text alignment "
+msgstr "Alineación del texto"
+
+#: widgets/class-home-banner-simple-slider.php:257
+msgid "Button"
+msgstr "Botón"
+
+#: widgets/class-home-banner-simple-slider.php:274
+msgid "Button Text"
+msgstr "Texto del botón"
+
+#: widgets/class-home-banner-simple-slider.php:276
+#: widgets/class-home-banner-simple-slider.php:277
+msgid "Search"
+msgstr "Buscar"
+
+#: widgets/class-home-banner-simple-slider.php:312
+#: widgets/class-home-banner-slider.php:284
+#: widgets/class-home-search-slider.php:185
+msgid "Title first line"
+msgstr "Primera línea del título"
+
+#: widgets/class-home-banner-simple-slider.php:314
+#: widgets/class-home-banner-slider.php:286
+#: widgets/class-home-search-slider.php:187
+#: widgets/class-home-search-slider.php:196
+#: widgets/single/class-listing-single-navigation.php:134
+msgid "List Title"
+msgstr "Título de la lista"
+
+#: widgets/class-home-banner-simple-slider.php:332
+#: widgets/class-home-banner-slider.php:304
+#: widgets/class-home-search-slider.php:214
+msgid "Slides"
+msgstr "Diapositivas"
+
+#: widgets/class-home-banner-simple-slider.php:344
+#: widgets/class-home-banner-slider.php:315 widgets/class-home-banner.php:328
+msgid "Show Featured Categories"
+msgstr "Mostrar categorías destacadas"
+
+#: widgets/class-home-banner-simple-slider.php:357
+#: widgets/class-home-banner-slider.php:328 widgets/class-home-banner.php:341
+msgid "Show in Featured Categories this terms"
+msgstr "Mostrar en categorías destacadas estos términos"
+
+#: widgets/class-home-banner-simple-slider.php:467
+#: widgets/class-home-banner-slider.php:430 widgets/class-home-banner.php:446
+msgid "Or browse featured categories:"
+msgstr "O navega por las categorías destacadas:"
+
+#: widgets/class-home-banner-simple-slider.php:527
+#: widgets/class-listings-carousel.php:219 widgets/class-listings-wide.php:195
+#: widgets/class-listings.php:185
+msgid "All"
+msgstr "Todo"
+
+#: widgets/class-home-banner-simple-slider.php:531
+msgid "Rental"
+msgstr "Alquiler"
+
+#: widgets/class-home-banner-simple-slider.php:535
+msgid "Services"
+msgstr "Servicios"
+
+#: widgets/class-home-banner-simple-slider.php:539
+msgid "Events"
+msgstr "Eventos"
+
+#: widgets/class-home-banner-simple-slider.php:543
+#: widgets/class-listings-carousel.php:223 widgets/class-listings-wide.php:199
+#: widgets/class-listings.php:189
+msgid "Classifieds"
+msgstr "Clasificados"
+
+#: widgets/class-home-banner-slider.php:63
+msgid "Home Banner Slider"
+msgstr "Slider del banner de la casa"
+
+#: widgets/class-home-banner-slider.php:225
+msgid "Enable Shapes animation  effect"
+msgstr "Activar efecto de animación de formas"
+
+#: widgets/class-home-banner.php:59
+msgid "Home Search Banner"
+msgstr "Banner de búsqueda en casa"
+
+#: widgets/class-home-banner.php:171 widgets/class-listings-map.php:150
+msgid "Listings results"
+msgstr "Resultados de listados"
+
+#: widgets/class-home-banner.php:173 widgets/class-listings-map.php:152
+msgid "Custom link"
+msgstr "Enlace personalizado"
+
+#: widgets/class-home-search-map.php:63
+msgid "Home Search Map"
+msgstr "Mapa de búsqueda en casa"
+
+#: widgets/class-home-search-map.php:258 widgets/class-listings-map.php:321
+msgid "Show Map "
+msgstr "Mostrar mapa"
+
+#: widgets/class-home-search-map.php:258 widgets/class-listings-map.php:321
+msgid "Hide Map "
+msgstr "Ocultar mapa"
+
+#: widgets/class-home-search-map.php:261 widgets/class-listings-map.php:324
+msgid "Enable or disable scrolling on map"
+msgstr "Activar o desactivar el desplazamiento en el mapa"
+
+#: widgets/class-home-search-map.php:261 widgets/class-listings-map.php:324
+msgid "Enable Scrolling"
+msgstr "Activar desplazamiento"
+
+#: widgets/class-home-search-slider.php:63
+msgid "Home Search Slider"
+msgstr "Slider de búsqueda en casa"
+
+#: widgets/class-home-search-slider.php:194
+msgid "Title second line"
+msgstr "Segunda línea del título"
+
+#: widgets/class-home-search-slider.php:220
+msgid "Title #1"
+msgstr "Título #1"
+
+#: widgets/class-home-search-slider.php:221
+msgid "Item content. Click the edit button to change this text."
+msgstr ""
+"Contenido del ítem. Haz clic en el botón de editar para cambiar este texto."
+
+#: widgets/class-iconbox.php:62
+msgid "IconBox"
+msgstr "IconoBox"
+
+#: widgets/class-iconbox.php:178
+msgid "Type of iconbox"
+msgstr "Tipo de iconoBox"
+
+#: widgets/class-iconbox.php:182
+msgid "Icon on top"
+msgstr "Icono en la parte superior"
+
+#: widgets/class-iconbox.php:183
+msgid "Icon on the right. "
+msgstr "Icono a la derecha."
+
+#: widgets/class-iconbox.php:184
+msgid "Icon with color. "
+msgstr "Icono con color."
+
+#: widgets/class-iconbox.php:194
+msgid "Icon"
+msgstr "Icono"
+
+#: widgets/class-iconbox.php:207
+msgid "Icon Color"
+msgstr "Color del icono"
+
+#: widgets/class-iconbox.php:222
+msgid "Icon Background Color"
+msgstr "Color de fondo del icono"
+
+#: widgets/class-imagebox.php:58
+msgid "ImageBox"
+msgstr "ImageBox"
+
+#: widgets/class-imagebox.php:164 widgets/class-tax-box.php:124
+#: widgets/class-tax-carousel.php:137 widgets/class-tax-gallery.php:147
+#: widgets/class-tax-grid.php:178 widgets/class-tax-list.php:162
+#: widgets/class-tax-wide.php:144 widgets/class-woo-tax-grid.php:124
+#: widgets/single/class-listing-tax-checkboxes.php:128
+msgid "Taxonomy"
+msgstr "Taxonomía"
+
+#: widgets/class-imagebox.php:179
+msgid "Show term from "
+msgstr "Mostrar término de"
+
+#: widgets/class-imagebox.php:195 widgets/class-tax-box.php:193
+#: widgets/class-tax-carousel.php:208 widgets/class-tax-gallery.php:218
+#: widgets/class-tax-grid.php:247 widgets/class-tax-list.php:283
+#: widgets/class-tax-wide.php:215
+msgid "Show listings counter"
+msgstr "Mostrar contador de listados"
+
+#: widgets/class-imagebox.php:208 widgets/class-tax-grid.php:260
+msgid "Style "
+msgstr "Estilo"
+
+#: widgets/class-imagebox.php:212 widgets/class-listings.php:348
+#: widgets/class-tax-grid.php:127
+msgid "Standard"
+msgstr "Estándar"
+
+#: widgets/class-imagebox.php:213 widgets/class-tax-grid.php:265
+msgid "Alternative"
+msgstr "Alternativa"
+
+#: widgets/class-imagebox.php:291 widgets/class-tax-gallery.php:321
+#, php-format
+msgid "%s Listing"
+msgid_plural "%s Listings"
+msgstr[0] "%s Listado"
+msgstr[1] "%s Listados"
+
+#: widgets/class-listings-carousel.php:58
+msgid "Listings Carousel"
+msgstr "Carrusel de listados"
+
+#: widgets/class-listings-carousel.php:128 widgets/class-listings-wide.php:135
+#: widgets/class-listings.php:128 widgets/class-woo-products-grid.php:156
+msgid "Listings to display"
+msgstr "Listados a mostrar"
+
+#: widgets/class-listings-carousel.php:156 widgets/class-listings-wide.php:163
+#: widgets/class-listings.php:157
+msgid " Event date"
+msgstr "Fecha del evento"
+
+#: widgets/class-listings-carousel.php:181
+msgid "Include ADS in the carousel"
+msgstr "Incluir anuncios en el carrusel"
+
+#: widgets/class-listings-carousel.php:195
+msgid "Show only ADS"
+msgstr "Mostrar solo anuncios"
+
+#: widgets/class-listings-carousel.php:212 widgets/class-listings-wide.php:188
+#: widgets/class-listings.php:180
+msgid "Show only Listing Types"
+msgstr "Mostrar solo tipos de listado"
+
+#: widgets/class-listings-carousel.php:220 widgets/class-listings-wide.php:196
+#: widgets/class-listings.php:186
+msgid "Service"
+msgstr "Servicio"
+
+#: widgets/class-listings-carousel.php:221 widgets/class-listings-wide.php:197
+#: widgets/class-listings.php:187
+msgid "Rentals. "
+msgstr "Alquileres."
+
+#: widgets/class-listings-carousel.php:222 widgets/class-listings-wide.php:198
+#: widgets/class-listings.php:188
+msgid "Events. "
+msgstr "Eventos."
+
+#: widgets/class-listings-carousel.php:232 widgets/class-listings-wide.php:208
+#: widgets/class-listings.php:199
+msgid "Show only from listing categories"
+msgstr "Mostrar solo de categorías de listados"
+
+#: widgets/class-listings-carousel.php:245 widgets/class-listings-wide.php:221
+#: widgets/class-listings.php:212
+msgid "Show only from service categories"
+msgstr "Mostrar solo de categorías de servicio"
+
+#: widgets/class-listings-carousel.php:258 widgets/class-listings-wide.php:234
+#: widgets/class-listings.php:225
+msgid "Show only from rental categories"
+msgstr "Mostrar solo de categorías de alquiler"
+
+#: widgets/class-listings-carousel.php:271 widgets/class-listings-wide.php:247
+msgid "Show only from event categories"
+msgstr "Mostrar solo de categorías de eventos"
+
+#: widgets/class-listings-carousel.php:283 widgets/class-listings-wide.php:259
+#: widgets/class-listings.php:252
+msgid "Show only from classifieds categories"
+msgstr "Mostrar solo de categorías de clasificados"
+
+#: widgets/class-listings-carousel.php:296 widgets/class-listings-wide.php:272
+msgid "Exclude listings"
+msgstr "Excluir listados"
+
+#: widgets/class-listings-carousel.php:308 widgets/class-listings-wide.php:284
+msgid "Include listings"
+msgstr "Incluir listados"
+
+#: widgets/class-listings-carousel.php:323 widgets/class-listings-wide.php:299
+#: widgets/class-listings.php:268
+msgid "Show only listings with features"
+msgstr "Mostrar solo listados con características"
+
+#: widgets/class-listings-carousel.php:335 widgets/class-listings-wide.php:311
+#: widgets/class-listings.php:280
+msgid "Show only listings from region"
+msgstr "Mostrar solo listados de la región"
+
+#: widgets/class-listings-carousel.php:348 widgets/class-listings-wide.php:324
+msgid "Taxonomy Relation"
+msgstr "Relación de taxonomía"
+
+#: widgets/class-listings-carousel.php:352 widgets/class-listings-wide.php:328
+msgid "OR (listings in one of selected taxonomies)"
+msgstr "O (listados en una de las taxonomías seleccionadas)"
+
+#: widgets/class-listings-carousel.php:353 widgets/class-listings-wide.php:329
+msgid "AND  (listings in all of selected taxonomies) "
+msgstr "Y (listados en todas las taxonomías seleccionadas)"
+
+#: widgets/class-listings-carousel.php:396
+msgid "Style"
+msgstr "Estilo"
+
+#: widgets/class-listings-carousel.php:400 widgets/class-listings.php:349
+msgid "Compact"
+msgstr "Compacto"
+
+#: widgets/class-listings-carousel.php:401 widgets/class-listings.php:350
+msgid "Grid. "
+msgstr "Cuadrícula."
+
+#: widgets/class-listings-map.php:62
+msgid "Listings Map"
+msgstr "Mapa de listados"
+
+#: widgets/class-listings-map.php:119
+msgid "Show search form"
+msgstr "Mostrar formulario de búsqueda"
+
+#: widgets/class-listings-wide.php:62
+msgid "Listings Carousel Grid"
+msgstr "Carrusel de listados en cuadrícula"
+
+#: widgets/class-listings.php:58 widgets/class-tax-box.php:298
+msgid "Listings"
+msgstr "Listados"
+
+#: widgets/class-listings.php:121
+msgid "Query Settings"
+msgstr "Configuraciones de consulta"
+
+#: widgets/class-listings.php:147
+msgid "Best rated"
+msgstr "Mejor calificado"
+
+#: widgets/class-listings.php:148
+msgid "Most views"
+msgstr "Más vistas"
+
+#: widgets/class-listings.php:149
+msgid "Most reviews"
+msgstr "Más reseñas"
+
+#: widgets/class-listings.php:238
+msgid "Show only from events categories"
+msgstr "Mostrar solo de categorías de eventos"
+
+#: widgets/class-listings.php:293
+msgid "Keyword search"
+msgstr "Búsqueda por palabra clave"
+
+#: widgets/class-listings.php:301
+msgid "Location search"
+msgstr "Búsqueda por ubicación"
+
+#: widgets/class-listings.php:309
+msgid "Radius distance search"
+msgstr "Búsqueda por distancia radial"
+
+#: widgets/class-listings.php:335
+msgid "Layout Settings"
+msgstr "Configuraciones de diseño"
+
+#: widgets/class-listings.php:344
+msgid "Layout"
+msgstr "Diseño"
+
+#: widgets/class-listings.php:360
+msgid "Grid columns"
+msgstr "Columnas en una fila"
+
+#: widgets/class-listings.php:364 widgets/class-reviews-carousel.php:153
+msgid "1"
+msgstr "1"
+
+#: widgets/class-listings.php:365 widgets/class-reviews-carousel.php:154
+msgid "2"
+msgstr "2"
+
+#: widgets/class-listings.php:366 widgets/class-reviews-carousel.php:155
+msgid "3"
+msgstr "3"
+
+#: widgets/class-listings.php:377
+msgid "Show Elements"
+msgstr "Mostrar elementos"
+
+#: widgets/class-listings.php:381
+msgid "Layout switcher"
+msgstr "Selector de diseño"
+
+#: widgets/class-listings.php:382
+msgid "Filters"
+msgstr "Filtros"
+
+#: widgets/class-listings.php:383
+msgid "Orderby"
+msgstr "Ordenar por"
+
+#: widgets/class-listings.php:384
+msgid "Radius"
+msgstr "Radio"
+
+#: widgets/class-listings.php:394
+msgid "Show pagination"
+msgstr "Mostrar paginación"
+
+#: widgets/class-logo-slider.php:58
+msgid "Logo Slider/List"
+msgstr "Slider/Listado de logotipos"
+
+#: widgets/class-logo-slider.php:117
+msgid "Type"
+msgstr "Tipo"
+
+#: widgets/class-logo-slider.php:121 widgets/class-tax-grid.php:126
+msgid "Carousel"
+msgstr "Carrusel"
+
+#: widgets/class-logo-slider.php:122
+msgid "List. "
+msgstr "Lista."
+
+#: widgets/class-logo-slider.php:132
+msgid "Add Images"
+msgstr "Agregar imágenes"
+
+#: widgets/class-post-grid.php:58
+msgid "Posts Grid"
+msgstr "Publicaciones en cuadrícula"
+
+#: widgets/class-post-grid.php:123 widgets/class-testimonials.php:115
+msgid "Posts to display"
+msgstr "Publicaciones a mostrar"
+
+#: widgets/class-post-grid.php:174
+msgid "Show from categories"
+msgstr "Mostrar de categorías"
+
+#: widgets/class-post-grid.php:187 widgets/class-testimonials.php:167
+msgid "Exclude posts"
+msgstr "Excluir publicaciones"
+
+#: widgets/class-post-grid.php:199 widgets/class-testimonials.php:179
+msgid "Include posts"
+msgstr "Incluir publicaciones"
+
+#: widgets/class-post-grid.php:212
+msgid "Excerpt length"
+msgstr "Longitud del resumen"
+
+#: widgets/class-post-grid.php:224
+msgid "Add after excerpt"
+msgstr "Agregar después del resumen"
+
+#: widgets/class-post-grid.php:226
+msgid "..."
+msgstr "..."
+
+#: widgets/class-post-grid.php:233
+msgid "Show \"View Blog\" button"
+msgstr "Mostrar botón \"Ver Blog\""
+
+#: widgets/class-post-grid.php:244
+msgid "Show post excerpt"
+msgstr "Mostrar resumen de la publicación"
+
+#: widgets/class-post-grid.php:255
+msgid "Show post date"
+msgstr "Mostrar fecha de publicación"
+
+#: widgets/class-post-grid.php:266
+msgid "Show post category"
+msgstr "Mostrar categoría de publicación"
+
+#: widgets/class-post-grid.php:430
+msgid "View Blog"
+msgstr "Ver Blog"
+
+#: widgets/class-pricing-table-woo.php:62
+msgid "Pricing Table WooCommerce"
+msgstr "Tabla de precios WooCommerce"
+
+#: widgets/class-pricing-table-woo.php:137 widgets/class-pricing-table.php:142
+msgid "Price"
+msgstr "Precio"
+
+#: widgets/class-pricing-table-woo.php:138
+msgid "Price desc"
+msgstr "Precio descendente"
+
+#: widgets/class-pricing-table-woo.php:139
+msgid "Rating"
+msgstr "Calificación"
+
+#: widgets/class-pricing-table-woo.php:141
+msgid "Popularity"
+msgstr "Popularidad"
+
+#: widgets/class-pricing-table-woo.php:142
+msgid "Random"
+msgstr "Aleatorio"
+
+#: widgets/class-pricing-table-woo.php:150
+msgid "Columns in a row"
+msgstr "Columnas en una fila"
+
+#: widgets/class-pricing-table-woo.php:162
+msgid "Option URL for add Listing overide"
+msgstr "URL de opción para anular agregar listado"
+
+#: widgets/class-pricing-table-woo.php:178
+msgid "Pricing table Button Text"
+msgstr "Texto del botón de la tabla de precios"
+
+#: widgets/class-pricing-table-woo.php:180
+msgid "Add Listing"
+msgstr "Agregar listado"
+
+#: widgets/class-pricing-table-woo.php:188
+msgid "Select Listing Packages"
+msgstr "Seleccionar paquetes de listados"
+
+#: widgets/class-pricing-table-woo.php:293
+msgid "Best Value"
+msgstr "Mejor valor"
+
+#: widgets/class-pricing-table-woo.php:307
+msgid "features"
+msgstr "características"
+
+#: widgets/class-pricing-table-woo.php:323
+msgid "Unlimited number of listings"
+msgstr "Número ilimitado de listados"
+
+#: widgets/class-pricing-table-woo.php:326
+msgid "This plan includes "
+msgstr "Este plan incluye"
+
+#: widgets/class-pricing-table-woo.php:327
+#, php-format
+msgid "%d listing"
+msgid_plural "%s listings"
+msgstr[0] "%d listado"
+msgstr[1] "%s listados"
+
+#: widgets/class-pricing-table-woo.php:341
+msgid "Listings are visible "
+msgstr "Los listados son visibles"
+
+#: widgets/class-pricing-table-woo.php:342
+#, php-format
+msgid "for %s day"
+msgid_plural "for %s days"
+msgstr[0] "por %s día"
+msgstr[1] "por %s días"
+
+#: widgets/class-pricing-table-woo.php:344
+msgid "Unlimited availability of listings"
+msgstr "Disponibilidad ilimitada de listados"
+
+#: widgets/class-pricing-table-woo.php:361
+msgid "Booking Module enabled"
+msgstr "Módulo de reservas habilitado"
+
+#: widgets/class-pricing-table-woo.php:375
+msgid "Reviews Module enabled"
+msgstr "Módulo de reseñas habilitado"
+
+#: widgets/class-pricing-table-woo.php:388
+msgid "Social Links Module enabled"
+msgstr "Módulo de enlaces sociales habilitado"
+
+#: widgets/class-pricing-table-woo.php:401
+msgid "Opening Hours Module enabled"
+msgstr "Módulo de horarios de apertura habilitado"
+
+#: widgets/class-pricing-table-woo.php:414
+msgid "Video option enabled"
+msgstr "Opción de video habilitada"
+
+#: widgets/class-pricing-table-woo.php:427
+msgid "Coupons option enabled"
+msgstr "Opción de cupones habilitada"
+
+#: widgets/class-pricing-table-woo.php:439
+msgid "Pricing Menu Module enabled"
+msgstr "Módulo de menú de precios habilitado"
+
+#: widgets/class-pricing-table-woo.php:451
+msgid "Gallery Module enabled"
+msgstr "Módulo de galería habilitado"
+
+#: widgets/class-pricing-table-woo.php:463
+#, php-format
+msgid "Maximum  %s images in gallery"
+msgstr "Máximo %s imágenes en la galería"
+
+#: widgets/class-pricing-table.php:58
+msgid "Pricing Table"
+msgstr "Tabla de precios"
+
+#: widgets/class-pricing-table.php:144
+msgid "19.99"
+msgstr "19.99"
+
+#: widgets/class-pricing-table.php:150
+msgid "Discount"
+msgstr "Descuento"
+
+#: widgets/class-pricing-table.php:152
+msgid "8.99"
+msgstr "8.99"
+
+#: widgets/class-pricing-table.php:158
+msgid "Per"
+msgstr "Por"
+
+#: widgets/class-pricing-table.php:160
+msgid "month"
+msgstr "mes"
+
+#: widgets/class-pricing-table.php:168
+msgid "Buy button URL"
+msgstr "URL del botón de compra"
+
+#: widgets/class-pricing-table.php:182
+msgid "Buy button Label"
+msgstr "Etiqueta del botón de compra"
+
+#: widgets/class-pricing-table.php:184
+msgid "Buy Now"
+msgstr "Comprar ahora"
+
+#: widgets/class-pricing-table.php:194
+msgid "Featured package"
+msgstr "Paquete destacado"
+
+#: widgets/class-pricing-table.php:196 widgets/class-tax-list.php:271
+msgid "Yes"
+msgstr "Sí"
+
+#: widgets/class-pricing-table.php:197 widgets/class-tax-list.php:272
+msgid "No"
+msgstr "No"
+
+#: widgets/class-pricing-table.php:207
+msgid "Color"
+msgstr "Color"
+
+#: widgets/class-reviews-carousel.php:76
+msgid "Reviews Carousel"
+msgstr "Carrusel de reseñas"
+
+#: widgets/class-reviews-carousel.php:149
+msgid "Show reviews with minimum Rating"
+msgstr "Mostrar reseñas con calificación mínima"
+
+#: widgets/class-reviews-carousel.php:156
+msgid "4"
+msgstr "4"
+
+#: widgets/class-reviews-carousel.php:157
+msgid "5"
+msgstr "5"
+
+#: widgets/class-reviews-carousel.php:166
+msgid "Number of Reviews"
+msgstr "Número de reseñas"
+
+#: widgets/class-reviews-carousel.php:180
+msgid "Maximum Comment Length"
+msgstr "Longitud máxima del comentario"
+
+#: widgets/class-reviews-carousel.php:345
+#: widgets/class-reviews-carousel.php:369
+msgid "reviewed"
+msgstr "reseñado"
+
+#: widgets/class-tax-box.php:62
+msgid "Taxonomy Boxes"
+msgstr "Cajas de taxonomía"
+
+#: widgets/class-tax-box.php:139 widgets/class-tax-carousel.php:152
+#: widgets/class-tax-gallery.php:162 widgets/class-tax-grid.php:193
+#: widgets/class-tax-wide.php:159
+msgid "Include listing from "
+msgstr "Incluir listado de"
+
+#: widgets/class-tax-box.php:153 widgets/class-tax-carousel.php:166
+#: widgets/class-tax-gallery.php:176 widgets/class-tax-grid.php:207
+#: widgets/class-tax-wide.php:173
+msgid "Exclude listings from "
+msgstr "Excluir listados de"
+
+#: widgets/class-tax-box.php:168 widgets/class-tax-carousel.php:182
+#: widgets/class-tax-gallery.php:192 widgets/class-tax-grid.php:222
+#: widgets/class-tax-list.php:258 widgets/class-tax-wide.php:189
+#: widgets/class-woo-tax-grid.php:168
+msgid "Terms to display"
+msgstr "Términos a mostrar"
+
+#: widgets/class-tax-box.php:179 widgets/class-tax-carousel.php:194
+#: widgets/class-tax-gallery.php:204 widgets/class-tax-grid.php:233
+#: widgets/class-tax-wide.php:201 widgets/class-woo-tax-grid.php:179
+msgid "Show only top terms"
+msgstr "Mostrar solo los términos principales"
+
+#: widgets/class-tax-carousel.php:72
+msgid "Taxonomy Carousel"
+msgstr "Carrusel de taxonomías"
+
+#: widgets/class-tax-carousel.php:298
+msgid "listings"
+msgstr "listados"
+
+#: widgets/class-tax-carousel.php:300
+msgid "Browse"
+msgstr "Navegar"
+
+#: widgets/class-tax-gallery.php:72
+msgid "Taxonomy Gallery"
+msgstr "Galería de taxonomía"
+
+#: widgets/class-tax-gallery.php:136
+msgid "Right side Content"
+msgstr "Contenido del lado derecho"
+
+#: widgets/class-tax-gallery.php:138
+msgid ""
+"<h2>Find Your Ultimate <br> Local Weekend</h2>\n"
+"\t\t\t\t\t<p>A curated collection of stays and experiences to inspire your next trip.</p>\n"
+"\t\t\t\t\t<a href=\"listings-list-with-sidebar.html\" class=\"button margin-top-25\">Discover Places</a>"
+msgstr ""
+"<h2>Encuentra tu fin de semana local <br> definitivo</h2>\n"
+"\t\t\t\t\t<p>Una colección curada de estancias y experiencias para inspirar tu próximo viaje.</p>\n"
+"\t\t\t\t\t<a href=\"listings-list-with-sidebar.html\" class=\"button margin-top-25\">Descubrir lugares</a>"
+
+#: widgets/class-tax-gallery.php:141
+msgid "Type content description here"
+msgstr "Escribe aquí la descripción del contenido"
+
+#: widgets/class-tax-grid.php:62
+msgid "Taxonomy Grid"
+msgstr "Cuadrícula de taxonomía"
+
+#: widgets/class-tax-grid.php:124
+msgid "Show as carousel"
+msgstr "Mostrar como carrusel"
+
+#: widgets/class-tax-grid.php:164
+msgid "Slides to Show"
+msgstr "Diapositivas a mostrar"
+
+#: widgets/class-tax-grid.php:264
+msgid "Default"
+msgstr "Predeterminado"
+
+#: widgets/class-tax-list.php:58
+msgid "Taxonomy List"
+msgstr "Lista de taxonomía"
+
+#: widgets/class-tax-list.php:130
+msgid "List Type "
+msgstr "Tipo de lista"
+
+#: widgets/class-tax-list.php:134
+msgid "Group by parents"
+msgstr "Agrupado por padres"
+
+#: widgets/class-tax-list.php:135
+msgid "Show all categories"
+msgstr "Mostrar todas las categorías"
+
+#: widgets/class-tax-list.php:136
+msgid "Show only parent categories"
+msgstr "Mostrar solo categorías principales"
+
+#: widgets/class-tax-list.php:137
+msgid "Show only child categories from single parent"
+msgstr "Mostrar solo categorías secundarias de padre único"
+
+#: widgets/class-tax-list.php:177
+msgid "Include "
+msgstr "Incluir"
+
+#: widgets/class-tax-list.php:191
+msgid "Exclude "
+msgstr "Excluir"
+
+#: widgets/class-tax-list.php:206
+msgid "Parent category "
+msgstr "Categoría principal"
+
+#: widgets/class-tax-list.php:232
+msgid "Name"
+msgstr "Nombre"
+
+#: widgets/class-tax-list.php:233
+msgid "Order by term id. "
+msgstr "Ordenar por ID de término."
+
+#: widgets/class-tax-list.php:234
+msgid "Order by term order. "
+msgstr "Ordenar por orden de término."
+
+#: widgets/class-tax-list.php:235
+msgid "Order by number of listings assinged."
+msgstr "Ordenar por número de listados asignados."
+
+#: widgets/class-tax-list.php:236
+msgid "Match the order of the \"Include listing\" param."
+msgstr "Coincidir con el orden del parámetro \"Incluir listado\"."
+
+#: widgets/class-tax-list.php:269
+msgid "Hide empty categories"
+msgstr "Ocultar categorías vacías"
+
+#: widgets/class-tax-wide.php:76
+msgid "Taxonomy Carousel Grid"
+msgstr "Cuadrícula de carrusel de taxonomía"
+
+#: widgets/class-testimonials.php:58
+msgid "Testimonials"
+msgstr "Testimonios"
+
+#: widgets/class-testimonials.php:192
+msgid "Hide User photo"
+msgstr "Ocultar foto del usuario"
+
+#: widgets/class-testimonials.php:203
+msgid "Hide User position"
+msgstr "Ocultar posición del usuario"
+
+#: widgets/class-testimonials.php:214
+msgid "Hide User name"
+msgstr "Ocultar nombre del usuario"
+
+#: widgets/class-text-typed.php:61
+msgid "Listeo Text Typed"
+msgstr "Texto escrito de Listeo"
+
+#: widgets/class-text-typed.php:153
+msgid "Title typography"
+msgstr "Tipografía del título"
+
+#: widgets/class-text-typed.php:174
+msgid "Title Alignment"
+msgstr "Alineación del título"
+
+#: widgets/class-woo-products-carousel.php:62
+msgid "Listeo Products Carousel"
+msgstr "Carrusel de productos de Listeo"
+
+#: widgets/class-woo-products-carousel.php:163
+msgid "Products to display"
+msgstr "Productos a mostrar"
+
+#: widgets/class-woo-products-carousel.php:214
+msgid "Product Types"
+msgstr "Tipos de productos"
+
+#: widgets/class-woo-products-carousel.php:215
+msgid "Choose Products to Include"
+msgstr "Elige productos a incluir"
+
+#: widgets/class-woo-products-carousel.php:241
+#: widgets/class-woo-products-grid.php:221
+msgid "Exclude Products"
+msgstr "Excluir productos"
+
+#: widgets/class-woo-products-carousel.php:253
+#: widgets/class-woo-products-grid.php:233
+msgid "Include Products"
+msgstr "Incluir productos"
+
+#: widgets/class-woo-products-carousel.php:459
+#: widgets/class-woo-products-grid.php:442
+msgid "Add to cart"
+msgstr "Agregar al carrito"
+
+#: widgets/class-woo-products-grid.php:58
+msgid "Listeo Products Grid"
+msgstr "Cuadrícula de productos de Listeo"
+
+#: widgets/class-woo-tax-grid.php:62
+msgid "Shop Taxonomy Grid"
+msgstr "Cuadrícula de taxonomía de tienda"
+
+#: widgets/class-woo-tax-grid.php:139
+msgid "Include products from "
+msgstr "Incluir productos de"
+
+#: widgets/class-woo-tax-grid.php:153
+msgid "Exclude products from "
+msgstr "Excluir productos de"
+
+#: widgets/class-woo-tax-grid.php:193
+msgid "Show products counter"
+msgstr "Mostrar contador de productos"
+
+#: widgets/class-woo-tax-grid.php:270
+msgid "Products"
+msgstr "Productos"
+
+#: widgets/single/class-listing-bookmarks.php:62
+msgid "Listing Bookmarks"
+msgstr "Marcadores de listados"
+
+#: widgets/single/class-listing-bookmarks.php:151
+msgid "Bookmarked"
+msgstr "Marcado"
+
+#: widgets/single/class-listing-bookmarks.php:155
+msgid "Bookmarked!"
+msgstr "¡Marcado!"
+
+#: widgets/single/class-listing-bookmarks.php:155
+msgid "Bookmark this listing"
+msgstr "Marca este listado"
+
+#: widgets/single/class-listing-bookmarks.php:160
+#: widgets/single/class-listing-bookmarks.php:163
+msgid "Login To Bookmark Items"
+msgstr "Iniciar sesión para marcar elementos"
+
+#: widgets/single/class-listing-bookmarks.php:173
+#, php-format
+msgid "%s person bookmarked this place"
+msgid_plural "%s people bookmarked this place"
+msgstr[0] "%s persona marcó este lugar"
+msgstr[1] "%s personas marcaron este lugar"
+
+#: widgets/single/class-listing-calendar.php:62
+msgid "Listing Calendar View"
+msgstr "Vista del calendario de listados"
+
+#: widgets/single/class-listing-calendar.php:128
+#: widgets/single/class-listing-map.php:129
+#: widgets/single/class-listing-pricing-menu.php:129
+msgid "Show with title"
+msgstr "Mostrar con título"
+
+#: widgets/single/class-listing-claim.php:62
+msgid "Listing Claim Section"
+msgstr "Sección de reclamación de listado"
+
+#: widgets/single/class-listing-custom-field.php:62
+msgid "Listing Custom Field"
+msgstr "Campo personalizado de listado"
+
+#: widgets/single/class-listing-custom-field.php:135
+msgid "Field"
+msgstr "Campo"
+
+#: widgets/single/class-listing-custom-field.php:146
+msgid "Before"
+msgstr "Antes"
+
+#: widgets/single/class-listing-custom-field.php:156
+msgid "After"
+msgstr "Después"
+
+#: widgets/single/class-listing-custom-field.php:165
+msgid "Separator for multiple values"
+msgstr "Separador para múltiples valores"
+
+#: widgets/single/class-listing-custom-field.php:173
+msgid "For file upload type display as image if possible"
+msgstr "Para tipo de carga de archivos mostrarse como imagen si es posible"
+
+#: widgets/single/class-listing-custom-field.php:181
+msgid "For multiple selection type fields show as list"
+msgstr "Para campos de tipo de selección múltiple mostrarse como lista"
+
+#: widgets/single/class-listing-custom-field.php:229
+msgid " at "
+msgstr " a "
+
+#: widgets/single/class-listing-custom-field.php:309
+msgid "Download"
+msgstr "Descargar"
+
+#: widgets/single/class-listing-custom-fields.php:62
+msgid "Listing Custom Fields"
+msgstr "Campos personalizados de listado"
+
+#: widgets/single/class-listing-custom-fields.php:128
+#: widgets/single/class-listing-custom-fields.php:132
+msgid "Listing Type"
+msgstr "Tipo de listado"
+
+#: widgets/single/class-listing-custom-fields.php:131
+msgid "Custom Fields"
+msgstr "Campos personalizados"
+
+#: widgets/single/class-listing-faq.php:62
+msgid "Listing Faq"
+msgstr "Faq de listado"
+
+#: widgets/single/class-listing-gallery.php:62
+msgid "Listing Gallery"
+msgstr "Galería de listado"
+
+#: widgets/single/class-listing-gallery.php:128
+msgid "Gallery type "
+msgstr "Tipo de galería"
+
+#: widgets/single/class-listing-gallery.php:133
+msgid "Full Width"
+msgstr "Ancho completo"
+
+#: widgets/single/class-listing-gallery.php:136
+msgid "In Content"
+msgstr "En contenido"
+
+#: widgets/single/class-listing-google-reviews.php:62
+msgid "Listing Google Reviews"
+msgstr "Reseñas de Google de listado"
+
+#: widgets/single/class-listing-google-reviews.php:148
+msgid "Google Reviews will be displayed here"
+msgstr "Las reseñas de Google se mostrarán aquí"
+
+#: widgets/single/class-listing-grid-gallery.php:62
+msgid "Listing Grid Gallery"
+msgstr "Galería de cuadrícula de listados"
+
+#: widgets/single/class-listing-map.php:62
+msgid "Listing Map"
+msgstr "Mapa de listado"
+
+#: widgets/single/class-listing-other-listings.php:62
+msgid "Listing My Other Listings"
+msgstr "Mis otros listados de listado"
+
+#: widgets/single/class-listing-pricing-menu.php:62
+msgid "Listing Pricing Menu"
+msgstr "Menú de precios de listado"
+
+#: widgets/single/class-listing-related.php:62
+msgid "Listing Related"
+msgstr "Relación de listado"
+
+#: widgets/single/class-listing-reviews.php:62
+msgid "Listing Reviews"
+msgstr "Reseñas de listado"
+
+#: widgets/single/class-listing-reviews.php:148
+msgid "Reviews will be displayed here"
+msgstr "Las reseñas se mostrarán aquí"
+
+#: widgets/single/class-listing-sidebar.php:62
+msgid "Listing Sidebar"
+msgstr "Barra lateral de listado"
+
+#: widgets/single/class-listing-single-navigation.php:62
+msgid "Listing Single Navigation"
+msgstr "Navegación de listado único"
+
+#: widgets/single/class-listing-single-navigation.php:132
+msgid "Section title"
+msgstr "Título de sección"
+
+#: widgets/single/class-listing-single-navigation.php:143
+msgid "Section Hook (id of element to scroll to) "
+msgstr "Gancho de sección (id del elemento a desplazarse)"
+
+#: widgets/single/class-listing-single-navigation.php:152
+msgid "Custom Sections"
+msgstr "Secciones personalizadas"
+
+#: widgets/single/class-listing-single-navigation.php:182
+msgid "Overview"
+msgstr "Descripción general"
+
+#: widgets/single/class-listing-socials.php:62
+msgid "Listing Socials Links"
+msgstr "Enlaces sociales de listado"
+
+#: widgets/single/class-listing-socials.php:129
+msgid "Show email"
+msgstr "Mostrar correo electrónico"
+
+#: widgets/single/class-listing-store-carousel.php:62
+msgid "Listing Store Carousel"
+msgstr "Carrusel de tienda de listado"
+
+#: widgets/single/class-listing-tax-checkboxes.php:62
+msgid "Listing Taxonomy Checkboxes"
+msgstr "Casillas de verificación de taxonomía de listado"
+
+#: widgets/single/class-listing-tax-checkboxes.php:141
+msgid "Show with titles"
+msgstr "Mostrar con títulos"
+
+#: widgets/single/class-listing-title.php:62
+msgid "Listing Title"
+msgstr "Título de listado"
+
+#: widgets/single/class-listing-title.php:128
+msgid "Show Categories over title"
+msgstr "Mostrar categorías sobre el título"
+
+#: widgets/single/class-listing-title.php:140
+msgid "Show Listing Type Categories over title"
+msgstr "Mostrar categorías de tipo de listado sobre el título"
+
+#: widgets/single/class-listing-title.php:153
+msgid "Show Price range"
+msgstr "Mostrar rango de precios"
+
+#: widgets/single/class-listing-title.php:166
+msgid "Show Address"
+msgstr "Mostrar dirección"
+
+#: widgets/single/class-listing-title.php:178
+msgid "Show Reviews"
+msgstr "Mostrar reseñas"
+
+#: widgets/single/class-listing-title.php:343
+#, php-format
+msgid "%s review"
+msgid_plural "%s reviews"
+msgstr[0] "%s reseña"
+msgstr[1] "%s reseñas"
+
+#: widgets/single/class-listing-verified.php:62
+msgid "Listing Verified Badge"
+msgstr "Insignia verificada de listado"
+
+#: widgets/single/class-listing-video.php:62
+msgid "Listing Video"
+msgstr "Video de listado"
+
+#: widgets/single/class-listing-video.php:155
+msgid "Video"
+msgstr "Video"
+
+#. Plugin Name of the plugin/theme
+msgid "Listeo Elementor"
+msgstr "Listeo Elementor"
+
+#. Plugin URI of the plugin/theme
+#. Author URI of the plugin/theme
+msgid "http://www.purethemes.net/"
+msgstr "http://www.purethemes.net/"
+
+#. Description of the plugin/theme
+msgid "Listeo widgets for Elementor"
+msgstr "Widgets de Listeo para Elementor"
+
+#. Author of the plugin/theme
+msgid "Purethemes.net"
+msgstr "Purethemes.net"

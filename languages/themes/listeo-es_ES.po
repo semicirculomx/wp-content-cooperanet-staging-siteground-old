@@ -1,0 +1,3981 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Listeo\n"
+"POT-Creation-Date: 2025-05-29 23:10+0200\n"
+"PO-Revision-Date: 2021-07-22 14:16+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: OpenAI Sequential Translator Script\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-WPHeader: style.css\n"
+
+#: 404.php:30
+msgid "Page Not Found"
+msgstr "Página No Encontrada"
+
+#: 404.php:53
+msgid ""
+"We&rsquo;re sorry, but the page you were looking for doesn&rsquo;t exist.."
+msgstr "Lo sentimos, pero la página que buscabas no existe."
+
+#: 404.php:60 template-parts/content-none.php:29
+#: template-parts/content-none.php:44
+msgid "What are you looking for?"
+msgstr "¿Qué estás buscando?"
+
+#: 404.php:63 dokan/store.php:76 template-parts/content-none.php:32
+#: template-parts/content-none.php:47
+msgid "Search"
+msgstr "Buscar"
+
+#: author.php:67
+msgid "reviews"
+msgstr "reseñas"
+
+#: author.php:93
+msgid ""
+"Account has been verified and belongs to the person or organization "
+"represented."
+msgstr ""
+"La cuenta ha sido verificada y pertenece a la persona u organización "
+"representada."
+
+#: author.php:94
+msgid "Verified Account"
+msgstr "Cuenta Verificada"
+
+#: author.php:99
+msgid "Contact"
+msgstr "Contacto"
+
+#: author.php:152 author.php:155
+#, php-format
+msgid "Please %s sign %s in to see contact details."
+msgstr "Por favor %s inicia sesión %s para ver los detalles de contacto."
+
+#: author.php:183 author.php:190 author.php:197
+#: dokan/widgets/store-contact-form.php:32
+msgid "Send Message"
+msgstr "Enviar Mensaje"
+
+#: author.php:187
+msgid "Your message to "
+msgstr "Tu mensaje a "
+
+#: author.php:205
+msgid "About"
+msgstr "Acerca de"
+
+#: author.php:239 template-dashboard.php:410
+msgid "Store"
+msgstr "Tienda"
+
+#: author.php:258 dokan/global/product-tab.php:49
+#: dokan/store-lists-loop.php:38 inc/customizer/listings.php:367
+#: woocommerce/content-product.php:72
+msgid "Featured"
+msgstr "Destacado"
+
+#: author.php:266 dokan/global/product-tab.php:57
+#: dokan/store-lists-loop.php:46
+msgid "Store is Open"
+msgstr "La tienda está abierta"
+
+#: author.php:266 dokan/global/product-tab.php:57
+#: dokan/store-lists-loop.php:46
+msgid "Open"
+msgstr "Abierto"
+
+#: author.php:268 dokan/global/product-tab.php:59
+#: dokan/store-lists-loop.php:48
+msgid "Store is Closed"
+msgstr "La tienda está cerrada"
+
+#: author.php:268 dokan/global/product-tab.php:59
+#: dokan/store-lists-loop.php:48
+msgid "Closed"
+msgstr "Cerrado"
+
+#: author.php:347
+msgid "'s Listings"
+msgstr "listados de "
+
+#: author.php:410 dokan/dashboard/review-widget.php:15
+#: template-dashboard.php:398 woocommerce/single-product-reviews.php:40
+msgid "Reviews"
+msgstr "Reseñas"
+
+#: author.php:426
+msgid "on"
+msgstr "en"
+
+#: blog-parts/content-video.php:26
+#, php-format
+msgid "View all posts in %s"
+msgstr "Ver todas las publicaciones en %s"
+
+#: blog-parts/content.php:32
+msgid "Read More"
+msgstr "Leer Más"
+
+#: comments.php:32
+#, php-format
+msgctxt "comments title"
+msgid "Comments %1$s"
+msgid_plural " Comments %1$s"
+msgstr[0] "Comentarios %1$s"
+msgstr[1] " Comentarios %1$s"
+
+#: comments.php:40 comments.php:72
+msgid "Comment navigation"
+msgstr "navegación de comentarios"
+
+#: comments.php:43 comments.php:75
+msgid "Older Comments"
+msgstr "Comentarios Anteriores"
+
+#: comments.php:44 comments.php:76
+msgid "Newer Comments"
+msgstr "Comentarios Nuevos"
+
+#: comments.php:89
+msgid "Comments are closed."
+msgstr "Los comentarios están cerrados."
+
+#: dokan/dashboard/big-counter-widget.php:22
+msgid "Sales"
+msgstr "Ventas"
+
+#: dokan/dashboard/big-counter-widget.php:102
+#: dokan/products/products-listing.php:125
+msgid "Earning"
+msgstr "Ganancias"
+
+#: dokan/dashboard/big-counter-widget.php:197
+msgid "Pageviews"
+msgstr "Vistas de Página"
+
+#: dokan/dashboard/big-counter-widget.php:219
+msgid "Order"
+msgstr "Orden"
+
+#: dokan/dashboard/orders-widget.php:17
+msgid "Orders"
+msgstr "Órdenes"
+
+#: dokan/dashboard/orders-widget.php:23 dokan/dashboard/products-widget.php:26
+#: woocommerce/cart/cart.php:33 woocommerce/cart/cart.php:106
+msgid "Total"
+msgstr "Total"
+
+#: dokan/dashboard/orders-widget.php:28
+msgid "Completed"
+msgstr "Completado"
+
+#: dokan/dashboard/orders-widget.php:33 dokan/dashboard/review-widget.php:25
+#: template-dashboard.php:281 template-dashboard.php:356
+msgid "Pending"
+msgstr "Pendiente"
+
+#: dokan/dashboard/orders-widget.php:38
+msgid "Processing"
+msgstr "Procesando"
+
+#: dokan/dashboard/orders-widget.php:43 template-dashboard.php:295
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#: dokan/dashboard/orders-widget.php:48
+msgid "Refunded"
+msgstr "Reembolsado"
+
+#: dokan/dashboard/orders-widget.php:53
+msgid "On hold"
+msgstr "En espera"
+
+#: dokan/dashboard/products-widget.php:16
+msgid "Products"
+msgstr "Productos"
+
+#: dokan/dashboard/products-widget.php:19
+msgid "+ Add new product"
+msgstr "+ Añadir nuevo producto"
+
+#: dokan/dashboard/products-widget.php:31
+msgid "Live"
+msgstr "En vivo"
+
+#: dokan/dashboard/products-widget.php:36
+msgid "Offline"
+msgstr "Desconectado"
+
+#: dokan/dashboard/products-widget.php:41
+msgid "Pending Review"
+msgstr "Pendiente de Revisión"
+
+#: dokan/dashboard/review-widget.php:20
+msgid "All"
+msgstr "Todo"
+
+#: dokan/dashboard/review-widget.php:30
+msgid "Spam"
+msgstr "Spam"
+
+#: dokan/dashboard/review-widget.php:35
+msgid "Trash"
+msgstr "Papelera"
+
+#: dokan/global/product-tab.php:12
+msgid "Vendor Information"
+msgstr "Información del Vendedor"
+
+#: dokan/products/products-listing.php:75
+#: dokan/products/products-listing.php:270
+msgid "Add new product"
+msgstr "Añadir nuevo producto"
+
+#: dokan/products/products-listing.php:96
+msgid "Select bulk action"
+msgstr "Seleccionar acción masiva"
+
+#: dokan/products/products-listing.php:107 dokan/store-lists-filter.php:39
+msgid "Apply"
+msgstr "Aplicar"
+
+#: dokan/products/products-listing.php:116 inc/customizer/home.php:204
+#: inc/customizer/home.php:352
+msgid "Image"
+msgstr "Imagen"
+
+#: dokan/products/products-listing.php:117
+#: woocommerce/single-product-reviews.php:84
+msgid "Name"
+msgstr "Nombre"
+
+#: dokan/products/products-listing.php:118 envato_setup/envato_setup.php:1265
+#: envato_setup/new_envato_setup.php:1258
+#: inc/class-tgm-plugin-activation.php:2554
+msgid "Status"
+msgstr "Estado"
+
+#: dokan/products/products-listing.php:122
+msgid "SKU"
+msgstr "SKU"
+
+#: dokan/products/products-listing.php:123
+msgid "Stock"
+msgstr "Stock"
+
+#: dokan/products/products-listing.php:124 woocommerce/cart/cart.php:31
+#: woocommerce/cart/cart.php:82
+msgid "Price"
+msgstr "Precio"
+
+#: dokan/products/products-listing.php:125
+msgid ""
+"Earning could be greater than or less than the calculated value based on "
+"different criteria like tax and shipping fee receiver"
+msgstr ""
+"Las ganancias podrían ser mayores o menores que el valor calculado en "
+"función de diferentes criterios como impuestos y tarifa de envío"
+
+#: dokan/products/products-listing.php:126
+#: inc/class-tgm-plugin-activation.php:2549
+msgid "Type"
+msgstr "Tipo"
+
+#: dokan/products/products-listing.php:127
+msgid "Views"
+msgstr "Vistas"
+
+#: dokan/products/products-listing.php:128 inc/customizer/blog.php:67
+#: inc/customizer/blog.php:125
+msgid "Date"
+msgstr "Fecha"
+
+#: dokan/products/products-listing.php:137
+msgid "Simple"
+msgstr "Simple"
+
+#: dokan/products/products-listing.php:219
+msgid "No product found"
+msgstr "No se encontró el producto"
+
+#: dokan/products/products-listing.php:242
+msgid "&laquo; Previous"
+msgstr "&laquo; Anterior"
+
+#: dokan/products/products-listing.php:243
+msgid "Next &raquo;"
+msgstr "Siguiente &raquo;"
+
+#: dokan/products/products-listing.php:258
+msgid "No Products Found!"
+msgstr "¡No se encontraron Productos!"
+
+#: dokan/products/products-listing.php:263
+msgid "Ready to start selling something awesome?"
+msgstr "¿Listo para empezar a vender algo impresionante?"
+
+#: dokan/store-header.php:21
+msgid "Store Open"
+msgstr "Tienda Abierta"
+
+#: dokan/store-header.php:22
+msgid "Store Closed"
+msgstr "Tienda Cerrada"
+
+#: dokan/store-header.php:156
+msgid "Vendor's Listings"
+msgstr "Listados del Vendedor"
+
+#: dokan/store-lists-filter.php:30
+msgid "Search Vendors"
+msgstr "Buscar Vendedores"
+
+#: dokan/store-lists-filter.php:38 envato_setup/envato_setup.php:716
+#: envato_setup/new_envato_setup.php:716 inc/extras.php:197
+#: inc/megamenu.php:583
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: dokan/store-lists-filter.php:60
+msgid "Filter"
+msgstr "Filtrar"
+
+#: dokan/store-lists-filter.php:65 dokan/store-lists-filter.php:67
+msgid "Sort by"
+msgstr "Ordenar por"
+
+#: dokan/store-lists-loop.php:128
+msgid "&larr; Previous"
+msgstr "&larr; Anterior"
+
+#: dokan/store-lists-loop.php:129
+msgid "Next &rarr;"
+msgstr "Siguiente &rarr;"
+
+#: dokan/store-lists-loop.php:155
+msgid "No vendor found!"
+msgstr "¡No se encontró ningún vendedor!"
+
+#: dokan/store-reviews.php:62
+msgid "Vendor Review"
+msgstr "Reseña del Vendedor"
+
+#: dokan/store.php:74
+msgid "Enter product name"
+msgstr "Ingresa el nombre del producto"
+
+#: dokan/store.php:80
+msgid "Shop order"
+msgstr "Orden de compra"
+
+#: dokan/store.php:113
+msgid "No products were found of this vendor!"
+msgstr "¡No se encontraron productos de este vendedor!"
+
+#: dokan/vendor-biography.php:46
+msgid "Vendor Biography"
+msgstr "Biografía del Vendedor"
+
+#: dokan/widgets/store-contact-form.php:16
+msgid "Your Name"
+msgstr "Tu Nombre"
+
+#: dokan/widgets/store-contact-form.php:19
+msgid "you@example.com"
+msgstr "tu@example.com"
+
+#: dokan/widgets/store-contact-form.php:22
+msgid "Type your messsage..."
+msgstr "Escribe tu mensaje..."
+
+#: dokan/widgets/store-map.php:30
+msgid "Mapbox Access Token not found"
+msgstr "Token de Acceso a Mapbox no encontrado"
+
+#: dokan/widgets/store-open-close.php:22
+msgid "Off Day"
+msgstr "Día Libre"
+
+#: envato_setup/envato_setup.php:405 envato_setup/envato_setup.php:410
+#: envato_setup/new_envato_setup.php:405 envato_setup/new_envato_setup.php:410
+msgid "Setup Wizard"
+msgstr "Asistente de Configuración"
+
+#: envato_setup/envato_setup.php:430 envato_setup/new_envato_setup.php:430
+msgid "Introduction"
+msgstr "Introducción"
+
+#: envato_setup/envato_setup.php:436 envato_setup/new_envato_setup.php:436
+msgid "License Activation"
+msgstr "Activación de Licencia"
+
+#: envato_setup/envato_setup.php:442 envato_setup/new_envato_setup.php:442
+msgid "Plugins"
+msgstr "Plugins"
+
+#: envato_setup/envato_setup.php:454 envato_setup/new_envato_setup.php:454
+msgid "Content"
+msgstr "Contenido"
+
+#: envato_setup/envato_setup.php:469 envato_setup/new_envato_setup.php:469
+msgid "Support"
+msgstr "Soporte"
+
+#: envato_setup/envato_setup.php:474 envato_setup/new_envato_setup.php:474
+msgid "Mutli Vendor"
+msgstr "Multi Vendedor"
+
+#: envato_setup/envato_setup.php:479 envato_setup/new_envato_setup.php:479
+msgid "Ready!"
+msgstr "¡Listo!"
+
+#: envato_setup/envato_setup.php:512 envato_setup/new_envato_setup.php:512
+msgid "...verifying"
+msgstr "...verificando"
+
+#: envato_setup/envato_setup.php:571 envato_setup/new_envato_setup.php:571
+msgid "Theme &rsaquo; Setup Wizard"
+msgstr "Tema &rsaquo; Asistente de Configuración"
+
+#: envato_setup/envato_setup.php:605 envato_setup/new_envato_setup.php:605
+msgid "Return to the WordPress Dashboard"
+msgstr "Volver al Panel de Control de WordPress"
+
+#: envato_setup/envato_setup.php:698 envato_setup/envato_setup.php:707
+#: envato_setup/envato_setup.php:722 envato_setup/envato_setup.php:860
+#: envato_setup/new_envato_setup.php:698 envato_setup/new_envato_setup.php:707
+#: envato_setup/new_envato_setup.php:722 envato_setup/new_envato_setup.php:857
+#, php-format
+msgid "Welcome to the setup wizard for %s."
+msgstr "Bienvenido al asistente de configuración para %s."
+
+#: envato_setup/envato_setup.php:699 envato_setup/new_envato_setup.php:699
+msgid ""
+"It looks like you may have recently upgraded to this theme. Great! This "
+"setup wizard will help ensure all the default settings are correct. It will "
+"also show some information about your new website and support options."
+msgstr ""
+"Parece que recientemente has actualizado a este tema. ¡Genial! Este "
+"asistente de configuración ayudará a asegurar que todos los ajustes "
+"predeterminados sean correctos. También mostrará información sobre tu nuevo "
+"sitio web y opciones de soporte."
+
+#: envato_setup/envato_setup.php:701 envato_setup/envato_setup.php:726
+#: envato_setup/envato_setup.php:851 envato_setup/new_envato_setup.php:701
+#: envato_setup/new_envato_setup.php:726 envato_setup/new_envato_setup.php:851
+msgid "Let's Go!"
+msgstr "¡Vamos!"
+
+#: envato_setup/envato_setup.php:702 envato_setup/envato_setup.php:727
+#: envato_setup/new_envato_setup.php:702 envato_setup/new_envato_setup.php:727
+msgid "Not right now"
+msgstr "No ahora"
+
+#: envato_setup/envato_setup.php:708 envato_setup/new_envato_setup.php:708
+msgid ""
+"It looks like you have already run the setup wizard. Below are some options:"
+" "
+msgstr ""
+"Parece que ya has ejecutado el asistente de configuración. A continuación se"
+" presentan algunas opciones: "
+
+#: envato_setup/envato_setup.php:711 envato_setup/new_envato_setup.php:711
+msgid "Run Setup Wizard Again"
+msgstr "Ejecutar Asistente de Configuración Nuevamente"
+
+#: envato_setup/envato_setup.php:723 envato_setup/new_envato_setup.php:723
+#, php-format
+msgid ""
+"Thank you for choosing the %s theme from Purethemes. This quick setup wizard"
+" will help you configure your new website. This wizard will install the "
+"required WordPress plugins, default content, logo and tell you a little "
+"about Help &amp; Support options. It should only take 5 minutes."
+msgstr ""
+"Gracias por elegir el tema %s de Purethemes. Este asistente de configuración"
+" rápido te ayudará a configurar tu nuevo sitio web. Este asistente instalará"
+" los plugins de WordPress requeridos, contenido predeterminado, logo y te "
+"informará un poco sobre opciones de Ayuda &amp; Soporte. Debería tomar solo "
+"5 minutos."
+
+#: envato_setup/envato_setup.php:724 envato_setup/new_envato_setup.php:724
+msgid ""
+"No time right now? If you don't want to go through the wizard, you can skip "
+"and return to the WordPress dashboard. Come back anytime if you change your "
+"mind!"
+msgstr ""
+"¿No tienes tiempo ahora? Si no deseas pasar por el asistente, puedes "
+"omitirlo y volver al panel de control de WordPress. ¡Vuelve en cualquier "
+"momento si cambias de opinión!"
+
+#: envato_setup/envato_setup.php:773 envato_setup/new_envato_setup.php:773
+msgid ""
+"Options have been reset. Please go to Appearance > Customize in the "
+"WordPress backend."
+msgstr ""
+"Las opciones han sido restablecidas. Por favor ve a Apariencia > "
+"Personalizar en el backend de WordPress."
+
+#: envato_setup/envato_setup.php:848 envato_setup/new_envato_setup.php:848
+#, php-format
+msgid "Thank you for activating your %s license."
+msgstr "Gracias por activar tu licencia de %s."
+
+#: envato_setup/envato_setup.php:889 envato_setup/new_envato_setup.php:882
+msgid "License code"
+msgstr "Código de licencia"
+
+#: envato_setup/envato_setup.php:897 envato_setup/new_envato_setup.php:890
+#: woocommerce/myaccount/form-login.php:85
+msgid "Email address"
+msgstr "Dirección de correo electrónico"
+
+#: envato_setup/envato_setup.php:949 envato_setup/new_envato_setup.php:949
+msgid "Default Plugins"
+msgstr "Plugins Predeterminados"
+
+#: envato_setup/envato_setup.php:956 envato_setup/new_envato_setup.php:956
+msgid ""
+"Your website needs a few essential plugins. The following plugins will be "
+"installed or updated:"
+msgstr ""
+"Tu sitio web necesita algunos plugins esenciales. Los siguientes plugins "
+"serán instalados o actualizados:"
+
+#: envato_setup/envato_setup.php:988 envato_setup/new_envato_setup.php:981
+msgid ""
+"Good news! All plugins are already installed and up to date. Please "
+"continue."
+msgstr ""
+"¡Buenas noticias! Todos los plugins ya están instalados y actualizados. Por "
+"favor continúa."
+
+#: envato_setup/envato_setup.php:991 envato_setup/new_envato_setup.php:984
+msgid "You can add and remove plugins later on from within WordPress."
+msgstr "Puedes agregar y eliminar plugins más adelante desde WordPress."
+
+#: envato_setup/envato_setup.php:994 envato_setup/envato_setup.php:1286
+#: envato_setup/envato_setup.php:2876 envato_setup/envato_setup.php:2944
+#: envato_setup/envato_setup.php:3028 envato_setup/envato_setup.php:3096
+#: envato_setup/envato_setup.php:3156 envato_setup/new_envato_setup.php:987
+#: envato_setup/new_envato_setup.php:1279
+#: envato_setup/new_envato_setup.php:2843
+#: envato_setup/new_envato_setup.php:2911
+#: envato_setup/new_envato_setup.php:2995
+#: envato_setup/new_envato_setup.php:3061
+#: envato_setup/new_envato_setup.php:3100
+msgid "Continue"
+msgstr "Continuar"
+
+#: envato_setup/envato_setup.php:995 envato_setup/envato_setup.php:1287
+#: envato_setup/envato_setup.php:2877 envato_setup/envato_setup.php:2945
+#: envato_setup/envato_setup.php:3041 envato_setup/new_envato_setup.php:988
+#: envato_setup/new_envato_setup.php:1280
+#: envato_setup/new_envato_setup.php:2844
+#: envato_setup/new_envato_setup.php:2912
+#: envato_setup/new_envato_setup.php:3008
+#: envato_setup/new_envato_setup.php:3116
+msgid "Skip this step"
+msgstr "Saltar este paso"
+
+#: envato_setup/envato_setup.php:1006 envato_setup/new_envato_setup.php:999
+msgid "No Slug Found"
+msgstr "No se encontró Slug"
+
+#: envato_setup/envato_setup.php:1022 envato_setup/new_envato_setup.php:1015
+msgid "Activating Plugin"
+msgstr "Activando Plugin"
+
+#: envato_setup/envato_setup.php:1037 envato_setup/new_envato_setup.php:1030
+msgid "Updating Plugin"
+msgstr "Actualizando Plugin"
+
+#: envato_setup/envato_setup.php:1052 envato_setup/new_envato_setup.php:1045
+msgid "Installing Plugin"
+msgstr "Instalando Plugin"
+
+#: envato_setup/envato_setup.php:1062 envato_setup/new_envato_setup.php:1055
+msgid "Success"
+msgstr "Éxito"
+
+#: envato_setup/envato_setup.php:1084 envato_setup/new_envato_setup.php:1077
+#, php-format
+msgid "This will create default %s as seen in the demo."
+msgstr "Esto creará %s predeterminado como se ve en la demostración."
+
+#: envato_setup/envato_setup.php:1085 envato_setup/envato_setup.php:1098
+#: envato_setup/envato_setup.php:1108 envato_setup/envato_setup_init.php:67
+#: envato_setup/new_envato_setup.php:1078
+#: envato_setup/new_envato_setup.php:1091
+#: envato_setup/new_envato_setup.php:1101
+msgid "Pending."
+msgstr "Pendiente."
+
+#: envato_setup/envato_setup.php:1086 envato_setup/new_envato_setup.php:1079
+msgid "Installing."
+msgstr "Instalando."
+
+#: envato_setup/envato_setup.php:1087 envato_setup/envato_setup.php:1100
+#: envato_setup/envato_setup.php:1110 envato_setup/envato_setup_init.php:69
+#: envato_setup/new_envato_setup.php:1080
+#: envato_setup/new_envato_setup.php:1093
+#: envato_setup/new_envato_setup.php:1103
+msgid "Success."
+msgstr "Éxito."
+
+#: envato_setup/envato_setup.php:1096 envato_setup/new_envato_setup.php:1089
+msgid "Widgets"
+msgstr "Widgets"
+
+#: envato_setup/envato_setup.php:1097 envato_setup/new_envato_setup.php:1090
+msgid "Insert default sidebar widgets as seen in the demo."
+msgstr ""
+"Insertar widgets predeterminados en la barra lateral como se ve en la "
+"demostración."
+
+#: envato_setup/envato_setup.php:1099 envato_setup/new_envato_setup.php:1092
+msgid "Installing Default Widgets."
+msgstr "Instalando Widgets Predeterminados."
+
+#: envato_setup/envato_setup.php:1106 envato_setup/new_envato_setup.php:1099
+msgid "Settings"
+msgstr "Configuraciones"
+
+#: envato_setup/envato_setup.php:1107 envato_setup/new_envato_setup.php:1100
+msgid "Configure default settings."
+msgstr "Configurar ajustes predeterminados."
+
+#: envato_setup/envato_setup.php:1109 envato_setup/new_envato_setup.php:1102
+msgid "Installing Default Settings."
+msgstr "Instalando Configuraciones Predeterminadas."
+
+#: envato_setup/envato_setup.php:1127 envato_setup/new_envato_setup.php:1120
+msgid "Default Content"
+msgstr "Contenido Predeterminado"
+
+#: envato_setup/envato_setup.php:1255 envato_setup/new_envato_setup.php:1248
+msgid ""
+"It looks like you already have content installed on this website. If you "
+"would like to install the default demo content as well you can select it "
+"below. Otherwise just choose the upgrade option to ensure everything is up "
+"to date."
+msgstr ""
+"Parece que ya tienes contenido instalado en este sitio web. Si deseas "
+"instalar también el contenido de demostración predeterminado, puedes "
+"seleccionarlo a continuación. De lo contrario, solo elige la opción de "
+"actualización para asegurar que todo esté actualizado."
+
+#: envato_setup/new_envato_setup.php:1250
+msgid ""
+"It's time to insert some default content for your new WordPress website. "
+"Choose what you would like inserted below and click Continue. It is "
+"recommended to leave everything selected. Once inserted, this content can be"
+" managed from the WordPress admin dashboard. "
+msgstr ""
+"Es hora de insertar contenido predeterminado para tu nuevo sitio web de "
+"WordPress. Elige lo que te gustaría insertar a continuación y haz clic en "
+"Continuar. Se recomienda dejar todo seleccionado. Una vez insertado, este "
+"contenido puede ser gestionado desde el panel de administración de "
+"WordPress."
+
+#: envato_setup/envato_setup.php:1263 envato_setup/new_envato_setup.php:1256
+msgid "Item"
+msgstr "Artículo"
+
+#: envato_setup/envato_setup.php:1264 envato_setup/new_envato_setup.php:1257
+#: inc/megamenu.php:478
+msgid "Description"
+msgstr "Descripción"
+
+#: envato_setup/envato_setup.php:1299 envato_setup/new_envato_setup.php:1292
+msgid "No content Found"
+msgstr "No se encontró contenido"
+
+#: envato_setup/envato_setup.php:1367 envato_setup/new_envato_setup.php:1360
+msgid "Error"
+msgstr "Error"
+
+#: envato_setup/envato_setup.php:2410 envato_setup/new_envato_setup.php:2403
+msgid "Remote server did not respond"
+msgstr "El servidor remoto no respondió"
+
+#: envato_setup/envato_setup.php:2418 envato_setup/new_envato_setup.php:2411
+msgid "Remote file is incorrect size"
+msgstr "El archivo remoto tiene un tamaño incorrecto"
+
+#: envato_setup/envato_setup.php:2424 envato_setup/new_envato_setup.php:2417
+msgid "Zero size file downloaded"
+msgstr "Archivo descargado de cero tamaño"
+
+#: envato_setup/envato_setup.php:2430 envato_setup/new_envato_setup.php:2423
+#, php-format
+msgid "Remote file is too large, limit is %s"
+msgstr "El archivo remoto es demasiado grande, el límite es %s"
+
+#: envato_setup/envato_setup.php:2861 envato_setup/new_envato_setup.php:2828
+msgid "Site Style"
+msgstr "Estilo del Sitio"
+
+#: envato_setup/envato_setup.php:2863 envato_setup/new_envato_setup.php:2830
+msgid "Please choose your site style below."
+msgstr "Por favor elige el estilo de tu sitio a continuación."
+
+#: envato_setup/envato_setup.php:2908 envato_setup/new_envato_setup.php:2875
+msgid "Logo"
+msgstr "Logo"
+
+#: envato_setup/envato_setup.php:2910 envato_setup/new_envato_setup.php:2877
+#, php-format
+msgid ""
+"Please add your logo below. For best results, the logo should be a "
+"transparent PNG . The logo can be changed at any time from the Appearance > "
+"Customize area in your dashboard. Try %sEnvato Studio%s if you need a new "
+"logo designed."
+msgstr ""
+"Por favor añade tu logo a continuación. Para mejores resultados, el logo "
+"debe ser un PNG transparente. El logo se puede cambiar en cualquier momento "
+"desde Apariencia > Personalizar en tu panel de control. Prueba %sEnvato "
+"Studio%s si necesitas un nuevo diseño de logo."
+
+#: envato_setup/envato_setup.php:2930 envato_setup/new_envato_setup.php:2897
+msgid "Upload New Logo"
+msgstr "Subir Nuevo Logo"
+
+#: envato_setup/envato_setup.php:3001 envato_setup/new_envato_setup.php:2968
+msgid "Theme Updates"
+msgstr "Actualizaciones del Tema"
+
+#: envato_setup/envato_setup.php:3033 envato_setup/new_envato_setup.php:3000
+msgid ""
+"Please login using your ThemeForest account to enable Theme Updates. We "
+"update themes when a new feature is added or a bug is fixed. It is highly "
+"recommended to enable Theme Updates."
+msgstr ""
+"Inicie sesión con su cuenta de ThemeForest para habilitar las "
+"actualizaciones del tema. Actualizamos los temas cuando se añade una nueva "
+"función o se corrige un error. Se recomienda encarecidamente activar las "
+"actualizaciones del tema."
+
+#: envato_setup/envato_setup.php:3040 envato_setup/new_envato_setup.php:3007
+msgid "Login with Envato"
+msgstr "Iniciar sesión con Envato"
+
+#: envato_setup/new_envato_setup.php:3143
+msgid "Your Website is Ready!"
+msgstr "¡Tu sitio web está listo!"
+
+#: envato_setup/new_envato_setup.php:3154
+msgid "Next Steps"
+msgstr "Próximos pasos"
+
+#: envato_setup/new_envato_setup.php:3159
+msgid "Join Listeo Users FB Group"
+msgstr "Únete al grupo de usuarios de Listeo en Facebook"
+
+#: envato_setup/new_envato_setup.php:3164
+msgid "More Resources"
+msgstr "Más recursos"
+
+#: envato_setup/new_envato_setup.php:3166
+msgid "Read the Theme Documentation"
+msgstr "Lee la documentación del tema"
+
+#: envato_setup/new_envato_setup.php:3168
+msgid "Learn how to use WordPress"
+msgstr "Aprende a usar WordPress"
+
+#: envato_setup/new_envato_setup.php:3170
+msgid "Leave an Item Rating"
+msgstr "Deja una calificación del elemento"
+
+#: envato_setup/envato_setup.php:3334 envato_setup/new_envato_setup.php:3257
+#, php-format
+msgid "Something went wrong while trying to retrieve oauth token: %s"
+msgstr "Algo salió mal al intentar recuperar el token oauth: %s"
+
+#: envato_setup/envato_setup.php:3351 envato_setup/new_envato_setup.php:3274
+#, php-format
+msgid "Login for %s updates"
+msgstr "Iniciar sesión para actualizaciones de %s"
+
+#: envato_setup/envato_setup.php:3358 envato_setup/new_envato_setup.php:3281
+msgid "oAuth Login"
+msgstr "Iniciar sesión con oAuth"
+
+#: envato_setup/envato_setup.php:3523 envato_setup/new_envato_setup.php:3446
+msgid ""
+"Please activate ThemeForest updates to ensure you have the latest version of"
+" this theme."
+msgstr ""
+"Por favor, activa las actualizaciones de ThemeForest para asegurarte de que "
+"tienes la última versión de este tema."
+
+#: envato_setup/envato_setup.php:3526 envato_setup/new_envato_setup.php:3449
+#, php-format
+msgid "<a class=\"button button-primary\" href=\"%s\">Activate Updates</a>"
+msgstr "<a class=\"button button-primary\" href=\"%s\">Activar Actualizaciones</a>"
+
+#: envato_setup/envato_setup_init.php:65
+msgid "Upgrade"
+msgstr "Actualizar"
+
+#: envato_setup/envato_setup_init.php:66
+msgid "Upgrade Content and Settings"
+msgstr "Actualizar Contenido y Configuraciones"
+
+#: envato_setup/envato_setup_init.php:68
+msgid "Installing Updates."
+msgstr "Instalando Actualizaciones."
+
+#: footer.php:163
+msgid "Starting from"
+msgstr "Comenzando desde"
+
+#: footer.php:169
+msgid "Select dates to see prices"
+msgstr "Selecciona fechas para ver precios"
+
+#: footer.php:193 footer.php:195
+msgid "Book Now"
+msgstr "Reservar ahora"
+
+#: functions.php:68
+msgid "Main Menu"
+msgstr "Menú Principal"
+
+#: functions.php:69
+msgid "Side/Mobile Menu Widget"
+msgstr "Widget del Menú Lateral/Móvil"
+
+#: functions.php:70
+msgid "Dashboard Main Menu"
+msgstr "Menú Principal del Tablero"
+
+#: functions.php:71
+msgid "Dashboard Main Menu Guest only"
+msgstr "Menú Principal del Tablero solo para invitados"
+
+#: functions.php:72
+msgid "Dashboard Main Menu Owner only"
+msgstr "Menú Principal del Tablero solo para propietarios"
+
+#: functions.php:73
+msgid "Dashboard Listings Menu"
+msgstr "Menú de Listados del Tablero"
+
+#: functions.php:74
+msgid "Dashboard Account Menu"
+msgstr "Menú de Cuenta del Tablero"
+
+#: functions.php:75
+msgid "Dashboard Dokan Menu"
+msgstr "Menú Dokan del Tablero"
+
+#: functions.php:76
+msgid "Dashboard Top Menu"
+msgstr "Menú Superior del Tablero"
+
+#: functions.php:126
+msgid "Sidebar"
+msgstr "Barra Lateral"
+
+#: functions.php:128
+msgid "Add widgets here."
+msgstr "Agrega widgets aquí."
+
+#: functions.php:135
+msgid "Shop page sidebar"
+msgstr "Barra lateral de la página de tienda"
+
+#: functions.php:145
+msgid "Footer 1st Column"
+msgstr "Columna 1 del pie de página"
+
+#: functions.php:146
+msgid "1st column for widgets in Footer"
+msgstr "Columna 1 para widgets en el pie de página"
+
+#: functions.php:154
+msgid "Footer 2nd Column"
+msgstr "Columna 2 del pie de página"
+
+#: functions.php:155
+msgid "2nd column for widgets in Footer"
+msgstr "Columna 2 para widgets en el pie de página"
+
+#: functions.php:163
+msgid "Footer 3rd Column"
+msgstr "Columna 3 del pie de página"
+
+#: functions.php:164
+msgid "3rd column for widgets in Footer"
+msgstr "Columna 3 para widgets en el pie de página"
+
+#: functions.php:172
+msgid "Footer 4th Column"
+msgstr "Columna 4 del pie de página"
+
+#: functions.php:173
+msgid "4th column for widgets in Footer"
+msgstr "Columna 4 para widgets en el pie de página"
+
+#: functions.php:182
+msgid "Mobile Menu widget"
+msgstr "Widget del menú móvil"
+
+#: functions.php:183
+msgid "Mobilel Menu area"
+msgstr "Área del menú móvil"
+
+#: functions.php:350
+msgid "Back"
+msgstr "Atrás"
+
+#. translators: 1: rating 2: rating count
+#: functions.php:538
+#, php-format
+msgid "%1$s based on %2$s rating"
+msgid_plural "Rated %1$s based on %2$s ratings"
+msgstr[0] "%1$s basado en %2$s calificación"
+msgstr[1] "Calificado %1$s basado en %2$s calificaciones"
+
+#. translators: %s: rating
+#: functions.php:541
+#, php-format
+msgid "%s out of 5"
+msgstr "%s de 5"
+
+#: header-split.php:177
+msgid "Sign In"
+msgstr "Iniciar sesión"
+
+#: inc/class-tgm-plugin-activation.php:327
+msgid "Install Required Plugins"
+msgstr "Instalar Plugins Requeridos"
+
+#: inc/class-tgm-plugin-activation.php:328
+msgid "Install Plugins"
+msgstr "Instalar Plugins"
+
+#. translators: %s: plugin name.
+#: inc/class-tgm-plugin-activation.php:330
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr "Instalando el Plugin: %s"
+
+#. translators: %s: plugin name.
+#: inc/class-tgm-plugin-activation.php:332
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr "Actualizando el Plugin: %s"
+
+#: inc/class-tgm-plugin-activation.php:333
+msgid "Something went wrong with the plugin API."
+msgstr "Algo salió mal con la API del plugin."
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:336
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] "Este tema requiere el siguiente plugin: %1$s."
+msgstr[1] "Este tema requiere los siguientes plugins: %1$s."
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:342
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] "Este tema recomienda el siguiente plugin: %1$s."
+msgstr[1] "Este tema recomienda los siguientes plugins: %1$s."
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:348
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+"El siguiente plugin necesita ser actualizado a su última versión para "
+"garantizar la máxima compatibilidad con este tema: %1$s."
+msgstr[1] ""
+"Los siguientes plugins necesitan ser actualizados a su última versión para "
+"garantizar la máxima compatibilidad con este tema: %1$s."
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:354
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] "Hay una actualización disponible para: %1$s."
+msgstr[1] "Hay actualizaciones disponibles para los siguientes plugins: %1$s."
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:360
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] "El siguiente plugin requerido está actualmente inactivo: %1$s."
+msgstr[1] ""
+"Los siguientes plugins requeridos están actualmente inactivos: %1$s."
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:366
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] "El siguiente plugin recomendado está actualmente inactivo: %1$s."
+msgstr[1] ""
+"Los siguientes plugins recomendados están actualmente inactivos: %1$s."
+
+#: inc/class-tgm-plugin-activation.php:371
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] "Comenzar a instalar plugin"
+msgstr[1] "Comenzar a instalar plugins"
+
+#: inc/class-tgm-plugin-activation.php:376
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] "Comenzar a actualizar plugin"
+msgstr[1] "Comenzar a actualizar plugins"
+
+#: inc/class-tgm-plugin-activation.php:381
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] "Comenzar a activar plugin"
+msgstr[1] "Comenzar a activar plugins"
+
+#: inc/class-tgm-plugin-activation.php:385
+msgid "Return to Required Plugins Installer"
+msgstr "Regresar al Instalador de Plugins Requeridos"
+
+#: inc/class-tgm-plugin-activation.php:386
+#: inc/class-tgm-plugin-activation.php:827
+#: inc/class-tgm-plugin-activation.php:2533
+#: inc/class-tgm-plugin-activation.php:3563
+msgid "Return to the Dashboard"
+msgstr "Regresar al Tablero"
+
+#: inc/class-tgm-plugin-activation.php:387
+#: inc/class-tgm-plugin-activation.php:3159
+msgid "Plugin activated successfully."
+msgstr "Plugin activado exitosamente."
+
+#: inc/class-tgm-plugin-activation.php:388
+msgid "Plugin was activated successfully:"
+msgstr "Plugin activado con éxito:"
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:390
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr "No se tomó ninguna acción. El plugin %1$s ya estaba activo."
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:392
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+"Plugin no activado. Se necesita una versión superior de %s para este tema. "
+"Por favor, actualiza el plugin."
+
+#. translators: 1: dashboard link.
+#: inc/class-tgm-plugin-activation.php:394
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr "Todos los plugins instalados y activados con éxito. %1$s"
+
+#: inc/class-tgm-plugin-activation.php:395
+msgid "Dismiss this notice"
+msgstr "Desestimar este aviso"
+
+#: inc/class-tgm-plugin-activation.php:396
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+"Hay uno o más plugins requeridos o recomendados que instalar, actualizar o "
+"activar."
+
+#: inc/class-tgm-plugin-activation.php:397
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+"Por favor, contacta al administrador de este sitio para obtener ayuda."
+
+#: inc/class-tgm-plugin-activation.php:522
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr "Este plugin necesita ser actualizado para ser compatible con tu tema."
+
+#: inc/class-tgm-plugin-activation.php:523
+msgid "Update Required"
+msgstr "Actualización Requerida"
+
+#: inc/class-tgm-plugin-activation.php:934
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+"El paquete de plugin remoto no contiene una carpeta con el slug deseado y el"
+" cambio de nombre no funcionó."
+
+#: inc/class-tgm-plugin-activation.php:934
+#: inc/class-tgm-plugin-activation.php:937
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+"Por favor, contacta al proveedor del plugin y pídeles que empaqueten su "
+"plugin de acuerdo a las directrices de WordPress."
+
+#: inc/class-tgm-plugin-activation.php:937
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+"El paquete de plugin remoto consiste en más de un archivo, pero los archivos"
+" no están empaquetados en una carpeta."
+
+#: inc/class-tgm-plugin-activation.php:1121
+#: inc/class-tgm-plugin-activation.php:2948
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr "y"
+
+#. translators: %s: version number
+#: inc/class-tgm-plugin-activation.php:1982
+#, php-format
+msgid "TGMPA v%s"
+msgstr "TGMPA v%s"
+
+#: inc/class-tgm-plugin-activation.php:2273
+msgid "Required"
+msgstr "Requerido"
+
+#: inc/class-tgm-plugin-activation.php:2276
+msgid "Recommended"
+msgstr "Recomendado"
+
+#: inc/class-tgm-plugin-activation.php:2292
+msgid "WordPress Repository"
+msgstr "Repositorio de WordPress"
+
+#: inc/class-tgm-plugin-activation.php:2295
+msgid "External Source"
+msgstr "Fuente Externa"
+
+#: inc/class-tgm-plugin-activation.php:2298
+msgid "Pre-Packaged"
+msgstr "Preempaquetado"
+
+#: inc/class-tgm-plugin-activation.php:2315
+msgid "Not Installed"
+msgstr "No Instalado"
+
+#: inc/class-tgm-plugin-activation.php:2319
+msgid "Installed But Not Activated"
+msgstr "Instalado pero no activado"
+
+#: inc/class-tgm-plugin-activation.php:2321 template-dashboard.php:349
+msgid "Active"
+msgstr "Activo"
+
+#: inc/class-tgm-plugin-activation.php:2327
+msgid "Required Update not Available"
+msgstr "Actualización requerida no disponible"
+
+#: inc/class-tgm-plugin-activation.php:2330
+msgid "Requires Update"
+msgstr "Requiere actualización"
+
+#: inc/class-tgm-plugin-activation.php:2333
+msgid "Update recommended"
+msgstr "Actualización recomendada"
+
+#. translators: 1: install status, 2: update status
+#: inc/class-tgm-plugin-activation.php:2342
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2388
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] "Todos <span class=\"count\">(%s)</span>"
+msgstr[1] "Todos <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2392
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] "Por instalar <span class=\"count\">(%s)</span>"
+msgstr[1] "Por instalar <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2396
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] "Actualización disponible <span class=\"count\">(%s)</span>"
+msgstr[1] "Actualización disponible <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2400
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] "Por activar <span class=\"count\">(%s)</span>"
+msgstr[1] "Por activar <span class=\"count\">(%s)</span>"
+
+#: inc/class-tgm-plugin-activation.php:2482
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr "desconocido"
+
+#: inc/class-tgm-plugin-activation.php:2490
+msgid "Installed version:"
+msgstr "Versión instalada:"
+
+#: inc/class-tgm-plugin-activation.php:2498
+msgid "Minimum required version:"
+msgstr "Versión mínima requerida:"
+
+#: inc/class-tgm-plugin-activation.php:2510
+msgid "Available version:"
+msgstr "Versión disponible:"
+
+#: inc/class-tgm-plugin-activation.php:2533
+msgid "No plugins to install, update or activate."
+msgstr "No hay plugins para instalar, actualizar o activar."
+
+#: inc/class-tgm-plugin-activation.php:2547
+msgid "Plugin"
+msgstr "Plugin"
+
+#: inc/class-tgm-plugin-activation.php:2548
+msgid "Source"
+msgstr "Fuente"
+
+#: inc/class-tgm-plugin-activation.php:2553
+msgid "Version"
+msgstr "Versión"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/class-tgm-plugin-activation.php:2603
+#, php-format
+msgid "Install %2$s"
+msgstr "Instalar %2$s"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/class-tgm-plugin-activation.php:2608
+#, php-format
+msgid "Update %2$s"
+msgstr "Actualizar %2$s"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/class-tgm-plugin-activation.php:2614
+#, php-format
+msgid "Activate %2$s"
+msgstr "Activar %2$s"
+
+#: inc/class-tgm-plugin-activation.php:2684
+msgid "Upgrade message from the plugin author:"
+msgstr "Mensaje de actualización del autor del plugin:"
+
+#: inc/class-tgm-plugin-activation.php:2717
+msgid "Install"
+msgstr "Instalar"
+
+#: inc/class-tgm-plugin-activation.php:2723
+msgid "Update"
+msgstr "Actualizar"
+
+#: inc/class-tgm-plugin-activation.php:2726
+msgid "Activate"
+msgstr "Activar"
+
+#: inc/class-tgm-plugin-activation.php:2757
+msgid "No plugins were selected to be installed. No action taken."
+msgstr "No se seleccionaron plugins para instalar. No se tomó ninguna acción."
+
+#: inc/class-tgm-plugin-activation.php:2759
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+"No se seleccionaron plugins para actualizar. No se tomó ninguna acción."
+
+#: inc/class-tgm-plugin-activation.php:2800
+msgid "No plugins are available to be installed at this time."
+msgstr "No hay plugins disponibles para instalar en este momento."
+
+#: inc/class-tgm-plugin-activation.php:2802
+msgid "No plugins are available to be updated at this time."
+msgstr "No hay plugins disponibles para actualizar en este momento."
+
+#: inc/class-tgm-plugin-activation.php:2908
+msgid "No plugins were selected to be activated. No action taken."
+msgstr "No se seleccionaron plugins para activar. No se tomó ninguna acción."
+
+#: inc/class-tgm-plugin-activation.php:2934
+msgid "No plugins are available to be activated at this time."
+msgstr "No hay plugins disponibles para activar en este momento."
+
+#: inc/class-tgm-plugin-activation.php:2952
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] "El siguiente plugin se activó con éxito:"
+msgstr[1] "Los siguientes plugins se activaron con éxito:"
+
+#: inc/class-tgm-plugin-activation.php:3158
+msgid "Plugin activation failed."
+msgstr "Falló la activación del plugin."
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/class-tgm-plugin-activation.php:3481
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr "Actualizando Plugin %1$s (%2$d/%3$d)"
+
+#. translators: 1: plugin name, 2: error message.
+#: inc/class-tgm-plugin-activation.php:3484
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr "Ocurrió un error mientras se instalaba %1$s: <strong>%2$s</strong>."
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:3486
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr "La instalación de %1$s falló."
+
+#: inc/class-tgm-plugin-activation.php:3490
+msgid ""
+"The installation and activation process is starting. This process may take a"
+" while on some hosts, so please be patient."
+msgstr ""
+"El proceso de instalación y activación está comenzando. Este proceso puede "
+"tardar un poco en algunos hosts, así que por favor ten paciencia."
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:3492
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr "%1$s instalado y activado con éxito."
+
+#: inc/class-tgm-plugin-activation.php:3492
+#: inc/class-tgm-plugin-activation.php:3500
+msgid "Show Details"
+msgstr "Mostrar Detalles"
+
+#: inc/class-tgm-plugin-activation.php:3492
+#: inc/class-tgm-plugin-activation.php:3500
+msgid "Hide Details"
+msgstr "Ocultar Detalles"
+
+#: inc/class-tgm-plugin-activation.php:3493
+msgid "All installations and activations have been completed."
+msgstr "Todas las instalaciones y activaciones se han completado."
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/class-tgm-plugin-activation.php:3495
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr "Instalando y Activando Plugin %1$s (%2$d/%3$d)"
+
+#: inc/class-tgm-plugin-activation.php:3498
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+"El proceso de instalación está comenzando. Este proceso puede tardar un poco"
+" en algunos hosts, así que por favor ten paciencia."
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:3500
+#, php-format
+msgid "%1$s installed successfully."
+msgstr "%1$s instalado con éxito."
+
+#: inc/class-tgm-plugin-activation.php:3501
+msgid "All installations have been completed."
+msgstr "Todas las instalaciones se han completado."
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/class-tgm-plugin-activation.php:3503
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr "Instalando Plugin %1$s (%2$d/%3$d)"
+
+#: inc/customizer/blog.php:14 inc/customizer/header.php:14
+msgid "--Select slider--"
+msgstr "--Seleccionar slider--"
+
+#: inc/customizer/blog.php:26
+msgid "Blog"
+msgstr "Blog"
+
+#: inc/customizer/blog.php:27
+msgid "Blog related settings"
+msgstr "Configuraciones relacionadas con el blog"
+
+#: inc/customizer/blog.php:31
+msgid "Blog Options"
+msgstr "Opciones del blog"
+
+#: inc/customizer/blog.php:32
+msgid "Blog related options"
+msgstr "Opciones relacionadas con el blog"
+
+#: inc/customizer/blog.php:44
+msgid "Blog layout"
+msgstr "Diseño del blog"
+
+#: inc/customizer/blog.php:45
+msgid "Choose the sidebar side for blog"
+msgstr "Elige el lado de la barra lateral para el blog"
+
+#: inc/customizer/blog.php:60
+msgid "Post meta informations on single post"
+msgstr "Meta información del post en post único"
+
+#: inc/customizer/blog.php:61
+msgid "Set which elements of posts meta data you want to display"
+msgstr "Configura qué elementos de los datos meta del post deseas mostrar"
+
+#: inc/customizer/blog.php:66 inc/customizer/blog.php:124
+msgid "Author"
+msgstr "Autor"
+
+#: inc/customizer/blog.php:68 inc/customizer/blog.php:126
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: inc/customizer/blog.php:69 inc/customizer/blog.php:127
+msgid "Categories"
+msgstr "Categorías"
+
+#: inc/customizer/blog.php:76
+msgid "Share buttons on single post"
+msgstr "Botones de compartir en post único"
+
+#: inc/customizer/blog.php:77
+msgid "Set which share buttons you want to display on single blog post"
+msgstr ""
+"Configura qué botones de compartir deseas mostrar en el post único del blog"
+
+#: inc/customizer/blog.php:82
+msgid "Facebook"
+msgstr "Facebook"
+
+#: inc/customizer/blog.php:83 template-parts/content-single.php:42
+msgid "Twitter"
+msgstr "Twitter"
+
+#: inc/customizer/blog.php:85
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: inc/customizer/blog.php:92
+msgid "Display \"About Author\" box below post."
+msgstr "Mostrar cuadro \"Sobre el autor\" debajo del post."
+
+#: inc/customizer/blog.php:93
+msgid "Author needs to have Bio field filled."
+msgstr "El autor debe completar el campo de biografía."
+
+#: inc/customizer/blog.php:98 inc/customizer/blog.php:110
+#: inc/customizer/header.php:57 inc/customizer/header.php:70
+#: inc/customizer/header.php:83 inc/customizer/header.php:103
+#: inc/customizer/header.php:115 inc/customizer/header.php:128
+#: inc/customizer/header.php:147 inc/customizer/home.php:59
+#: inc/customizer/home.php:96 inc/customizer/home.php:109
+#: inc/customizer/home.php:182 inc/customizer/home.php:234
+#: inc/customizer/listings.php:53 inc/customizer/listings.php:319
+#: inc/customizer/var.php:142 inc/customizer/var.php:185
+#: inc/customizer/var.php:230 inc/customizer/var.php:286
+msgid "Enable"
+msgstr "Habilitar"
+
+#: inc/customizer/blog.php:99 inc/customizer/blog.php:111
+#: inc/customizer/header.php:58 inc/customizer/header.php:71
+#: inc/customizer/header.php:84 inc/customizer/header.php:104
+#: inc/customizer/header.php:116 inc/customizer/header.php:129
+#: inc/customizer/header.php:148 inc/customizer/home.php:60
+#: inc/customizer/home.php:97 inc/customizer/home.php:110
+#: inc/customizer/home.php:183 inc/customizer/home.php:235
+#: inc/customizer/listings.php:54 inc/customizer/listings.php:178
+#: inc/customizer/listings.php:320 inc/customizer/var.php:143
+#: inc/customizer/var.php:186 inc/customizer/var.php:231
+#: inc/customizer/var.php:287 inc/meta-boxes.php:293 inc/meta-boxes.php:305
+msgid "Disable"
+msgstr "Deshabilitar"
+
+#: inc/customizer/blog.php:105
+msgid "Display \"Related posts\" box below post"
+msgstr "Mostrar cuadro de \"Publicaciones relacionadas\" debajo de la publicación"
+
+#: inc/customizer/blog.php:118
+msgid "Post meta informations on blog post"
+msgstr "Información meta de la publicación en la entrada del blog"
+
+#: inc/customizer/blog.php:119
+msgid ""
+"Set which elements of posts meta data you want to display on blog and "
+"archive pages"
+msgstr ""
+"Configura qué elementos de los metadatos de las publicaciones deseas mostrar"
+" en las páginas de blog y archivo"
+
+#: inc/customizer/blog.php:128
+msgid "Comments"
+msgstr "Comentarios"
+
+#: inc/customizer/blog.php:137
+msgid "Blog Header"
+msgstr "Encabezado del Blog"
+
+#: inc/customizer/blog.php:138 inc/customizer/header.php:40
+msgid "Header settings"
+msgstr "Configuraciones del encabezado"
+
+#: inc/customizer/blog.php:147
+msgid "Enable/Disable titlebar."
+msgstr "Habilitar/Deshabilitar la barra de título."
+
+#: inc/customizer/blog.php:151
+msgid "Show titlebar"
+msgstr "Mostrar barra de título"
+
+#: inc/customizer/blog.php:152
+msgid "Hide titlebar"
+msgstr "Ocultar barra de título"
+
+#: inc/customizer/blog.php:158
+msgid "Blog page title"
+msgstr "Título de la página del blog"
+
+#: inc/customizer/blog.php:167
+msgid "Blog page subtitle"
+msgstr "Subtítulo de la página del blog"
+
+#: inc/customizer/blog.php:175
+msgid "Choose gradient or solid color."
+msgstr "Elige un color sólido o un degradado."
+
+#: inc/customizer/blog.php:180
+msgid "Gradient"
+msgstr "Degradado"
+
+#: inc/customizer/blog.php:181
+msgid "Solid"
+msgstr "Sólido"
+
+#: inc/customizer/footer.php:3
+msgid "Footer Options"
+msgstr "Opciones de pie de página"
+
+#: inc/customizer/footer.php:4
+msgid "Footer related options"
+msgstr "Opciones relacionadas con el pie de página"
+
+#: inc/customizer/footer.php:29
+msgid "Copyrights text"
+msgstr "Texto de derechos de autor"
+
+#: inc/customizer/footer.php:38
+msgid "Footer widgets layout"
+msgstr "Diseño de widgets de pie de página"
+
+#: inc/customizer/footer.php:39
+msgid ""
+"Total width of footer is 16 columns, here you can decide layout based on "
+"columns number for each widget area in footer"
+msgstr ""
+"El ancho total del pie de página es de 16 columnas, aquí puedes decidir el "
+"diseño basado en el número de columnas para cada área de widget en el pie de"
+" página"
+
+#: inc/customizer/footer.php:44
+msgid "6 | 6"
+msgstr "6 | 6"
+
+#: inc/customizer/footer.php:45
+msgid "3 | 3 | 3 | 3"
+msgstr "3 | 3 | 3 | 3"
+
+#: inc/customizer/footer.php:46
+msgid "6 | 3 | 3 "
+msgstr "6 | 3 | 3"
+
+#: inc/customizer/footer.php:47
+msgid "5 | 4 | 3 "
+msgstr "5 | 4 | 3"
+
+#: inc/customizer/footer.php:48
+msgid "3 | 6 | 3"
+msgstr "3 | 6 | 3"
+
+#: inc/customizer/footer.php:49
+msgid "3 | 3 | 6"
+msgstr "3 | 3 | 6"
+
+#: inc/customizer/footer.php:50
+msgid "4 | 4 | 4"
+msgstr "4 | 4 | 4"
+
+#: inc/customizer/footer.php:51
+msgid "4 | 8"
+msgstr "4 | 8"
+
+#: inc/customizer/footer.php:52
+msgid "8 | 4"
+msgstr "8 | 4"
+
+#: inc/customizer/footer.php:53
+msgid "12"
+msgstr "12"
+
+#: inc/customizer/footer.php:62
+msgid "Footer style"
+msgstr "Estilo de pie de página"
+
+#: inc/customizer/footer.php:67 inc/customizer/var.php:157
+#: inc/meta-boxes.php:280
+msgid "Light"
+msgstr "Claro"
+
+#: inc/customizer/footer.php:68 inc/customizer/home.php:440
+#: inc/customizer/var.php:156 inc/meta-boxes.php:281
+msgid "Dark"
+msgstr "Oscuro"
+
+#: inc/customizer/footer.php:74
+msgid "Social Icons"
+msgstr "Íconos Sociales"
+
+#: inc/customizer/footer.php:79 inc/customizer/header.php:167
+#: inc/megamenu.php:485
+msgid "Icon"
+msgstr "Ícono"
+
+#: inc/customizer/footer.php:81 inc/customizer/header.php:169
+msgid "\"Add new\" social icon "
+msgstr "\"Agregar nuevo\" ícono social"
+
+#: inc/customizer/footer.php:87 inc/customizer/header.php:175
+msgid "Select Social Site"
+msgstr "Seleccionar Sitio Social"
+
+#: inc/customizer/footer.php:94 inc/customizer/header.php:182
+msgid "URL to  page"
+msgstr "URL de la página"
+
+#: inc/customizer/general.php:4
+msgid "General Options"
+msgstr "Opciones Generales"
+
+#: inc/customizer/general.php:5
+msgid "General options"
+msgstr "Opciones generales"
+
+#: inc/customizer/general.php:15
+msgid "Sidebar generator"
+msgstr "Generador de barra lateral"
+
+#: inc/customizer/general.php:23
+msgid "Sidebar name"
+msgstr "Nombre de la barra lateral"
+
+#: inc/customizer/general.php:24
+msgid "This will be name of sidebar"
+msgstr "Este será el nombre de la barra lateral"
+
+#: inc/customizer/general.php:29
+msgid "Sidebar ID"
+msgstr "ID de la barra lateral"
+
+#: inc/customizer/general.php:30
+msgid "Replace x with a number"
+msgstr "Reemplaza x con un número"
+
+#: inc/customizer/header.php:39
+msgid "Header"
+msgstr "Encabezado"
+
+#: inc/customizer/header.php:51
+msgid "Switching it to ON will  enable Slim mobile menu  for all pages"
+msgstr ""
+"Activalo a ON para habilitar el menú móvil Slim para todas las páginas"
+
+#: inc/customizer/header.php:64
+msgid ""
+"Switching it to ON will globally enable Header with Search Form for all "
+"pages"
+msgstr ""
+"Activar a ON habilitará globalmente el Encabezado con Formulario de Búsqueda"
+" para todas las páginas"
+
+#: inc/customizer/header.php:77
+msgid "Switching it to ON will globally enable sticky header for all pages"
+msgstr ""
+"Activar a ON habilitará globalmente el encabezado fijo para todas las "
+"páginas"
+
+#: inc/customizer/header.php:98
+msgid "Display Cart in header"
+msgstr "Mostrar carrito en el encabezado"
+
+#: inc/customizer/header.php:110
+msgid "Display \"My account\" button in header"
+msgstr "Mostrar botón \"Mi cuenta\" en el encabezado"
+
+#: inc/customizer/header.php:123
+msgid "Display \"Add Listing\" button in header"
+msgstr "Mostrar botón \"Agregar Listado\" en el encabezado"
+
+#: inc/customizer/header.php:142
+msgid "Full width header"
+msgstr "Encabezado de ancho completo"
+
+#: inc/customizer/header.php:161
+msgid "Side menu Social Icons"
+msgstr "Íconos Sociales del menú lateral"
+
+#: inc/customizer/header.php:162
+msgid ""
+"This settings applies for Header with Search form and side moving menu or "
+"mobile menu"
+msgstr ""
+"Esta configuración se aplica al Encabezado con formulario de búsqueda y menú"
+" móvil o menú lateral"
+
+#: inc/customizer/home.php:6
+msgid "Home Search Options"
+msgstr "Opciones de Búsqueda en la Página de Inicio"
+
+#: inc/customizer/home.php:7
+msgid "Options for Home Page templates"
+msgstr "Opciones para plantillas de la Página de Inicio"
+
+#: inc/customizer/home.php:16 inc/customizer/home.php:26
+msgid ""
+"If you have bought Listeo after June 2022 your homepages are built entirely "
+"with Elementor and settings below do not apply for your site, this is only "
+"for homepages that are using one of \"Home Page Templates\""
+msgstr ""
+"Si compraste Listeo después de junio de 2022, tus páginas de inicio están "
+"construidas completamente con Elementor y las configuraciones a continuación"
+" no se aplican a tu sitio, esto es solo para páginas de inicio que utilizan "
+"una de las \"Plantillas de Página de Inicio\""
+
+#: inc/customizer/home.php:32
+msgid "General Home Search Template Options"
+msgstr "Opciones Generales de Plantilla de Búsqueda en la Página de Inicio"
+
+#: inc/customizer/home.php:33
+msgid "Options for Page with Search form"
+msgstr "Opciones para Página con formulario de búsqueda"
+
+#: inc/customizer/home.php:41
+msgid "Home Search with Slider Template Options"
+msgstr ""
+"Opciones de Plantilla de Búsqueda en la Página de Inicio con Deslizador"
+
+#: inc/customizer/home.php:42
+msgid "Options for Page with Search form & Slider"
+msgstr "Opciones para Página con formulario de búsqueda y Deslizador"
+
+#: inc/customizer/home.php:54
+msgid "Enable Transparent Header on Homepage"
+msgstr "Habilitar Encabezado Transparente en la Página de Inicio"
+
+#: inc/customizer/home.php:67
+msgid "Choose Search Form Style:"
+msgstr "Elige Estilo de Formulario de Búsqueda:"
+
+#: inc/customizer/home.php:72
+msgid "Wide"
+msgstr "Ancho"
+
+#: inc/customizer/home.php:73
+msgid "Boxed"
+msgstr "En caja"
+
+#: inc/customizer/home.php:80
+msgid "Search Banner Title"
+msgstr "Título del Banner de Búsqueda"
+
+#: inc/customizer/home.php:81
+msgid "Title above search form "
+msgstr "Título sobre el formulario de búsqueda"
+
+#: inc/customizer/home.php:83
+msgid "Find Nearby Attractions"
+msgstr "Encontrar Atracciones Cercanas"
+
+#: inc/customizer/home.php:90
+msgid "Full Screen Search Container"
+msgstr "Contenedor de Búsqueda de Pantalla Completa"
+
+#: inc/customizer/home.php:91
+msgid "Works above 1360px viewport"
+msgstr "Funciona a más de 1360px de ancho"
+
+#: inc/customizer/home.php:104
+msgid "Enable Typed words effect"
+msgstr "Habilitar efecto de palabras escritas"
+
+#: inc/customizer/home.php:124
+msgid "Text to display in \"typed\" Banner Subtitle"
+msgstr "Texto a mostrar en el subtítulo del Banner \"escrito\""
+
+#: inc/customizer/home.php:125
+msgid "Separate with coma"
+msgstr "Separar con coma"
+
+#: inc/customizer/home.php:127
+msgid "Attractions, Restaurants, Hotels"
+msgstr "Atracciones, Restaurantes, Hoteles"
+
+#: inc/customizer/home.php:148
+msgid "Search Banner Subtitle"
+msgstr "Subtítulo del Banner de Búsqueda"
+
+#: inc/customizer/home.php:149
+msgid "Subtitle above search form "
+msgstr "Subtítulo sobre el formulario de búsqueda"
+
+#: inc/customizer/home.php:151
+msgid "Expolore top-rated attractions, activities and more"
+msgstr "Explora atracciones, actividades y más mejor valoradas"
+
+#: inc/customizer/home.php:158
+msgid "Text alignment on Search form"
+msgstr "Alineación del texto en el formulario de búsqueda"
+
+#: inc/customizer/home.php:163
+msgid "Center"
+msgstr "Centro"
+
+#: inc/customizer/home.php:164
+msgid "Left"
+msgstr "Izquierda"
+
+#: inc/customizer/home.php:177
+msgid "Enable \"or browse by category\" section"
+msgstr "Habilitar sección \"o navegar por categoría\""
+
+#: inc/customizer/home.php:199
+msgid "Choose Background Type for Form:"
+msgstr "Elige Tipo de Fondo para el Formulario:"
+
+#: inc/customizer/home.php:205
+msgid "Video"
+msgstr "Video"
+
+#: inc/customizer/home.php:212
+msgid "Background for search banner on homepage"
+msgstr "Fondo para el banner de búsqueda en la página de inicio"
+
+#: inc/customizer/home.php:213
+msgid "Set image for search banner, should be 1920px wide"
+msgstr ""
+"Configurar imagen para el banner de búsqueda, debe tener un ancho de 1920px"
+
+#: inc/customizer/home.php:229
+msgid "Enable Solid Background"
+msgstr "Habilitar Fondo Sólido"
+
+#: inc/customizer/home.php:248
+msgid "Banner opacity"
+msgstr "Opacidad del banner"
+
+#: inc/customizer/home.php:263
+msgid "Color for the image overlay on homepage search banner"
+msgstr ""
+"Color para la superposición de la imagen en el banner de búsqueda de la "
+"página de inicio"
+
+#: inc/customizer/home.php:273
+msgid "Video Poster"
+msgstr "Póster de Video"
+
+#: inc/customizer/home.php:289
+msgid "Upload webm file"
+msgstr "Subir archivo webm"
+
+#: inc/customizer/home.php:305
+msgid "Upload mp4 file"
+msgstr "Subir archivo mp4"
+
+#: inc/customizer/home.php:337
+msgid "Home Page Slider Images"
+msgstr "Imágenes del Deslizador de la Página de Inicio"
+
+#: inc/customizer/home.php:342
+msgid "Photo Slide"
+msgstr "Deslizamiento de Foto"
+
+#: inc/customizer/home.php:345
+msgid "Add new image"
+msgstr "Agregar nueva imagen"
+
+#: inc/customizer/home.php:364
+msgid "Background Options"
+msgstr "Opciones de Fondo"
+
+#: inc/customizer/home.php:369
+msgid "Solid color"
+msgstr "Color sólido"
+
+#: inc/customizer/home.php:370
+msgid "SVG Background"
+msgstr "Fondo SVG"
+
+#: inc/customizer/home.php:384
+msgid "Color for the banner background"
+msgstr "Color para el fondo del banner"
+
+#: inc/customizer/home.php:415
+msgid "SVG background code "
+msgstr "Código de fondo SVG"
+
+#: inc/customizer/home.php:435
+msgid "Headline text color"
+msgstr "Color del texto del encabezado"
+
+#: inc/customizer/home.php:441
+msgid "White"
+msgstr "Blanco"
+
+#: inc/customizer/home.php:566
+msgid "Featured Categories"
+msgstr "Categorías Destacadas"
+
+#: inc/customizer/listings.php:6
+msgid "Listings List Options"
+msgstr "Opciones de Lista de Listados"
+
+#: inc/customizer/listings.php:7
+msgid "Archive page related options"
+msgstr "Opciones relacionadas con la página de archivo"
+
+#: inc/customizer/listings.php:17
+msgid "Listings per page"
+msgstr "Listados por página"
+
+#: inc/customizer/listings.php:32
+msgid "Author archive listings per page"
+msgstr "Listados de archivo del autor por página"
+
+#: inc/customizer/listings.php:47
+msgid "Show archive title above list of listings"
+msgstr "Mostrar título del archivo sobre la lista de listados"
+
+#: inc/customizer/listings.php:61
+msgid "Listings archive title"
+msgstr "Título del archivo de listados"
+
+#: inc/customizer/listings.php:70
+msgid "Listings archive subtitle"
+msgstr "Subtítulo del archivo de listados"
+
+#: inc/customizer/listings.php:79
+msgid "Choose rating display style on listings"
+msgstr "Elige el estilo de visualización de calificación en listados"
+
+#: inc/customizer/listings.php:80
+msgid "Stars or colored numbers"
+msgstr "Estrellas o números de colores"
+
+#: inc/customizer/listings.php:85
+msgid "Stars"
+msgstr "Estrellas"
+
+#: inc/customizer/listings.php:86
+msgid "Numerical"
+msgstr "Numérico"
+
+#: inc/customizer/listings.php:94
+msgid "Choose Price filter tag icon"
+msgstr "Elige el icono de etiqueta de filtro de precio"
+
+#: inc/customizer/listings.php:95
+msgid "Choose the icon for your currency"
+msgstr "Elige el icono para tu divisa"
+
+#: inc/customizer/listings.php:100
+msgid "Tag"
+msgstr "Etiqueta"
+
+#: inc/customizer/listings.php:101
+msgid "Dollar"
+msgstr "Dólar"
+
+#: inc/customizer/listings.php:102
+msgid "Euro"
+msgstr "Euro"
+
+#: inc/customizer/listings.php:103
+msgid "GBP"
+msgstr "GBP"
+
+#: inc/customizer/listings.php:104
+msgid "Ruble"
+msgstr "Rublo"
+
+#: inc/customizer/listings.php:105
+msgid "Turkish lira"
+msgstr "Lira turca"
+
+#: inc/customizer/listings.php:106
+msgid "Rupee"
+msgstr "Rupia"
+
+#: inc/customizer/listings.php:107
+msgid "Won"
+msgstr "Won"
+
+#: inc/customizer/listings.php:108
+msgid "Shekel"
+msgstr "Shekel"
+
+#: inc/customizer/listings.php:109
+msgid "KRW"
+msgstr "KRW"
+
+#: inc/customizer/listings.php:118
+msgid "Map listing marker style"
+msgstr "Estilo del marcador de listado en el mapa"
+
+#: inc/customizer/listings.php:119
+msgid "Choose the general marker style for all maps"
+msgstr "Elige el estilo de marcador general para todos los mapas"
+
+#: inc/customizer/listings.php:124
+msgid "With Icons"
+msgstr "Con íconos"
+
+#: inc/customizer/listings.php:125
+msgid "No Icon"
+msgstr "Sin ícono"
+
+#: inc/customizer/listings.php:132
+msgid "Listings archive general layout"
+msgstr "Diseño general del archivo de listados"
+
+#: inc/customizer/listings.php:133
+msgid "Choose the general archive  layout"
+msgstr "Elige el diseño general del archivo"
+
+#: inc/customizer/listings.php:138
+msgid "Standard titlebar"
+msgstr "Barra de título estándar"
+
+#: inc/customizer/listings.php:139
+msgid "Full width search form"
+msgstr "Formulario de búsqueda de ancho completo"
+
+#: inc/customizer/listings.php:140
+msgid "Map with search form"
+msgstr "Mapa con formulario de búsqueda"
+
+#: inc/customizer/listings.php:141
+msgid "Map on top"
+msgstr "Mapa en la parte superior"
+
+#: inc/customizer/listings.php:142
+msgid "Split Map/Content"
+msgstr "Mapa/Contenido dividido"
+
+#: inc/customizer/listings.php:143
+msgid "Split Map/Content with sidebar"
+msgstr "Mapa/Contenido dividido con barra lateral"
+
+#: inc/customizer/listings.php:144
+msgid "Disable titlebar"
+msgstr "Deshabilitar barra de título"
+
+#: inc/customizer/listings.php:152
+msgid "Split Sidebar visibility"
+msgstr "Visibilidad de la barra lateral dividida"
+
+#: inc/customizer/listings.php:153
+msgid "Default visibility for sidebar"
+msgstr "Visibilidad predeterminada para la barra lateral"
+
+#: inc/customizer/listings.php:158
+msgid "Hidden by default"
+msgstr "Oculto por defecto"
+
+#: inc/customizer/listings.php:159
+msgid "Visible by default"
+msgstr "Visible por defecto"
+
+#: inc/customizer/listings.php:172
+msgid "Categories Slider Options"
+msgstr "Opciones del Deslizador de Categorías"
+
+#: inc/customizer/listings.php:173
+msgid "Show/hide the categories slider over the list"
+msgstr "Mostrar/ocultar el deslizador de categorías sobre la lista"
+
+#: inc/customizer/listings.php:179
+msgid "Show all"
+msgstr "Mostrar todo"
+
+#: inc/customizer/listings.php:180
+msgid "Show only non empty categories"
+msgstr "Mostrar solo categorías no vacías"
+
+#: inc/customizer/listings.php:181
+msgid "Show preselected categories"
+msgstr "Mostrar categorías preseleccionadas"
+
+#: inc/customizer/listings.php:216
+msgid "Listings content layout"
+msgstr "Diseño del contenido de listados"
+
+#: inc/customizer/listings.php:217
+msgid "Choose the general archive content  layout"
+msgstr "Elige el diseño general del contenido de archivo"
+
+#: inc/customizer/listings.php:222
+msgid "List"
+msgstr "Lista"
+
+#: inc/customizer/listings.php:223
+msgid "Grid"
+msgstr "Cuadrícula"
+
+#: inc/customizer/listings.php:224
+msgid "Grid alt layout"
+msgstr "Diseño alternativo de cuadrícula"
+
+#: inc/customizer/listings.php:260 inc/customizer/listings.php:400
+msgid "Sidebar side"
+msgstr "Lado de la barra lateral"
+
+#: inc/customizer/listings.php:261 inc/customizer/listings.php:277
+#: inc/customizer/listings.php:401 inc/customizer/listings.php:416
+msgid "Applies if the choosen layout has sidebar"
+msgstr "Se aplica si el diseño elegido tiene barra lateral"
+
+#: inc/customizer/listings.php:276
+msgid "Mobile Layout sidebar side"
+msgstr "Barra lateral del diseño móvil"
+
+#: inc/customizer/listings.php:300
+msgid "Default Background image for listings if there are no images added"
+msgstr ""
+"Imagen de fondo predeterminada para listados si no hay imágenes añadidas"
+
+#: inc/customizer/listings.php:301
+msgid "Set image for default listing list background"
+msgstr "Establecer imagen para el fondo de lista de listados predeterminado"
+
+#: inc/customizer/listings.php:313
+msgid "Show additional buttons before listings"
+msgstr "Mostrar botones adicionales antes de los listados"
+
+#: inc/customizer/listings.php:327
+msgid "Function buttons configuration"
+msgstr "Configuración de botones de función"
+
+#: inc/customizer/listings.php:333
+msgid "List/Grid (works only with Ajax)"
+msgstr "Lista/Cuadrícula (funciona solo con Ajax)"
+
+#: inc/customizer/listings.php:334
+msgid "Features panel filter"
+msgstr "Filtro de panel de características"
+
+#: inc/customizer/listings.php:335
+msgid "Radius slider"
+msgstr "Control deslizante de radio"
+
+#: inc/customizer/listings.php:336
+msgid "Orderby dropdown"
+msgstr "Desplegable de ordenar por"
+
+#: inc/customizer/listings.php:355
+msgid "Choose which sort by options are available"
+msgstr "Elegir qué opciones de ordenar están disponibles"
+
+#: inc/customizer/listings.php:362
+msgid "Highest Rated"
+msgstr "Mejor calificado"
+
+#: inc/customizer/listings.php:363
+msgid "Most Reviewed"
+msgstr "Más revisado"
+
+#: inc/customizer/listings.php:364
+msgid "Newest Listings"
+msgstr "Listados más recientes"
+
+#: inc/customizer/listings.php:365
+msgid "Oldest Listings"
+msgstr "Listados más antiguos"
+
+#: inc/customizer/listings.php:366
+msgid "Alphabetically"
+msgstr "Alfabéticamente"
+
+#: inc/customizer/listings.php:368
+msgid "Most Views"
+msgstr "Más vistas"
+
+#: inc/customizer/listings.php:369
+msgid "Verified"
+msgstr "Verificado"
+
+#: inc/customizer/listings.php:370
+msgid "Upcoming Event"
+msgstr "Próximo evento"
+
+#: inc/customizer/listings.php:371
+msgid "Random"
+msgstr "Aleatorio"
+
+#: inc/customizer/listings.php:389
+msgid "Single Listing Options"
+msgstr "Opciones de listado único"
+
+#: inc/customizer/listings.php:390
+msgid "Options for single listing layout"
+msgstr "Opciones para el diseño de listado único"
+
+#: inc/customizer/listings.php:415
+msgid "Mobile layout sidebar side"
+msgstr "Lado de la barra lateral del diseño móvil"
+
+#: inc/customizer/shop.php:3
+msgid "Shop Options"
+msgstr "Opciones de tienda"
+
+#: inc/customizer/shop.php:4
+msgid "Shop related options"
+msgstr "Opciones relacionadas con la tienda"
+
+#: inc/customizer/shop.php:14
+msgid "Shop layout"
+msgstr "Diseño de tienda"
+
+#: inc/customizer/shop.php:15
+msgid "Choose the sidebar side for shop"
+msgstr "Elegir el lado de la barra lateral para la tienda"
+
+#: inc/customizer/shop.php:30
+msgid "Show/hide results count and order select on shop page"
+msgstr ""
+"Mostrar/ocultar el recuento de resultados y seleccionar el orden en la "
+"página de la tienda"
+
+#: inc/customizer/shop.php:36
+msgid "Show"
+msgstr "Mostrar"
+
+#: inc/customizer/shop.php:37
+msgid "Hide"
+msgstr "Ocultar"
+
+#: inc/customizer/shop.php:45
+msgid "Background for shop banner"
+msgstr "Fondo para el banner de la tienda"
+
+#: inc/customizer/shop.php:46
+msgid "Set image for header banner, should be 1920px wide"
+msgstr ""
+"Establecer imagen para el banner del encabezado, debe tener 1920px de ancho"
+
+#: inc/customizer/shop.php:56
+msgid "Header opacity"
+msgstr "Opacidad del encabezado"
+
+#: inc/customizer/shop.php:71
+msgid "Color for the image overlay on shop header banner"
+msgstr ""
+"Color para la superposición de imagen en el banner del encabezado de la "
+"tienda"
+
+#: inc/customizer/typography.php:5
+msgid "Typography"
+msgstr "Tipografía"
+
+#: inc/customizer/typography.php:6
+msgid "Fonts options"
+msgstr "Opciones de fuentes"
+
+#: inc/customizer/typography.php:16
+msgid "Body font"
+msgstr "Fuente del cuerpo"
+
+#: inc/customizer/typography.php:64
+msgid "h1..h6 font"
+msgstr "Fuente h1..h6"
+
+#: inc/customizer/typography.php:83
+msgid "Menu font"
+msgstr "Fuente del menú"
+
+#: inc/customizer/var.php:6
+msgid "Logo image"
+msgstr "Imagen del logo"
+
+#: inc/customizer/var.php:7
+msgid "Upload logo for your website"
+msgstr "Cargar logo para su sitio web"
+
+#: inc/customizer/var.php:24
+msgid "Transparent Header / Dashboard logo image"
+msgstr "Imagen del logo del encabezado/transparente del panel"
+
+#: inc/customizer/var.php:25
+msgid "Upload logo for user dashboard"
+msgstr "Cargar logo para el panel de usuario"
+
+#: inc/customizer/var.php:43
+msgid "Logo Max Height (px)"
+msgstr "Altura máxima del logo (px)"
+
+#: inc/customizer/var.php:63
+msgid "Sticky Header Logo Width (px)"
+msgstr "Ancho del logo del encabezado pegajoso (px)"
+
+#: inc/customizer/var.php:85
+msgid "Logo offset (px)"
+msgstr "Desplazamiento del logo (px)"
+
+#: inc/customizer/var.php:100
+msgid "Menu top margin (px)"
+msgstr "Margen superior del menú (px)"
+
+#: inc/customizer/var.php:113
+msgid "Menu bottom margin (px)"
+msgstr "Margen inferior del menú (px)"
+
+#: inc/customizer/var.php:127
+msgid "Alternative header Sticky Logo image"
+msgstr "Imagen del logo alternativo del encabezado pegajoso"
+
+#: inc/customizer/var.php:128
+msgid "Upload logo used in sticky header"
+msgstr "Cargar logo utilizado en el encabezado pegajoso"
+
+#: inc/customizer/var.php:139
+msgid "Enable dark mode color"
+msgstr "Habilitar color de modo oscuro"
+
+#: inc/customizer/var.php:153
+msgid "Listeo Dashboard Color Scheme"
+msgstr "Esquema de color del panel de Listeo"
+
+#: inc/customizer/var.php:173
+msgid "Select main theme color"
+msgstr "Seleccionar color principal del tema"
+
+#: inc/customizer/var.php:182
+msgid "Enable custom header colors"
+msgstr "Habilitar colores personalizados para el encabezado"
+
+#: inc/customizer/var.php:195
+msgid "Select Header color"
+msgstr "Seleccionar color del encabezado"
+
+#: inc/customizer/var.php:210
+msgid "Select Header text color"
+msgstr "Seleccionar color del texto del encabezado"
+
+#: inc/customizer/var.php:227
+msgid "Enable custom colors for mobile menu"
+msgstr "Habilitar colores personalizados para el menú móvil"
+
+#: inc/customizer/var.php:240
+msgid "Select Mobile menu color"
+msgstr "Seleccionar color del menú móvil"
+
+#: inc/customizer/var.php:255
+msgid "Select Mobile menu text color"
+msgstr "Seleccionar color del texto del menú móvil"
+
+#: inc/customizer/var.php:283
+msgid "Enable custom footer colors"
+msgstr "Habilitar colores personalizados para el pie de página"
+
+#: inc/customizer/var.php:296
+msgid "Select Footer color"
+msgstr "Seleccionar color del pie de página"
+
+#: inc/customizer/var.php:311
+msgid "Select Footer text color"
+msgstr "Seleccionar color del texto del pie de página"
+
+#: inc/dokan-widget.php:19
+msgid "Dokan Seller Store Menu"
+msgstr "Menú de tienda del vendedor Dokan"
+
+#: inc/dokan-widget.php:21
+msgid "Dokan: Store Product Category Menu"
+msgstr "Dokan: Menú de categoría de producto de tienda"
+
+#: inc/dokan-widget.php:39 inc/dokan-widget.php:86
+msgid "Store Product Category"
+msgstr "Categoría de producto de tienda"
+
+#: inc/dokan-widget.php:93
+msgid "Title:"
+msgstr "Título:"
+
+#: inc/dokan.php:124
+msgid "No product has been found!"
+msgstr "¡No se ha encontrado ningún producto!"
+
+#: inc/dokan.php:144
+msgid "More Products"
+msgstr "Más productos"
+
+#: inc/extras.php:56
+msgid "Monday"
+msgstr "Lunes"
+
+#: inc/extras.php:57
+msgid "Tuesday"
+msgstr "Martes"
+
+#: inc/extras.php:58
+msgid "Wednesday"
+msgstr "Miércoles"
+
+#: inc/extras.php:59
+msgid "Thursday"
+msgstr "Jueves"
+
+#: inc/extras.php:60
+msgid "Friday"
+msgstr "Viernes"
+
+#: inc/extras.php:61
+msgid "Saturday"
+msgstr "Sábado"
+
+#: inc/extras.php:62
+msgid "Sunday"
+msgstr "Domingo"
+
+#: inc/extras.php:92 inc/extras.php:120
+msgid "Slots"
+msgstr "Intervalos"
+
+#: inc/extras.php:104
+msgid "No slots added"
+msgstr "No se han añadido intervalos"
+
+#: inc/extras.php:139 inc/extras.php:149
+msgid "am"
+msgstr "am"
+
+#: inc/extras.php:140 inc/extras.php:150
+msgid "pm"
+msgstr "pm"
+
+#: inc/extras.php:156
+msgid "Add"
+msgstr "Agregar"
+
+#: inc/extras.php:764
+msgid "no icon"
+msgstr "sin icono"
+
+#: inc/licenser.php:163 inc/new_licenser.php:265 inc/new_licenser.php:459
+msgid "Plugin Settings"
+msgstr "Configuraciones del plugin"
+
+#. translators: %s: title of menu item which is invalid
+#: inc/megamenu.php:382
+#, php-format
+msgid "%s (Invalid)"
+msgstr "%s (Inválido)"
+
+#. translators: %s: title of menu item in draft status
+#: inc/megamenu.php:386
+#, php-format
+msgid "%s (Pending)"
+msgstr "%s (Pendiente)"
+
+#: inc/megamenu.php:399
+msgid "sub item"
+msgstr "sub ítem"
+
+#: inc/megamenu.php:414
+msgid "Move up"
+msgstr "Mover arriba"
+
+#: inc/megamenu.php:427
+msgid "Move down"
+msgstr "Mover abajo"
+
+#: inc/megamenu.php:431
+msgid "Edit menu item"
+msgstr "Editar elemento del menú"
+
+#: inc/megamenu.php:431
+msgid "Edit"
+msgstr "Editar"
+
+#: inc/megamenu.php:441
+msgid "URL"
+msgstr "URL"
+
+#: inc/megamenu.php:448
+msgid "Navigation Label"
+msgstr "Etiqueta de navegación"
+
+#: inc/megamenu.php:454
+msgid "Title Attribute"
+msgstr "Atributo del título"
+
+#: inc/megamenu.php:461
+msgid "Open link in a new tab"
+msgstr "Abrir enlace en una nueva pestaña"
+
+#: inc/megamenu.php:466
+msgid "CSS Classes (optional)"
+msgstr "Clases CSS (opcional)"
+
+#: inc/megamenu.php:472
+msgid "Link Relationship (XFN)"
+msgstr "Relación de enlace (XFN)"
+
+#: inc/megamenu.php:480
+msgid ""
+"The description will be displayed in the menu if the current theme supports "
+"it."
+msgstr "La descripción se mostrará en el menú si el tema actual lo admite."
+
+#: inc/megamenu.php:503
+msgid "Enable megamenu"
+msgstr "Habilitar megamenú"
+
+#: inc/megamenu.php:507
+msgid "Number of columns"
+msgstr "Número de columnas"
+
+#: inc/megamenu.php:511
+msgid "2 columns"
+msgstr "2 columnas"
+
+#: inc/megamenu.php:512
+msgid "3 columns"
+msgstr "3 columnas"
+
+#: inc/megamenu.php:513
+msgid "4 columns"
+msgstr "4 columnas"
+
+#: inc/megamenu.php:522
+msgid "Act as link or title"
+msgstr "Actuar como enlace o título"
+
+#: inc/megamenu.php:525
+msgid "Link"
+msgstr "Enlace"
+
+#: inc/megamenu.php:526
+msgid "Hidden element"
+msgstr "Elemento oculto"
+
+#: inc/megamenu.php:527 inc/meta-boxes.php:97
+msgid "Title"
+msgstr "Título"
+
+#: inc/megamenu.php:528
+msgid "Text"
+msgstr "Texto"
+
+#: inc/megamenu.php:529
+msgid "Text with title"
+msgstr "Texto con título"
+
+#: inc/megamenu.php:534
+msgid "Custom html text"
+msgstr "Texto HTML personalizado"
+
+#: inc/megamenu.php:548
+msgid "Hide on mobile navigation"
+msgstr "Ocultar en navegación móvil"
+
+#: inc/megamenu.php:557
+msgid "Move"
+msgstr "Mover"
+
+#: inc/megamenu.php:558
+msgid "Up one"
+msgstr "Arriba uno"
+
+#: inc/megamenu.php:559
+msgid "Down one"
+msgstr "Abajo uno"
+
+#: inc/megamenu.php:562
+msgid "To the top"
+msgstr "Hacia arriba"
+
+#: inc/megamenu.php:569
+#, php-format
+msgid "Original: %s"
+msgstr "Original: %s"
+
+#: inc/megamenu.php:582
+msgid "Remove"
+msgstr "Eliminar"
+
+#: inc/meta-boxes.php:11
+msgid "Additional Informations"
+msgstr "Información adicional"
+
+#: inc/meta-boxes.php:16
+msgid "Company"
+msgstr "Compañía"
+
+#: inc/meta-boxes.php:37 inc/meta-boxes.php:54
+msgid "Search Form Selection"
+msgstr "Selección del formulario de búsqueda"
+
+#: inc/meta-boxes.php:47
+msgid "Search Form for Page Template"
+msgstr "Formulario de búsqueda para plantilla de página"
+
+#: inc/meta-boxes.php:64
+msgid "Search Form Split Map Template"
+msgstr "Formulario de búsqueda para plantilla de mapa dividido"
+
+#: inc/meta-boxes.php:82
+msgid "Comming Soon Page Options"
+msgstr "Opciones de página de pronto"
+
+#: inc/meta-boxes.php:91
+msgid "Background image"
+msgstr "Imagen de fondo"
+
+#: inc/meta-boxes.php:92
+msgid "Set background image for this page"
+msgstr "Establecer imagen de fondo para esta página"
+
+#: inc/meta-boxes.php:98
+msgid "Title on the page"
+msgstr "Título en la página"
+
+#: inc/meta-boxes.php:104
+msgid "Date to count to"
+msgstr "Fecha para contar hasta"
+
+#: inc/meta-boxes.php:105 inc/meta-boxes.php:113 inc/meta-boxes.php:119
+msgid "For instructions check documentaiton"
+msgstr "Para instrucciones, consulte la documentación"
+
+#: inc/meta-boxes.php:112
+msgid "Sign up form acton"
+msgstr "Acción del formulario de registro"
+
+#: inc/meta-boxes.php:118
+msgid "Sign up hidden input id"
+msgstr "ID de campo oculto de registro"
+
+#: inc/meta-boxes.php:144
+msgid "Listeo Package Details"
+msgstr "Detalles del paquete Listeo"
+
+#: inc/meta-boxes.php:190
+msgid "Post Options"
+msgstr "Opciones de publicación"
+
+#: inc/meta-boxes.php:196
+msgid "Post Layout"
+msgstr "Diseño de publicación"
+
+#: inc/meta-boxes.php:197
+msgid "Select post layout, default is full-width"
+msgstr ""
+"Seleccionar diseño de publicación, el predeterminado es de ancho completo"
+
+#: inc/meta-boxes.php:202 inc/meta-boxes.php:370
+msgid "Full width"
+msgstr "Ancho completo"
+
+#: inc/meta-boxes.php:203 inc/meta-boxes.php:371
+msgid "Left Sidebar"
+msgstr "Barra lateral izquierda"
+
+#: inc/meta-boxes.php:204 inc/meta-boxes.php:372
+msgid "Right Sidebar"
+msgstr "Barra lateral derecha"
+
+#: inc/meta-boxes.php:212
+msgid "Page Options"
+msgstr "Opciones de página"
+
+#: inc/meta-boxes.php:218
+msgid "Page Top Section"
+msgstr "Sección superior de la página"
+
+#: inc/meta-boxes.php:219 inc/meta-boxes.php:365
+msgid "Select page layout, default is full-width"
+msgstr "Seleccionar diseño de página, el predeterminado es de ancho completo"
+
+#: inc/meta-boxes.php:224
+msgid "Regular Titlebar"
+msgstr "Barra de título regular"
+
+#: inc/meta-boxes.php:225
+msgid "Parallax image background"
+msgstr "Fondo de imagen de paralaje"
+
+#: inc/meta-boxes.php:226
+msgid "Disable top section"
+msgstr "Deshabilitar sección superior"
+
+#: inc/meta-boxes.php:231
+msgid "Regular Titlebar style"
+msgstr "Estilo de barra de título regular"
+
+#: inc/meta-boxes.php:232
+msgid "Select titlebar style"
+msgstr "Seleccionar estilo de barra de título"
+
+#: inc/meta-boxes.php:237
+msgid "Solid gray color"
+msgstr "Color gris sólido"
+
+#: inc/meta-boxes.php:238
+msgid "Gray gradient"
+msgstr "Degradado gris"
+
+#: inc/meta-boxes.php:245
+msgid "Transparent header"
+msgstr "Encabezado transparente"
+
+#: inc/meta-boxes.php:246 inc/meta-boxes.php:255
+msgid "Use with Elementor home search widgets"
+msgstr "Usar con widgets de búsqueda de Elementor"
+
+#: inc/meta-boxes.php:254
+msgid "Disable header shadow"
+msgstr "Deshabilitar sombra del encabezado"
+
+#: inc/meta-boxes.php:264
+msgid "\"Glue\" footer to content"
+msgstr "\"Pegamento\" pie de página al contenido"
+
+#: inc/meta-boxes.php:265
+msgid "Removes the top margin from footer section,"
+msgstr "Elimina el margen superior de la sección del pie de página,"
+
+#: inc/meta-boxes.php:273
+msgid "Footer color style"
+msgstr "Estilo de color del pie de página"
+
+#: inc/meta-boxes.php:274
+msgid "Sets footer color style, ignoring global settings"
+msgstr ""
+"Establece el estilo de color del pie de página, ignorando la configuración "
+"global"
+
+#: inc/meta-boxes.php:279 inc/meta-boxes.php:292 inc/meta-boxes.php:304
+msgid "Use Global setting from Customizer"
+msgstr "Usar configuración global del Personalizador"
+
+#: inc/meta-boxes.php:286
+msgid "Header with Search Form"
+msgstr "Encabezado con formulario de búsqueda"
+
+#: inc/meta-boxes.php:287
+msgid ""
+"Enables header with search form for this page, even if it disabled in global"
+" settings"
+msgstr ""
+"Habilita el encabezado con un formulario de búsqueda para esta página, "
+"incluso si está deshabilitado en la configuración global"
+
+#: inc/meta-boxes.php:294 inc/meta-boxes.php:306
+msgid "Enable, always"
+msgstr "Habilitar, siempre"
+
+#: inc/meta-boxes.php:298
+msgid "Sticky header"
+msgstr "Encabezado fijo"
+
+#: inc/meta-boxes.php:299
+msgid ""
+"Enables sticky header for this page, even if it disabled in global settings"
+msgstr ""
+"Habilita el encabezado fijo para esta página, incluso si está deshabilitado "
+"en la configuración global"
+
+#: inc/meta-boxes.php:330
+msgid "Background for header"
+msgstr "Fondo para el encabezado"
+
+#: inc/meta-boxes.php:331
+msgid "If added, titlebar will use parallax effect"
+msgstr "Si se añade, la barra de título usará un efecto de paralaje"
+
+#: inc/meta-boxes.php:337
+msgid "Overlay color"
+msgstr "Color de superposición"
+
+#: inc/meta-boxes.php:338
+msgid "For Parallax or Titlebar section"
+msgstr "Para la sección de paralaje o barra de título"
+
+#: inc/meta-boxes.php:347
+msgid "Parallax overlay opacity"
+msgstr "Opacidad de superposición de paralaje"
+
+#: inc/meta-boxes.php:348
+msgid "Set your value"
+msgstr "Establece tu valor"
+
+#: inc/meta-boxes.php:364
+msgid "Page Layout"
+msgstr "Diseño de página"
+
+#: inc/meta-boxes.php:378
+msgid "Subtitle"
+msgstr "Subtítulo"
+
+#: inc/meta-boxes.php:379
+msgid "If added, displayed under page title (if applicable)"
+msgstr ""
+"Si se añade, se mostrará debajo del título de la página (si corresponde)"
+
+#: inc/meta-boxes.php:388
+msgid "Selected Sidebar"
+msgstr "Barra lateral seleccionada"
+
+#: inc/mini-cart.php:4 inc/woocommerce.php:287
+#, php-format
+msgid "%d"
+msgid_plural "%d"
+msgstr[0] "%d"
+msgstr[1] "%d"
+
+#: inc/mini-cart.php:72 inc/woocommerce.php:384
+msgid "No products in the cart."
+msgstr "No hay productos en el carrito."
+
+#: inc/new_licenser.php:224 inc/new_licenser.php:419
+msgid "<i class=\"fa fa-sliders-h\"></i> General"
+msgstr "<i class=\"fa fa-sliders-h\"></i> General"
+
+#: inc/new_licenser.php:228 inc/new_licenser.php:423
+msgid "<i class=\"fa fa-map-marked-alt\"></i> Map Settings"
+msgstr "<i class=\"fa fa-map-marked-alt\"></i> Configuración del Mapa"
+
+#: inc/new_licenser.php:232 inc/new_licenser.php:427
+msgid "<i class=\"fa fa-plus-square\"></i> Submit Listing"
+msgstr "<i class=\"fa fa-plus-square\"></i> Enviar Listado"
+
+#: inc/new_licenser.php:236 inc/new_licenser.php:431
+msgid "<i class=\"fa fa-cubes\"></i> Packages Options"
+msgstr "<i class=\"fa fa-cubes\"></i> Opciones de Paquetes"
+
+#: inc/new_licenser.php:240 inc/new_licenser.php:435
+msgid "<i class=\"fa fa-file\"></i> Single Listing"
+msgstr "<i class=\"fa fa-file\"></i> Listado Único"
+
+#: inc/new_licenser.php:244 inc/new_licenser.php:439
+msgid "<i class=\"fa fa-calendar-alt\"></i> Booking"
+msgstr "<i class=\"fa fa-calendar-alt\"></i> Reservación"
+
+#: inc/new_licenser.php:247 inc/new_licenser.php:442
+msgid "<i class=\"fa fa-search-location\"></i> Browse Listing"
+msgstr "<i class=\"fa fa-search-location\"></i> Buscar Listado"
+
+#: inc/new_licenser.php:251 inc/new_licenser.php:446
+msgid "<i class=\"fa fa-user-friends\"></i> Registration"
+msgstr "<i class=\"fa fa-user-friends\"></i> Registro"
+
+#: inc/new_licenser.php:255 inc/new_licenser.php:450
+msgid "<i class=\"fa fa-layer-group\"></i> Pages"
+msgstr "<i class=\"fa fa-layer-group\"></i> Páginas"
+
+#: inc/new_licenser.php:259 inc/new_licenser.php:454
+msgid "<i class=\"fa fa-envelope\"></i> Emails"
+msgstr "<i class=\"fa fa-envelope\"></i> Correos"
+
+#: inc/new_licenser.php:330
+msgid "Status:"
+msgstr "Estado:"
+
+#: inc/new_licenser.php:333
+msgid "Valid"
+msgstr "Válido"
+
+#: inc/new_licenser.php:335
+msgid "Invalid"
+msgstr "Inválido"
+
+#: inc/new_licenser.php:345
+msgid "License Type:"
+msgstr "Tipo de Licencia:"
+
+#: inc/new_licenser.php:358
+msgid "Support Ends on"
+msgstr "El soporte termina el"
+
+#: inc/new_licenser.php:369
+msgid "Support Expired on"
+msgstr "El soporte expiró el"
+
+#: inc/new_licenser.php:381
+msgid "Purchased on:"
+msgstr "Comprado el:"
+
+#: inc/new_licenser.php:387
+msgid "Your License Key:"
+msgstr "Tu clave de licencia:"
+
+#: inc/new_licenser.php:406
+msgid "Deactivate License"
+msgstr "Desactivar licencia"
+
+#: inc/new_licenser.php:519
+msgid "Your Purchase Code"
+msgstr "Tu código de compra"
+
+#: inc/new_licenser.php:527
+msgid "Your ThemeForest Email Address"
+msgstr "Tu dirección de correo electrónico de ThemeForest"
+
+#: inc/new_licenser.php:544
+msgid "Activate License"
+msgstr "Activar licencia"
+
+#: inc/properties-maps.php:441
+#, php-format
+msgid "%s review"
+msgid_plural "%s reviews"
+msgstr[0] "%s opinión"
+msgstr[1] "%s opiniones"
+
+#: inc/properties-maps.php:446
+msgid "No reviews yet"
+msgstr "No hay opiniones todavía"
+
+#: inc/template-tags.php:27 inc/template-tags.php:62
+msgid "By"
+msgstr "Por"
+
+#: inc/template-tags.php:54 inc/template-tags.php:90
+msgid "With 0 comments"
+msgstr "Con 0 comentarios"
+
+#: inc/template-tags.php:54 inc/template-tags.php:90
+msgid "With 1 comment"
+msgstr "Con 1 comentario"
+
+#: inc/template-tags.php:54 inc/template-tags.php:90
+#, no-php-format
+msgid "With % comments"
+msgstr "Con % comentarios"
+
+#: inc/template-tags.php:54 inc/template-tags.php:90
+msgid "Comments are off"
+msgstr "Los comentarios están desactivados"
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:106 inc/template-tags.php:112
+msgid ", "
+msgstr ", "
+
+#: inc/template-tags.php:108
+#, php-format
+msgid "Posted in %1$s"
+msgstr "Publicado en %1$s"
+
+#: inc/template-tags.php:114
+#, php-format
+msgid "Tagged %1$s"
+msgstr "Etiquetado %1$s"
+
+#. translators: %s: post title
+#: inc/template-tags.php:121
+#, php-format
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "Deja un Comentario<span class=\"screen-reader-text\"> en %s</span>"
+
+#. translators: %s: Name of current post
+#: inc/template-tags.php:128
+#, php-format
+msgid "Edit %s"
+msgstr "Editar %s"
+
+#: inc/template-tags.php:155 inc/template-tags.php:195
+msgid "Pingback:"
+msgstr "Pingback:"
+
+#: inc/template-tags.php:155 inc/template-tags.php:195
+msgid "(Edit)"
+msgstr "(Editar)"
+
+#: inc/template-tags.php:165 inc/template-tags.php:206
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s en %2$s"
+
+#: inc/template-tags.php:166
+msgid "<i class=\"fa fa-reply\"></i> Reply"
+msgstr "<i class=\"fa fa-reply\"></i> Responder"
+
+#: inc/template-tags.php:227
+msgid "Helpful Review"
+msgstr "Opinión Útil"
+
+#: inc/template-tags.php:431
+msgid "Related Posts"
+msgstr "Entradas Relacionadas"
+
+#: inc/tgmpa.php:149
+msgid "Contact Form 7"
+msgstr "Formulario de Contacto 7"
+
+#: inc/tgmpa.php:154
+msgid "Contact Form 7 - Dynamic Text Extension"
+msgstr "Formulario de Contacto 7 - Extensión de Texto Dinámico"
+
+#: inc/woocommerce.php:112 woocommerce/content-product.php:90
+msgid "Unlimited number of listings"
+msgstr "Número ilimitado de listados"
+
+#: inc/woocommerce.php:116 woocommerce/content-product.php:94
+#: woocommerce/single-product/tabs/description.php:42
+#: woocommerce/single-product/tabs/description.php:66
+msgid "This plan includes "
+msgstr "Este plan incluye"
+
+#: inc/woocommerce.php:117 woocommerce/content-product.php:94
+#, php-format
+msgid "%d listing"
+msgid_plural "%s listings"
+msgstr[0] "%d listado"
+msgstr[1] "%s listados"
+
+#: inc/woocommerce.php:123
+msgid "Listings are published "
+msgstr "Los listados se publican"
+
+#: inc/woocommerce.php:124 woocommerce/content-product.php:99
+#: woocommerce/single-product/tabs/description.php:49
+#: woocommerce/single-product/tabs/description.php:73
+#, php-format
+msgid "for %s day"
+msgid_plural "for %s days"
+msgstr[0] "por %s día"
+msgstr[1] "por %s días"
+
+#: inc/woocommerce.php:170 woocommerce/cart/cart.php:118
+msgid "Remove this item"
+msgstr "Eliminar este ítem"
+
+#: inc/woocommerce.php:303
+msgid "Subtotal"
+msgstr "Subtotal"
+
+#: search.php:28
+#, php-format
+msgid "Search Results for: %s"
+msgstr "Resultados de búsqueda para: %s"
+
+#: searchform.php:11
+msgid "To search type and hit enter"
+msgstr "Para buscar escribe y presiona enter"
+
+#: single.php:81
+msgid "Previous Post"
+msgstr "Publicación Anterior"
+
+#: single.php:82
+msgid "Next Post"
+msgstr "Publicación Siguiente"
+
+#: single.php:83
+msgid "Post navigation"
+msgstr "Navegación de publicaciones"
+
+#: template-comming-soon.php:61
+msgid "Your email address"
+msgstr "Tu dirección de correo electrónico"
+
+#: template-comming-soon.php:63
+msgid "Notify Me"
+msgstr "Notifícame"
+
+#: template-dashboard.php:24
+msgid "You do have an email address, right?"
+msgstr "Tienes una dirección de correo electrónico, ¿verdad?"
+
+#: template-dashboard.php:27
+msgid "You need to enter a password to login."
+msgstr "Necesitas ingresar una contraseña para iniciar sesión."
+
+#: template-dashboard.php:30 template-dashboard.php:78
+msgid "This username already exists."
+msgstr "Este nombre de usuario ya existe."
+
+#: template-dashboard.php:36
+msgid ""
+"We don't have any users with that email address. Maybe you used a different "
+"one when signing up?"
+msgstr ""
+"No tenemos ningún usuario con esa dirección de correo electrónico. ¿Quizás "
+"usaste una diferente al registrarte?"
+
+#: template-dashboard.php:42 template-dashboard.php:109
+#, php-format
+msgid ""
+"The password you entered wasn't quite right. <a href='%s'>Did you forget "
+"your password</a>?"
+msgstr ""
+"La contraseña que ingresaste no es correcta. <a href='%s'>¿Olvidaste tu "
+"contraseña?</a>"
+
+#: template-dashboard.php:60
+msgid "The email address you entered is not valid."
+msgstr "La dirección de correo electrónico que ingresaste no es válida."
+
+#: template-dashboard.php:63
+msgid "Please use address from gmail."
+msgstr "Por favor usa una dirección de gmail."
+
+#: template-dashboard.php:66
+msgid "An account exists with this email address."
+msgstr "Ya existe una cuenta con esta dirección de correo electrónico."
+
+#: template-dashboard.php:69
+msgid "Registering new users is currently not allowed."
+msgstr "Registrar nuevos usuarios no está permitido actualmente."
+
+#: template-dashboard.php:72
+msgid "Please check reCAPTCHA checbox to register."
+msgstr "Por favor revisa el cuadro de reCAPTCHA para registrarte."
+
+#: template-dashboard.php:75
+msgid "You have missed required field"
+msgstr "Has omitido un campo requerido"
+
+#: template-dashboard.php:81
+msgid "You're a bot, aren't you?."
+msgstr "Eres un bot, ¿verdad?"
+
+#: template-dashboard.php:84
+msgid "Please accept the Privacy Policy to register account."
+msgstr "Por favor acepta la Política de Privacidad para registrar la cuenta."
+
+#: template-dashboard.php:87
+msgid "Please accept the Terms and Conditions to register account."
+msgstr "Por favor acepta los Términos y Condiciones para registrar la cuenta."
+
+#: template-dashboard.php:90
+msgid "Please enter the correct OTP to register account."
+msgstr "Por favor ingresa el OTP correcto para registrar la cuenta."
+
+#: template-dashboard.php:93
+msgid "Please provide your first name"
+msgstr "Por favor proporciona tu nombre"
+
+#: template-dashboard.php:96
+msgid "Please provide your last name"
+msgstr "Por favor proporciona tu apellido"
+
+#: template-dashboard.php:99
+msgid "Please provide your user login"
+msgstr "Por favor proporciona tu inicio de sesión de usuario"
+
+#: template-dashboard.php:102
+msgid "You have forgot about password."
+msgstr "Te has olvidado de la contraseña."
+
+#: template-dashboard.php:105
+msgid "Your password is not strong enough."
+msgstr "Tu contraseña no es lo suficientemente fuerte."
+
+#: template-dashboard.php:167
+#, php-format
+msgid "You have successfully registered to %s."
+msgstr "Te has registrado con éxito en %s."
+
+#: template-dashboard.php:172
+#, php-format
+msgid ""
+"You have successfully registered to %s. We have emailed your password to the"
+" email address you entered."
+msgstr ""
+"Te has registrado con éxito en %s. Hemos enviado tu contraseña a la "
+"dirección de correo electrónico que ingresaste."
+
+#: template-dashboard.php:216
+msgid "Dashboard Navigation"
+msgstr "Navegación del Panel de Control"
+
+#: template-dashboard.php:221
+msgid "Main"
+msgstr "Principal"
+
+#: template-dashboard.php:226 template-dashboard.php:584
+msgid "Dashboard"
+msgstr "Panel de Control"
+
+#: template-dashboard.php:235 template-dashboard.php:240
+msgid "My Bookings"
+msgstr "Mis Reservas"
+
+#: template-dashboard.php:248
+msgid "Messages"
+msgstr "Mensajes"
+
+#: template-dashboard.php:265 template-dashboard.php:570 template-ical.php:19
+msgid "Bookings"
+msgstr "Reservas"
+
+#: template-dashboard.php:269
+msgid "Calendar View"
+msgstr "Vista de Calendario"
+
+#: template-dashboard.php:277
+msgid "QR Scan"
+msgstr "Escaneo QR"
+
+#: template-dashboard.php:288
+msgid "Approved"
+msgstr "Aprobado"
+
+#: template-dashboard.php:303 template-dashboard.php:367
+msgid "Expired"
+msgstr "Expirado"
+
+#: template-dashboard.php:321
+msgid "Wallet"
+msgstr "Billetera"
+
+#: template-dashboard.php:336
+msgid "Listings"
+msgstr "Listados"
+
+#: template-dashboard.php:340
+msgid "Add Listing"
+msgstr "Agregar Listado"
+
+#: template-dashboard.php:345
+msgid "My Listings"
+msgstr "Mis Listados"
+
+#: template-dashboard.php:381
+msgid "Statistics"
+msgstr "Estadísticas"
+
+#: template-dashboard.php:387
+msgid "Ad Campaign"
+msgstr "Campaña Publicitaria"
+
+#: template-dashboard.php:393
+msgid "Coupons"
+msgstr "Cupones"
+
+#: template-dashboard.php:403
+msgid "Bookmarks"
+msgstr "Marcadores"
+
+#: template-dashboard.php:456
+msgid "Account"
+msgstr "Cuenta"
+
+#: template-dashboard.php:459
+msgid "My Profile"
+msgstr "Mi Perfil"
+
+#: template-dashboard.php:469
+msgid "My Orders"
+msgstr "Mis Pedidos"
+
+#: template-dashboard.php:479
+msgid "My Subscriptions"
+msgstr "Mis Suscripciones"
+
+#: template-dashboard.php:484
+msgid "Logout"
+msgstr "Cerrar Sesión"
+
+#: template-dashboard.php:516
+msgid "You have unpaid listing in cart."
+msgstr "Tienes un listado pendiente de pago en el carrito."
+
+#: template-dashboard.php:517
+msgid " Please pay or cancel it before submitting new listing."
+msgstr "Por favor paga o cancela antes de enviar un nuevo listado."
+
+#: template-dashboard.php:518
+msgid "View cart &#8594;"
+msgstr "Ver carrito &#8594;"
+
+#: template-dashboard.php:529
+msgid "PayPal email missing!"
+msgstr "¡Correo electrónico de PayPal faltante!"
+
+#: template-dashboard.php:530
+msgid ""
+"Please add your PayPal email address. This is required to get your payments "
+"for booking using PayPal Payout service."
+msgstr ""
+"Por favor agrega tu dirección de correo electrónico de PayPal. Esto es "
+"necesario para recibir tus pagos por reservaciones utilizando el servicio de"
+" pagos de PayPal."
+
+#: template-dashboard.php:531
+msgid "View Wallet and set the Payout Method there &#8594;"
+msgstr "Ve la Billetera y establece el Método de Pago allí &#8594;"
+
+#: template-dashboard.php:545
+msgid "Hello"
+msgstr "Hola"
+
+#: template-dashboard.php:552
+msgid "Approved Bookings"
+msgstr "Reservas Aprobadas"
+
+#: template-dashboard.php:556
+msgid "Pending Bookings"
+msgstr "Reservas Pendientes"
+
+#: template-dashboard.php:560
+msgid "Expired Bookings"
+msgstr "Reservas Expiradas"
+
+#: template-dashboard.php:564
+msgid "Cancelled Bookings"
+msgstr "Reservas Canceladas"
+
+#: template-dashboard.php:583
+msgid "Home"
+msgstr "Inicio"
+
+#: template-listings-map.php:40 template-split-map.php:27
+msgid "Show Map "
+msgstr "Mostrar Mapa "
+
+#: template-listings-map.php:40 template-split-map.php:27
+msgid "Hide Map "
+msgstr "Ocultar Mapa "
+
+#: template-listings-map.php:62 template-parts/content-page.php:50
+#: template-parts/content-single.php:20 template-parts/content.php:38
+msgid "Pages:"
+msgstr "Páginas:"
+
+#: template-parts/author-content-none.php:14
+msgid "This user doesn't have any listings available right now."
+msgstr "Este usuario no tiene listados disponibles en este momento."
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr "Nada encontrado"
+
+#: template-parts/content-none.php:21
+#, php-format
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+"¿Listo para publicar tu primera publicación? <a href=\"%1$s\">Comienza "
+"aquí</a>."
+
+#: template-parts/content-none.php:25
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Lo sentimos, pero nada coincide con tus términos de búsqueda. Por favor, "
+"intenta nuevamente con algunas palabras clave diferentes."
+
+#: template-parts/content-none.php:40
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+"Parece que no podemos encontrar lo que estás buscando. Tal vez buscar puede "
+"ayudar."
+
+#: template-parts/content-single.php:42
+msgid "Share"
+msgstr "Compartir"
+
+#. translators: %s: Name of current post.
+#: template-parts/content.php:33
+#, php-format
+msgid "Continue reading %s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Continúa leyendo %s <span class=\"meta-nav\">&rarr;</span>"
+
+#: template-parts/header-parallax.php:33
+#, php-format
+msgid ""
+"We've found <em class=\"count_properties\">%s</em> <em "
+"class=\"count_text\">listing</em> for you"
+msgid_plural ""
+"We've found <em class=\"count_properties\">%s</em> <em "
+"class=\"count_text\">listings</em> for you"
+msgstr[0] ""
+"Hemos encontrado <em class=\"count_properties\">%s</em> <em "
+"class=\"count_text\">listado</em> para ti"
+msgstr[1] ""
+"Hemos encontrado <em class=\"count_properties\">%s</em> <em "
+"class=\"count_text\">listados</em> para ti"
+
+#: template-split-map-sidebar.php:36 template-split-map-sidebar.php:52
+#: template-split-map-sidebar.php:74
+msgid "Show Filters"
+msgstr "Mostrar Filtros"
+
+#: template-split-map-sidebar.php:37 template-split-map-sidebar.php:53
+#: template-split-map-sidebar.php:75
+msgid "Hide Filters"
+msgstr "Ocultar Filtros"
+
+#: template-split-map-sidebar.php:66
+#, php-format
+msgid ""
+"We have <strong class=\"count_jobs\">%s</strong> <strong "
+"class=\"job_text\">listing</strong> that could be the right fit!"
+msgid_plural ""
+"We have <strong class=\"count_jobs\">%s</strong> <strong "
+"class=\"job_text\">listings</strong> that could be the right fit!"
+msgstr[0] ""
+"Tenemos <strong class=\"count_jobs\">%s</strong> <strong "
+"class=\"job_text\">listado</strong> que podría ser adecuada!"
+msgstr[1] ""
+"Tenemos <strong class=\"count_jobs\">%s</strong> <strong "
+"class=\"job_text\">listados</strong> que podrían ser adecuadas!"
+
+#: vc_templates/vc_toggle.php:4
+msgid "Click to toggle"
+msgstr "Haz clic para alternar"
+
+#: woocommerce/cart/cart.php:30 woocommerce/cart/cart.php:62
+#: woocommerce/checkout/form-pay.php:61
+msgid "Product"
+msgstr "Producto"
+
+#: woocommerce/cart/cart.php:32 woocommerce/cart/cart.php:88
+msgid "Quantity"
+msgstr "Cantidad"
+
+#: woocommerce/cart/cart.php:77
+msgid "Available on backorder"
+msgstr "Disponible para pedido anticipado"
+
+#: woocommerce/cart/cart.php:137
+msgid "Coupon"
+msgstr "Cupón"
+
+#: woocommerce/cart/cart.php:137
+msgid "Coupon code"
+msgstr "Código de cupón"
+
+#: woocommerce/cart/cart.php:137
+msgid "Apply Coupon"
+msgstr "Aplicar cupón"
+
+#: woocommerce/cart/cart.php:143
+msgid "Update Cart"
+msgstr "Actualizar carrito"
+
+#: woocommerce/checkout/form-pay.php:62
+msgid "Qty"
+msgstr "Cant."
+
+#: woocommerce/checkout/form-pay.php:63
+msgid "Totals"
+msgstr "Totales"
+
+#: woocommerce/checkout/form-pay.php:103 woocommerce/checkout/form-pay.php:106
+msgid "Dates:"
+msgstr "Fechas:"
+
+#: woocommerce/checkout/form-pay.php:108
+msgid "at"
+msgstr "en"
+
+#: woocommerce/checkout/form-pay.php:128
+msgid " at "
+msgstr " en "
+
+#: woocommerce/checkout/form-pay.php:136
+msgid "Extra Services:"
+msgstr "Servicios extra:"
+
+#: woocommerce/checkout/form-pay.php:157
+msgid "Booking Details:"
+msgstr "Detalles de la reserva:"
+
+#: woocommerce/checkout/form-pay.php:176
+#, php-format
+msgid "%d Child"
+msgid_plural "%d Children"
+msgstr[0] "%d Niño"
+msgstr[1] "%s Niños"
+
+#: woocommerce/checkout/form-pay.php:167
+#, php-format
+msgid "%d Guest"
+msgid_plural "%d Guests"
+msgstr[0] "%d Huésped"
+msgstr[1] "%s Huéspedes"
+
+#: woocommerce/checkout/form-pay.php:186
+#, php-format
+msgid "%d Ticket"
+msgid_plural "%d Tickets"
+msgstr[0] "%d Boleto"
+msgstr[1] "%s Boletos"
+
+#: woocommerce/checkout/form-pay.php:233
+msgid ""
+"Sorry, it seems that there are no available payment methods for your "
+"location. Please contact us if you require assistance or wish to make "
+"alternate arrangements."
+msgstr ""
+"Lo sentimos, parece que no hay métodos de pago disponibles para su "
+"ubicación. Por favor, contáctenos si necesita ayuda o desea hacer arreglos "
+"alternativos."
+
+#: woocommerce/checkout/order-receipt.php:25
+#: woocommerce/checkout/thankyou.php:56
+msgid "Order number:"
+msgstr "Número de pedido:"
+
+#: woocommerce/checkout/order-receipt.php:29
+#: woocommerce/checkout/thankyou.php:61
+msgid "Date:"
+msgstr "Fecha:"
+
+#: woocommerce/checkout/order-receipt.php:33
+#: woocommerce/checkout/thankyou.php:73
+msgid "Total:"
+msgstr "Total:"
+
+#: woocommerce/checkout/order-receipt.php:38
+#: woocommerce/checkout/thankyou.php:79
+msgid "Payment method:"
+msgstr "Método de pago:"
+
+#: woocommerce/checkout/thankyou.php:26
+msgid ""
+"Unfortunately your order cannot be processed as the originating "
+"bank/merchant has declined your transaction. Please attempt your purchase "
+"again."
+msgstr ""
+"Lamentablemente, su pedido no puede ser procesado ya que el "
+"banco/comerciante originario ha rechazado su transacción. Por favor, intente"
+" nuevamente su compra."
+
+#: woocommerce/checkout/thankyou.php:31
+msgid "Pay"
+msgstr "Pagar"
+
+#: woocommerce/checkout/thankyou.php:33
+msgid "My account"
+msgstr "Mi cuenta"
+
+#: woocommerce/checkout/thankyou.php:49
+msgid "Congratulations"
+msgstr "Felicidades"
+
+#: woocommerce/checkout/thankyou.php:51
+msgid "Your order has been received."
+msgstr "Su pedido ha sido recibido."
+
+#: woocommerce/checkout/thankyou.php:67
+msgid "Email:"
+msgstr "Correo electrónico:"
+
+#: woocommerce/checkout/thankyou.php:93
+msgid "Thank you. Your order has been received."
+msgstr "Gracias. Su pedido ha sido recibido."
+
+#: woocommerce/content-product.php:99
+msgid "Listings are visible "
+msgstr "Los listados son visibles "
+
+#: woocommerce/content-product.php:110
+msgid "Add to cart"
+msgstr "Añadir al carrito"
+
+#: woocommerce/global/form-login.php:37
+msgid "Username or email"
+msgstr "Nombre de usuario o correo electrónico"
+
+#: woocommerce/global/form-login.php:43
+#: woocommerce/myaccount/form-login.php:42
+#: woocommerce/myaccount/form-login.php:92
+msgid "Password"
+msgstr "Contraseña"
+
+#: woocommerce/global/form-login.php:47
+#: woocommerce/myaccount/form-login.php:56
+msgid "Lost your password?"
+msgstr "¿Perdiste tu contraseña?"
+
+#: woocommerce/global/form-login.php:55
+#: woocommerce/myaccount/form-login.php:31
+#: woocommerce/myaccount/form-login.php:50
+msgid "Login"
+msgstr "Iniciar sesión"
+
+#: woocommerce/global/form-login.php:61
+#: woocommerce/myaccount/form-login.php:52
+msgid "Remember me"
+msgstr "Recuérdame"
+
+#: woocommerce/myaccount/form-login.php:38
+msgid "Username or email address"
+msgstr "Nombre de usuario o dirección de correo electrónico"
+
+#: woocommerce/myaccount/form-login.php:69
+#: woocommerce/myaccount/form-login.php:102
+msgid "Register"
+msgstr "Registrarse"
+
+#: woocommerce/myaccount/form-login.php:78
+msgid "Username"
+msgstr "Nombre de usuario"
+
+#: woocommerce/product-searchform.php:25
+msgid "Search for:"
+msgstr "Buscar:"
+
+#: woocommerce/product-searchform.php:26
+msgid "Search products&hellip;"
+msgstr "Buscar productos&hellip;"
+
+#: woocommerce/product-searchform.php:27
+msgctxt "submit button"
+msgid "Search"
+msgstr "Buscar"
+
+#. translators: 1: reviews count 2: product name
+#: woocommerce/single-product-reviews.php:37
+#, php-format
+msgid "%1$s review for %2$s"
+msgid_plural "%1$s reviews for %2$s"
+msgstr[0] "%1$s reseña para %2$s"
+msgstr[1] "%1$s reseñas para %2$s"
+
+#: woocommerce/single-product-reviews.php:63
+msgid "There are no reviews yet."
+msgstr "No hay reseñas todavía."
+
+#: woocommerce/single-product-reviews.php:69
+#: woocommerce/single-product-reviews.php:73
+msgid "Add Review"
+msgstr "Añadir reseña"
+
+#: woocommerce/single-product-reviews.php:78
+msgid "Add a review"
+msgstr "Añadir una reseña"
+
+#: woocommerce/single-product-reviews.php:78
+msgid "Be the first to review"
+msgstr "Sé el primero en reseñar"
+
+#: woocommerce/single-product-reviews.php:79
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr "Deja una respuesta a %s"
+
+#: woocommerce/single-product-reviews.php:86
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: woocommerce/single-product-reviews.php:89
+msgid "Submit"
+msgstr "Enviar"
+
+#: woocommerce/single-product-reviews.php:95
+#, php-format
+msgid "You must be <a href=\"%s\">logged in</a> to post a review."
+msgstr "Debes estar <a href=\"%s\">conectado</a> para publicar una reseña."
+
+#: woocommerce/single-product-reviews.php:99
+msgid "Your Rating"
+msgstr "Tu calificación"
+
+#: woocommerce/single-product-reviews.php:100
+msgid "Rate&hellip;"
+msgstr "Calificar&hellip;"
+
+#: woocommerce/single-product-reviews.php:101
+msgid "Perfect"
+msgstr "Perfecto"
+
+#: woocommerce/single-product-reviews.php:102
+msgid "Good"
+msgstr "Bueno"
+
+#: woocommerce/single-product-reviews.php:103
+msgid "Average"
+msgstr "Promedio"
+
+#: woocommerce/single-product-reviews.php:104
+msgid "Not that bad"
+msgstr "No tan malo"
+
+#: woocommerce/single-product-reviews.php:105
+msgid "Very Poor"
+msgstr "Muy deficiente"
+
+#: woocommerce/single-product-reviews.php:109
+msgid "Your Review"
+msgstr "Tu reseña"
+
+#: woocommerce/single-product-reviews.php:119
+msgid ""
+"Only logged in customers who have purchased this product may leave a review."
+msgstr ""
+"Solo los clientes registrados que hayan comprado este producto pueden dejar "
+"una reseña."
+
+#: woocommerce/single-product/rating.php:37
+#, php-format
+msgid "Rated %s out of 5"
+msgstr "Calificado %s de 5"
+
+#: woocommerce/single-product/related.php:27
+msgid "Related Products"
+msgstr "Productos relacionados"
+
+#: woocommerce/single-product/review.php:37
+#, php-format
+msgid "Rated %d out of 5"
+msgstr "Calificado %d de 5"
+
+#: woocommerce/single-product/review.php:46
+msgid "Your comment is awaiting approval"
+msgstr "Tu comentario está a la espera de aprobación"
+
+#: woocommerce/single-product/review.php:52
+msgid "verified owner"
+msgstr "propietario verificado"
+
+#: woocommerce/single-product/tabs/description.php:25
+msgid "Product Description"
+msgstr "Descripción del producto"
+
+#: woocommerce/single-product/tabs/description.php:38
+msgid "Unlimited number of jobs"
+msgstr "Número ilimitado de trabajos"
+
+#: woocommerce/single-product/tabs/description.php:42
+#, php-format
+msgid "%d job"
+msgid_plural "%s jobs"
+msgstr[0] "%d trabajo"
+msgstr[1] "%s trabajos"
+
+#: woocommerce/single-product/tabs/description.php:49
+msgid "Jobs are posted "
+msgstr "Los trabajos están publicados "
+
+#: woocommerce/single-product/tabs/description.php:62
+msgid "Unlimited number of Resumes"
+msgstr "Número ilimitado de Currículos"
+
+#: woocommerce/single-product/tabs/description.php:66
+#, php-format
+msgid "%d resume"
+msgid_plural "%s resumes"
+msgstr[0] "%d currículo"
+msgstr[1] "%s currículos"
+
+#: woocommerce/single-product/tabs/description.php:73
+msgid "Resumes are posted "
+msgstr "Los currículos están publicados "
+
+#. Theme Name of the plugin/theme
+msgid "Listeo"
+msgstr "Listeo"
+
+#. Theme URI of the plugin/theme
+msgid "http://listeo.pro/"
+msgstr "http://listeo.pro/"
+
+#. Description of the plugin/theme
+msgid "Directory WordPress Theme by Purethemes"
+msgstr "Tema de Directorio de WordPress por Purethemes"
+
+#. Author of the plugin/theme
+msgid "Purethemes.me"
+msgstr "Purethemes.me"
+
+#. Author URI of the plugin/theme
+msgid "http://purethemes.net/"
+msgstr "http://purethemes.net/"
+
+#. Template Name of the plugin/theme
+msgid "Listing With Map - Split Page with Sidebar"
+msgstr "Listado con mapa - Página dividida con barra lateral"
+
+#. Template Name of the plugin/theme
+msgid "Comming Soon"
+msgstr "Próximamente"
+
+#. Template Name of the plugin/theme
+msgid "Listeo iCal Output"
+msgstr "Salida iCal de Listeo"
+
+#. Template Name of the plugin/theme
+msgid "Listings With Map"
+msgstr "Listados con mapa"
+
+#. Template Name of the plugin/theme
+msgid "Dashboard Page"
+msgstr "Página de tablero"
+
+#. Template Name of the plugin/theme
+msgid "Listing With Map - Split Page"
+msgstr "Listado con mapa - Página dividida"
+
+#: envato_setup/envato_setup.php:1257
+msgid ""
+"Insert default content for your new site. Choose what to import below and "
+"click Continue. You can manage it later from the WordPress dashboard."
+msgstr ""
+"Inserta contenido predeterminado para tu nuevo sitio. Elige qué importar a "
+"continuación y haz clic en Continuar. Puedes gestionarlo más tarde desde el "
+"panel de WordPress."
+
+#: envato_setup/envato_setup.php:3218
+msgid "Your Website is Ready! 🚀"
+msgstr "¡Tu página web está lista! 🚀"
+
+#: envato_setup/envato_setup.php:3244 envato_setup/new_envato_setup.php:3157
+msgid "Finish"
+msgstr "Terminar"
+
+#: inc/customizer.php:79
+msgid "Close"
+msgstr "Cerrar"
+
+#: inc/customizer/listings.php:196
+msgid "Categories to show in the slider"
+msgstr "Categorías para mostrar en el slider"
+
+#: inc/customizer/listings.php:197
+msgid "Select categories to show in the slider"
+msgstr "Selecciona las categorías para mostrar en el slider"
+
+#: inc/customizer/listings.php:225
+msgid "List (classic)"
+msgstr "Lista (clásica)"
+
+#: inc/customizer/listings.php:226
+msgid "Grid (classic"
+msgstr "Cuadrícula (clásica)"
+
+#: inc/customizer/listings.php:236
+msgid "Choose which elements are shown on listings list items"
+msgstr ""
+"Elige qué elementos se muestran en los elementos de la lista de listados"
+
+#: inc/customizer/listings.php:243
+msgid "Listing Category"
+msgstr "Categoría de listado"
+
+#: inc/customizer/listings.php:244
+msgid "Bookmark"
+msgstr "Marcador"
+
+#: inc/customizer/listings.php:245
+msgid "Listing Location"
+msgstr "Ubicación del listado"
+
+#: inc/customizer/listings.php:246
+msgid "Custom Fields"
+msgstr "Campos personalizados"
+
+#: inc/customizer/listings.php:247
+msgid "Features"
+msgstr "Características"
+
+#: inc/customizer/listings.php:248
+msgid "Open Now badge"
+msgstr "Insignia Abierto Ahora"
+
+#: inc/customizer/listings.php:249
+msgid "Excerpt"
+msgstr "Extracto"
+
+#: inc/extras.php:183 inc/extras.php:192
+msgid "Set Price for Selected Dates"
+msgstr "Establecer precio para las fechas seleccionadas"
+
+#: inc/extras.php:184
+msgid "Block Selected Dates"
+msgstr "Bloquear fechas seleccionadas"
+
+#: inc/extras.php:185
+msgid "Clear Selection"
+msgstr "Borrar selección"
+
+#: inc/extras.php:193
+msgid "Enter price for the selected dates:"
+msgstr "Introduce el precio para las fechas seleccionadas:"
+
+#: inc/extras.php:196
+msgid "Set Price"
+msgstr "Establecer precio"
+
+#: woocommerce/checkout/form-pay.php:173
+#, php-format
+msgid "%d Adult"
+msgid_plural "%d Adults"
+msgstr[0] "%d Adulto"
+msgstr[1] "%d Adultos"
+
+#: woocommerce/checkout/form-pay.php:179
+#, php-format
+msgid "%d Infant"
+msgid_plural "%d Infants"
+msgstr[0] "%d Bebé"
+msgstr[1] "%d Bebés"
+
+#: woocommerce/checkout/form-pay.php:182
+#, php-format
+msgid "%d Animal"
+msgid_plural "%d Animals"
+msgstr[0] "%d Animal"
+msgstr[1] "%d Animales"
+
+#~ msgid "Customize"
+#~ msgstr "Personalizar"
+
+#~ msgid "View your new website!"
+#~ msgstr "¡Mira tu nuevo sitio web!"
